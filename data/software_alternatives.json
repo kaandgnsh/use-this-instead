@@ -4015,6 +4015,17 @@
      ]
     },
     {
+     "for": "Pingdom, UptimeRobot",
+     "use": "SiteWatcher",
+     "repo": "NikKurkov/sitewatcher",
+     "desc": "Self-hosted website availability and response-time history, TLS certificate and domain expiry checks, and status pages.",
+     "desc_tr": "Kendi sunucunuzda çalışan site erişilebilirliği ve yanıt süresi geçmişi, TLS sertifikası ve alan adı süre kontrolü, durum sayfaları.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
      "for": "Atlassian Statuspage",
      "use": "Gatus",
      "repo": "TwiN/gatus",

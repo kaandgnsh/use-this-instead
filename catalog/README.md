@@ -29,7 +29,7 @@
 | [Git hosting & CI/CD](git-ci.md) | 227 |
 | [Backend, databases & search](backend.md) | 235 |
 | [Cloud, containers & DevOps](devops.md) | 318 |
-| [Monitoring, logging & analytics](izleme.md) | 185 |
+| [Monitoring, logging & analytics](izleme.md) | 186 |
 | [No-code, forms & automation](nocode.md) | 78 |
 | [Websites, CMS & e-commerce](cms.md) | 86 |
 | [CRM, ERP, finance & HR](is.md) | 335 |

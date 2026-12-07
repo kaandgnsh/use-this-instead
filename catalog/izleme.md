@@ -2,7 +2,7 @@
 
 [← Full catalog](README.md) · [README](../README.md) · [Searchable site](https://kaandgnsh.github.io/use-this-instead/?k=izleme)
 
-185 entries, sorted by GitHub stars.
+186 entries, sorted by GitHub stars.
 
 | Name | What it does | Instead of | Stars | License | Type |
 |---|---|---|--:|---|---|
@@ -185,6 +185,7 @@
 | [**NextPush**](https://codeberg.org/NextPush/nextpush-android) | UnifiedPush distributor using Nextcloud server. | — | — | — | `Mob` |
 | [**OpenKuma**](https://codeberg.org/emon/openkuma) | Read-only viewer for your Uptime Kuma monitors. Private, no ads, no tracking. | — | — | — | `Mob` |
 | [**Roger Router**](https://gitlab.com/tabos/rogerrouter) | Journal, Fax-Software and Call-Monitor for AVM FRITZ!Box or compatible | — | — | — | `D` |
+| [**SiteWatcher**](https://github.com/NikKurkov/sitewatcher) ★ | Self-hosted website availability and response-time history, TLS certificate and domain expiry checks, and status pages. | Pingdom, UptimeRobot | — | — | `SH` `W` |
 | [**Sunup**](https://codeberg.org/Sunup/android) | UnifiedPush distributor using Mozilla's push server | — | — | — | `Mob` |
 | [**Temp. monitor**](https://gitlab.com/jiwopene/temperature-android/tree/HEAD) | Shows and logs HW temperature | — | — | — | `Mob` |
 | [**TpmsMonitor**](https://codeberg.org/Freeyourgadget/TpmsMonitor) | Manage Bluetooth tire pressure monitor sensors | — | — | — | `Mob` |

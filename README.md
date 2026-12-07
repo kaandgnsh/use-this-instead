@@ -6,7 +6,7 @@
 
 **Free and open-source alternatives to paid software.**
 
-12,824 open-source apps · 595 hand-picked alternatives · 44 categories · 62 reverse-engineered · 42.1M GitHub stars
+12,825 open-source apps · 596 hand-picked alternatives · 44 categories · 62 reverse-engineered · 42.1M GitHub stars
 
 [**Open the searchable site →**](https://kaandgnsh.github.io/use-this-instead/)
 
@@ -22,7 +22,7 @@ Every entry is checked against the GitHub API: does the repo exist, how many sta
 
 ## Full catalog
 
-12,824 live open-source projects: 595 hand-picked alternatives with the paid product they replace, plus a broad catalog imported from awesome-selfhosted, Flathub, F-Droid and Homebrew. Archived and missing repositories are removed automatically. The site searches all of them.
+12,825 live open-source projects: 596 hand-picked alternatives with the paid product they replace, plus a broad catalog imported from awesome-selfhosted, Flathub, F-Droid and Homebrew. Archived and missing repositories are removed automatically. The site searches all of them.
 
 | Category | Hand-picked | All entries |
 |---|--:|--:|
@@ -54,7 +54,7 @@ Every entry is checked against the GitHub API: does the repo exist, how many sta
 | Git hosting & CI/CD | [11](#git-hosting--cicd) | [227](catalog/git-ci.md) |
 | AI & machine learning | [29](#ai--machine-learning) | [227](catalog/ai.md) |
 | Video editing & effects | [13](#video-editing--effects) | [192](catalog/video.md) |
-| Monitoring, logging & analytics | [23](#monitoring-logging--analytics) | [185](catalog/izleme.md) |
+| Monitoring, logging & analytics | [24](#monitoring-logging--analytics) | [186](catalog/izleme.md) |
 | Game development & gaming tools | [31](#game-development--gaming-tools) | [185](catalog/oyun.md) |
 | Home automation & self-hosting | [15](#home-automation--self-hosting) | [164](catalog/ev.md) |
 | Browsers & internet | — | [161](catalog/internet.md) |
@@ -620,8 +620,9 @@ Each one is matched to the paid product it replaces and described by hand.
 | Mixpanel | [**OpenPanel**](https://github.com/Openpanel-dev/openpanel) | Mixpanel-like event analytics. | 7.4k | AGPL-3.0 | `SH` `W` |
 | Looker Studio | [**Evidence**](https://github.com/evidence-dev/evidence) | BI reports as code with SQL and Markdown. | 7.2k | MIT | `W` `CLI` |
 | Sentry (SaaS), Bugsnag | [**GlitchTip**](https://gitlab.com/glitchtip/glitchtip-backend) | Error tracking compatible with Sentry SDKs. | — | — | `SH` `W` |
+| Pingdom, UptimeRobot | [**SiteWatcher**](https://github.com/NikKurkov/sitewatcher) | Self-hosted website availability and response-time history, TLS certificate and domain expiry checks, and status pages. | — | — | `SH` `W` |
 
-<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/izleme.md">all 185 in this category</a></div>
+<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/izleme.md">all 186 in this category</a></div>
 
 ### No-code, forms & automation
 

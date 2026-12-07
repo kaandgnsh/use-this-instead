@@ -6,7 +6,7 @@
 
 **Ücretli yazılımların yerine kullanabileceğin ücretsiz, açık kaynak alternatifler.**
 
-12,824 açık kaynak uygulama · 595 elle seçilmiş alternatif · 44 kategori · 62 tersine mühendislik · 42.1M GitHub yıldızı
+12,825 açık kaynak uygulama · 596 elle seçilmiş alternatif · 44 kategori · 62 tersine mühendislik · 42.1M GitHub yıldızı
 
 [**Aranabilir siteyi aç →**](https://kaandgnsh.github.io/use-this-instead/?lang=tr)
 
@@ -22,7 +22,7 @@ Her girdi GitHub API ile doğrulanır: repo gerçekten var mı, kaç yıldızı 
 
 ## Tam katalog
 
-12,824 yaşayan açık kaynak proje: yerine geçtiği ücretli ürünle eşleştirilmiş 595 elle seçilmiş alternatif ve awesome-selfhosted, Flathub, F-Droid ve Homebrew'den içe aktarılan geniş katalog. Arşivlenen ve kaybolan repolar kendiliğinden çıkarılır. Site hepsinde arama yapar. Katalog sayfaları İngilizcedir.
+12,825 yaşayan açık kaynak proje: yerine geçtiği ücretli ürünle eşleştirilmiş 596 elle seçilmiş alternatif ve awesome-selfhosted, Flathub, F-Droid ve Homebrew'den içe aktarılan geniş katalog. Arşivlenen ve kaybolan repolar kendiliğinden çıkarılır. Site hepsinde arama yapar. Katalog sayfaları İngilizcedir.
 
 | Kategori | Elle seçilmiş | Tümü |
 |---|--:|--:|
@@ -54,7 +54,7 @@ Her girdi GitHub API ile doğrulanır: repo gerçekten var mı, kaç yıldızı 
 | Git barındırma ve CI/CD | [11](#git-barındırma-ve-cicd) | [227](catalog/git-ci.md) |
 | Yapay zekâ ve makine öğrenimi | [29](#yapay-zekâ-ve-makine-öğrenimi) | [227](catalog/ai.md) |
 | Video kurgu ve efekt | [13](#video-kurgu-ve-efekt) | [192](catalog/video.md) |
-| Sunucu izleme, günlük ve analitik | [23](#sunucu-izleme-günlük-ve-analitik) | [185](catalog/izleme.md) |
+| Sunucu izleme, günlük ve analitik | [24](#sunucu-izleme-günlük-ve-analitik) | [186](catalog/izleme.md) |
 | Oyun geliştirme ve oyun araçları | [31](#oyun-geliştirme-ve-oyun-araçları) | [185](catalog/oyun.md) |
 | Ev otomasyonu ve kendi sunucun | [15](#ev-otomasyonu-ve-kendi-sunucun) | [164](catalog/ev.md) |
 | Tarayıcılar ve internet | — | [161](catalog/internet.md) |
@@ -620,8 +620,9 @@ Her biri yerine geçtiği ücretli ürünle eşleştirildi ve elle açıklandı.
 | Mixpanel | [**OpenPanel**](https://github.com/Openpanel-dev/openpanel) | Mixpanel benzeri olay analitiği. | 7.4k | AGPL-3.0 | `SH` `W` |
 | Looker Studio | [**Evidence**](https://github.com/evidence-dev/evidence) | SQL + Markdown ile kod olarak BI raporları. | 7.2k | MIT | `W` `CLI` |
 | Sentry (SaaS), Bugsnag | [**GlitchTip**](https://gitlab.com/glitchtip/glitchtip-backend) | Sentry SDK'larıyla uyumlu hata takibi. | — | — | `SH` `W` |
+| Pingdom, UptimeRobot | [**SiteWatcher**](https://github.com/NikKurkov/sitewatcher) | Kendi sunucunuzda çalışan site erişilebilirliği ve yanıt süresi geçmişi, TLS sertifikası ve alan adı süre kontrolü, durum sayfaları. | — | — | `SH` `W` |
 
-<div align="right"><a href="#tam-katalog">başa dön</a> · <a href="catalog/izleme.md">bu kategorideki 185 girdinin tamamı</a></div>
+<div align="right"><a href="#tam-katalog">başa dön</a> · <a href="catalog/izleme.md">bu kategorideki 186 girdinin tamamı</a></div>
 
 ### No-code, form ve otomasyon
 
