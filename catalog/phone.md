@@ -2,61 +2,61 @@
 
 [← Full catalog](README.md) · [README](../README.md) · [Searchable site](https://kaandgnsh.github.io/use-this-instead/?k=phone)
 
-510 entries, sorted by GitHub stars.
+516 entries, sorted by GitHub stars.
 
 | Name | What it does | Instead of | Stars | License | Type |
 |---|---|---|--:|---|---|
-| [**SmartTube F-Droid**](https://github.com/yuliskov/SmartTube) | Browse media content with your own rules on Android TV | — | 37k | MIT | `Mob` |
+| [**SmartTube F-Droid**](https://github.com/yuliskov/SmartTube) | Browse media content with your own rules on Android TV | — | 37.2k | MIT | `Mob` |
 | [**Barrier**](https://github.com/debauchee/barrier) | Barrier - Share mouse and keyboard over the local network | — | 31k | Other | `D` |
-| [**apktool**](https://github.com/iBotPeaches/Apktool) | Tool for reverse engineering 3rd party, closed, binary Android apps | — | 27.5k | Apache-2.0 | `CLI` |
-| [**Komi Store**](https://github.com/komi-store/komi-store) | App store for GitHub releases - discover and install apps with one click | — | 23.7k | Apache-2.0 | `Mob` |
-| [**Obtainium**](https://github.com/ImranR98/Obtainium) | Get Android app updates directly from the source | — | 22.4k | GPL-3.0 | `Mob` |
+| [**apktool**](https://github.com/iBotPeaches/Apktool) | Tool for reverse engineering 3rd party, closed, binary Android apps | — | 27.6k | Apache-2.0 | `CLI` |
+| [**Komi Store**](https://github.com/komi-store/komi-store) | App store for GitHub releases - discover and install apps with one click | — | 24.8k | Apache-2.0 | `Mob` |
+| [**Obtainium**](https://github.com/ImranR98/Obtainium) | Get Android app updates directly from the source | — | 22.6k | GPL-3.0 | `Mob` |
 | [**Kodi**](https://github.com/xbmc/xbmc) | Multimedia/Entertainment center, formerly known as XBMC. Runs on Android, BSD, Linux, macOS, iOS and Windows. | — | 21.6k | GPL-2.0 | `D` `Mob` `SH` |
 | [**rofi**](https://github.com/davatorium/rofi) | Window switcher, application launcher and dmenu replacement | — | 16.6k | Other | `CLI` |
 | [**dex2jar**](https://github.com/pxb1988/dex2jar) | Tools to work with Android .dex and Java .class files | — | 13.2k | Apache-2.0 | `CLI` |
 | [**Breezy Weather**](https://github.com/breezy-weather/breezy-weather) | A feature-rich weather app with good visualizations and many sources. | — | 12.3k | LGPL-3.0 | `Mob` |
 | [**FlorisBoard**](https://github.com/florisboard/florisboard) | An open-source keyboard which respects your privacy. Currently in beta. | — | 8.8k | Apache-2.0 | `Mob` |
-| [**SD Maid 2/SE - System Cleaner**](https://github.com/d4rken-org/sdmaid-se) | A trusted assistant for your Android, to keep it clean and tidy. | — | 8.4k | GPL-3.0 | `Mob` |
+| [**SD Maid 2/SE - System Cleaner**](https://github.com/d4rken-org/sdmaid-se) | A trusted assistant for your Android, to keep it clean and tidy. | — | 8.6k | GPL-3.0 | `Mob` |
+| [**Canta**](https://github.com/samolego/Canta) | Canta Debloater lets you uninstall any(*) app without root (updated version). | — | 8.5k | LGPL-3.0 | `Mob` |
 | [**kanata**](https://github.com/jtroo/kanata) | Cross-platform software keyboard remapper for Linux, macOS and Windows | — | 8.2k | LGPL-3.0 | `CLI` |
-| [**Canta**](https://github.com/samolego/Canta) | Canta Debloater lets you uninstall any(*) app without root (updated version). | — | 8.2k | LGPL-3.0 | `Mob` |
 | [**gnirehtet**](https://github.com/Genymobile/gnirehtet) | Reverse tethering tool for Android | — | 8.1k | Apache-2.0 | `CLI` |
 | [**Droid-ify**](https://github.com/Droid-ify/client) | Clutterfree F-Droid client | — | 7.9k | GPL-3.0 | `Mob` |
-| [**Hail**](https://github.com/aistra0528/Hail) | Freeze Android apps | — | 7.7k | GPL-3.0 | `Mob` |
+| [**Hail**](https://github.com/aistra0528/Hail) | Freeze Android apps | — | 7.8k | GPL-3.0 | `Mob` |
 | [**HeliBoard**](https://github.com/HeliBorg/HeliBoard) | Customizable open-source keyboard | — | 6.8k | GPL-3.0 | `Mob` |
 | [**Fcitx5**](https://github.com/fcitx5-android/fcitx5-android) | Fcitx5 input method framework and engines ported to Android | — | 6k | LGPL-2.1 | `Mob` |
-| [**Neo Store**](https://github.com/NeoApplications/Neo-Store) | A modern feature-rich F-Droid client. | — | 5.8k | GPL-3.0 | `Mob` |
+| [**Neo Store**](https://github.com/NeoApplications/Neo-Store) | A modern feature-rich F-Droid client. | — | 5.9k | GPL-3.0 | `Mob` |
 | [**Kvaesitso**](https://github.com/MM2-0/Kvaesitso) | A search-focused, free and open source launcher for Android | — | 5.5k | GPL-3.0 | `Mob` |
 | [**Flying Carpet**](https://github.com/spieglt/FlyingCarpet) | Cross-platform AirDrop between Android/iOS/Linux/macOS/Windows via ad hoc WiFi | — | 5.4k | GPL-3.0 | `Mob` |
 | [**Muzei**](https://github.com/muzei/muzei) | Live wallpaper of famous art | — | 5k | Apache-2.0 | `Mob` |
 | [**consul-template**](https://github.com/hashicorp/consul-template) | Generic template rendering and notifications with Consul | — | 4.8k | MPL-2.0 | `CLI` |
 | [**Jellyfin for Android TV**](https://github.com/jellyfin/jellyfin-androidtv) | Television client for Jellyfin, the free software media system | — | 4.8k | GPL-2.0 | `Mob` |
 | [**UserLAnd**](https://github.com/CypherpunkArmory/UserLAnd) | Easiest way to run GNU/Linux Distros on Android - no root required | — | 4.4k | — | `Mob` |
+| [**Olauncher**](https://github.com/tanujnotes/Olauncher) | Minimal launcher app with daily new wallpaper | — | 4.1k | GPL-3.0 | `Mob` |
 | [**bundletool**](https://github.com/google/bundletool) | Command-line tool to manipulate Android App Bundles | — | 4.1k | Apache-2.0 | `CLI` |
-| [**SAI**](https://github.com/Aefyr/SAI) | SAI lets you install and export split APKs | — | 4k | GPL-3.0 | `Mob` |
-| [**Olauncher**](https://github.com/tanujnotes/Olauncher) | Minimal launcher app with daily new wallpaper | — | 4k | GPL-3.0 | `Mob` |
+| [**SAI**](https://github.com/Aefyr/SAI) | SAI lets you install and export split APKs | — | 4.1k | GPL-3.0 | `Mob` |
 | [**Rootless Pixel Launcher**](https://github.com/amirzaidi/Launcher3) | Launcher3 with Pixel Launcher features | — | 3.9k | Other | `Mob` |
 | [**xdotool**](https://github.com/jordansissel/xdotool) | Fake keyboard/mouse input and window management for X | — | 3.9k | BSD-3-Clause | `CLI` |
 | [**payload-dumper-go**](https://github.com/ssut/payload-dumper-go) | Android OTA payload dumper written in Go | — | 3.7k | Apache-2.0 | `CLI` |
-| [**ConnectBot**](https://github.com/connectbot/connectbot) | Simple, powerful, open-source SSH client for Android | — | 3.6k | Apache-2.0 | `Mob` |
+| [**ConnectBot**](https://github.com/connectbot/connectbot) | Simple, powerful, open-source SSH client for Android | — | 3.7k | Apache-2.0 | `Mob` |
 | [**KISS Launcher**](https://github.com/Neamar/KISS) | Blazingly fast launcher focused on search | — | 3.6k | GPL-3.0 | `Mob` |
 | [**Afrikaans for AnySoftKeyboard**](https://github.com/AnySoftKeyboard/AnySoftKeyboard) | Afrikaans Language Pack for AnySoftKeyboard | — | 3.4k | Apache-2.0 | `Mob` |
 | [**skip**](https://github.com/skiptools/skip) | Tool for building Swift apps for Android | — | 3.3k | Apache-2.0 | `CLI` |
 | [**QUIK SMS**](https://github.com/quik-sms/quik) | Open source replacement to the stock SMS app on Android. A revival of QKSMS. | — | 3k | GPL-3.0 | `Mob` |
 | [**Key Mapper**](https://github.com/keymapperorg/KeyMapper) | Make shortcuts for ANYTHING! Remap volume, power, keyboard, or floating buttons! | — | 2.9k | GPL-3.0 | `Mob` |
+| [**Clean Your TV**](https://github.com/udhaykumarbala/cleanyourtv-app) | Switch off TV bloat and get a calm home screen, from a phone over Wi-Fi | — | 2.8k | MIT | `Mob` |
 | [**bazelisk**](https://github.com/bazelbuild/bazelisk) | User-friendly launcher for Bazel | — | 2.8k | Apache-2.0 | `CLI` |
-| [**Clean Your TV**](https://github.com/udhaykumarbala/cleanyourtv-app) | Switch off TV bloat and get a calm home screen, from a phone over Wi-Fi | — | 2.7k | MIT | `Mob` |
 | [**ColorBlendr**](https://github.com/Mahmud0808/ColorBlendr) | Express yourself with colors | — | 2.7k | GPL-3.0 | `Mob` |
-| [**Blocker**](https://github.com/lihenggui/blocker) | A component controller for Android applications | — | 2.5k | Apache-2.0 | `Mob` |
+| [**Blocker**](https://github.com/lihenggui/blocker) | A component controller for Android applications | — | 2.6k | Apache-2.0 | `Mob` |
 | [**NFCGate**](https://github.com/nfcgate/nfcgate) | An NFC research toolkit application for Android | — | 2.5k | Apache-2.0 | `Mob` |
 | [**DSU Sideloader**](https://github.com/VegaBobo/DSU-Sideloader) | Easily install GSIs using Android's DSU feature | — | 2.4k | Apache-2.0 | `Mob` |
-| [**Activity Launcher**](https://github.com/ActivityLauncher/ActivityLauncher) | Create shortcuts for apps and activities | — | 2.1k | ISC | `Mob` |
+| [**Activity Launcher**](https://github.com/ActivityLauncher/ActivityLauncher) | Create shortcuts for apps and activities | — | 2.2k | ISC | `Mob` |
+| [**SpamBlocker (Call & SMS)**](https://github.com/aj3423/SpamBlocker) | Spam Call/SMS blocker | — | 2.1k | MIT | `Mob` |
 | [**cliclick**](https://github.com/BlueM/cliclick) | Tool for emulating mouse and keyboard events | — | 2k | Other | `CLI` |
-| [**SpamBlocker (Call & SMS)**](https://github.com/aj3423/SpamBlocker) | Spam Call/SMS blocker | — | 2k | MIT | `Mob` |
 | [**Inure App Manager (Trial)**](https://github.com/Hamza417/Inure) | Fast, refined app manager for power users, with root and Shizuku support. | — | 2k | GPL-3.0 | `Mob` |
 | [**ADBKeyBoard**](https://github.com/senzhk/ADBKeyBoard) | Android Virtual Keyboard Input via ADB | — | 2k | GPL-2.0 | `Mob` |
-| [**Universal Installer**](https://github.com/pass-with-high-score/universal-installer) | APK/XAPK installer with silent installs via Shizuku, Root or Dhizuku. | — | 1.9k | GPL-3.0 | `Mob` |
+| [**Universal Installer**](https://github.com/pass-with-high-score/universal-installer) | APK/XAPK installer with silent installs via Shizuku, Root or Dhizuku. | — | 2k | GPL-3.0 | `Mob` |
 | [**roswell**](https://github.com/roswell/roswell) | Lisp installer and launcher for major environments | — | 1.9k | MIT | `CLI` |
-| [**ObtainX**](https://github.com/bikram-agarwal/ObtainX) | A supercharged Obtainium: get Android app updates straight from the source. | — | 1.8k | GPL-3.0 | `Mob` |
+| [**ObtainX**](https://github.com/bikram-agarwal/ObtainX) | A supercharged Obtainium: get Android app updates straight from the source. | — | 1.9k | GPL-3.0 | `Mob` |
 | [**AndroidMic**](https://github.com/teamclouday/AndroidMic) | Use your Android phone as a microphone for your PC | — | 1.8k | GPL-3.0 | `Mob` |
 | [**android-file-transfer-linux**](https://github.com/whoozle/android-file-transfer-linux) | Command-line MTP client for Android and other MTP devices | — | 1.7k | LGPL-2.1 | `CLI` |
 | [**Fossify Messages**](https://github.com/FossifyOrg/Messages) | Open-source and Ad-free SMS/MMS messaging app | — | 1.7k | GPL-3.0 | `Mob` |
@@ -68,310 +68,315 @@
 | [**FlashDim - Dim your flashlight**](https://github.com/cyb3rko/flashdim) | Modern flashlight app with dim functionality on Android 13+ | — | 1.5k | Apache-2.0 | `Mob` |
 | [**Network Tools Library**](https://github.com/stealthcopter/AndroidNetworkTools) | This is the sample application from Android Network Tools open source library | — | 1.5k | Apache-2.0 | `Mob` |
 | [**ios-sim**](https://github.com/ios-control/ios-sim) | Command-line application launcher for the iOS Simulator | — | 1.5k | Apache-2.0 | `CLI` |
+| [**Activity Manager**](https://github.com/sdex/ActivityManager) | Advanced activities and shortcuts launcher | — | 1.5k | Apache-2.0 | `Mob` |
 | [**Fossify Phone**](https://github.com/FossifyOrg/Phone) | Unlock a secure, open-source calling experience with Fossify Phone | — | 1.4k | GPL-3.0 | `Mob` |
-| [**Activity Manager**](https://github.com/sdex/ActivityManager) | Advanced activities and shortcuts launcher | — | 1.4k | Apache-2.0 | `Mob` |
 | [**RepoStore**](https://github.com/samyak2403/RepoStore) | Discover, install, and update Android apps directly from GitHub releases. | — | 1.4k | MIT | `Mob` |
 | [**Advanced Charging Controller (ACCA)**](https://github.com/MatteCarra/AccA) | AccA empowers users to have full control over the device charge cycle. | — | 1.4k | GPL-3.0 | `Mob` |
 | [**UpgradeAll**](https://github.com/DUpdateSystem/UpgradeAll) | Check updates for Android apps, Magisk modules and more! | — | 1.4k | GPL-3.0 | `Mob` |
 | [**Taskbar**](https://github.com/farmerbb/Taskbar) | Use a start menu to access apps | — | 1.3k | Apache-2.0 | `Mob` |
 | [**Pix-EzViewer**](https://github.com/ultranity/Pix-EzViewer) | A third-party Pixiv Android client. (Android 6.0+) | — | 1.3k | MIT | `Mob` |
 | [**Paperize - A Wallpaper Changer**](https://github.com/Anthonyy232/Paperize) | Changes your home and lock screen wallpaper on a schedule, from your own albums | — | 1.3k | GPL-3.0 | `Mob` |
-| [**LeanType**](https://github.com/LeanBitLab/LeanType) | Private, customizable open-source keyboard with smart productivity tools | — | 1.3k | GPL-3.0 | `Mob` |
+| [**WM Keyboard**](https://github.com/wasi-master/wmkeyboard) | A private, offline keyboard: 955 languages, smart typing, themes, and tools. | — | 1.3k | MIT | `Mob` |
+| [**LeanType Keyboard**](https://github.com/LeanBitLab/LeanType) | Private open-source keyboard with gesture typing, clipboard, voice and OCR | — | 1.3k | GPL-3.0 | `Mob` |
 | [**CAPod - Companion for AirPods**](https://github.com/d4rken-org/capod) | CAPod is a companion app for AirPods on Android. | — | 1.3k | GPL-3.0 | `Mob` |
-| [**WM Keyboard**](https://github.com/wasi-master/wmkeyboard) | A private, offline keyboard: 955 languages, smart typing, themes, and tools. | — | 1.2k | MIT | `Mob` |
 | [**AVNC**](https://github.com/gujjwal00/avnc) | Fast & Secure VNC client for Android | — | 1.2k | GPL-3.0 | `Mob` |
 | [**USB Gadget Tool**](https://github.com/tejado/android-usb-gadget) | Convert your Android phone to any USB device you like | — | 1.1k | GPL-3.0 | `Mob` |
 | [**FFUpdater**](https://github.com/Tobi823/ffupdater) | Updater for privacy friendly browsers | — | 1.1k | GPL-3.0 | `Mob` |
 | [**Shader Editor**](https://github.com/markusfisch/ShaderEditor) | Create and edit GLSL shaders | — | 1.1k | MIT | `Mob` |
 | [**Koler**](https://github.com/Chooloo/koler) | Uniquely stylized phone app with customizable features | — | 1.1k | Other | `Mob` |
-| [**Copy SMS Code - OTP Helper**](https://github.com/jd1378/otphelper) | An open-source app that can detect and copy any code for you | — | 962 | AGPL-3.0 | `Mob` |
-| [**Delta Icon Pack**](https://github.com/Delta-Icons/android) | Minimalistic pastel icon pack for Android | — | 903 | Other | `Mob` |
-| [**Package Manager**](https://github.com/SmartPack/PackageManager) | A powerful application to manage your apps! | — | 889 | GPL-3.0 | `Mob` |
+| [**Copy SMS Code - OTP Helper**](https://github.com/jd1378/otphelper) | An open-source app that can detect and copy any code for you | — | 963 | AGPL-3.0 | `Mob` |
+| [**Delta Icon Pack**](https://github.com/Delta-Icons/android) | Minimalistic pastel icon pack for Android | — | 908 | Other | `Mob` |
+| [**Package Manager**](https://github.com/SmartPack/PackageManager) | A powerful application to manage your apps! | — | 892 | GPL-3.0 | `Mob` |
+| [**ShizuStore**](https://github.com/timschneeb/ShizuStore) | App store for Shizuku apps that installs APKs from their upstream sources. | — | 863 | GPL-3.0 | `Mob` |
 | [**Doodle: Live Wallpapers**](https://github.com/patzly/doodle-android) | Colorful live wallpapers with auto dark mode and power-efficient animations | — | 861 | — | `Mob` |
-| [**Permission Manager X**](https://github.com/mirfatif/PermissionManagerX) | EXtended Permission Manager - a small app to manage permissions and AppOps | — | 828 | AGPL-3.0 | `Mob` |
-| [**ShizuStore**](https://github.com/timschneeb/ShizuStore) | App store for Shizuku apps that installs APKs from their upstream sources. | — | 819 | GPL-3.0 | `Mob` |
-| [**SMS Import / Export**](https://github.com/tmo1/sms-ie) | Imports and exports SMS and MMS messages and other data. | — | 770 | GPL-3.0 | `Mob` |
-| [**Peristyle**](https://github.com/Hamza417/Peristyle) | Simple wallpaper manager app with Auto Wallpaper and Multi Folder support. | — | 751 | Apache-2.0 | `Mob` |
-| [**Fossify Launcher Beta**](https://github.com/FossifyOrg/Launcher) | Customize your home screen with a fast, ad-free, open-source launcher | — | 745 | GPL-3.0 | `Mob` |
+| [**Permission Manager X**](https://github.com/mirfatif/PermissionManagerX) | EXtended Permission Manager - a small app to manage permissions and AppOps | — | 834 | AGPL-3.0 | `Mob` |
+| [**SMS Import / Export**](https://github.com/tmo1/sms-ie) | Imports and exports SMS and MMS messages and other data. | — | 772 | GPL-3.0 | `Mob` |
+| [**Peristyle**](https://github.com/Hamza417/Peristyle) | Simple wallpaper manager app with Auto Wallpaper and Multi Folder support. | — | 757 | Apache-2.0 | `Mob` |
+| [**Fossify Launcher Beta**](https://github.com/FossifyOrg/Launcher) | Customize your home screen with a fast, ad-free, open-source launcher | — | 753 | GPL-3.0 | `Mob` |
 | [**Foxy Droid**](https://github.com/kitsunyan/foxy-droid) | Yet another F-Droid client | — | 738 | GPL-3.0 | `Mob` |
-| [**Yagni Launcher**](https://github.com/T31n/YagniLauncher) | Stock Android Launcher From Scratch | — | 720 | GPL-3.0 | `Mob` |
-| [**SMS to URL Forwarder**](https://github.com/bogkonstantin/android_income_sms_gateway_webhook) | Simple incoming SMS to URL forwarder | — | 716 | MIT | `Mob` |
-| [**Permission Pilot**](https://github.com/d4rken-org/permission-pilot) | Android app permission overview | — | 711 | GPL-3.0 | `Mob` |
-| [**Remote Touchpad**](https://github.com/Unrud/remote-touchpad) | Control mouse and keyboard from a smartphone | — | 699 | GPL-3.0 | `D` |
-| [**WADBS**](https://github.com/Smooth-E/wireless-adb-switch) | Switch Android's Wireless Debugging feature on and off quickly | — | 693 | GPL-3.0 | `Mob` |
-| [**Quick Search**](https://github.com/teja2495/quick-search) | Search apps, contacts, files, settings, calendar, and the web from one bar | — | 679 | MIT | `Mob` |
-| [**AnLinux**](https://github.com/EXALAB/AnLinux-Adfree) | Run Linux On Android Without Root Access | — | 633 | Apache-2.0 | `Mob` |
-| [**Deku SMS**](https://github.com/dekusms/DekuSMS-Android) | DekuSMS is an SMS app that supports end to end encryption, cloud forwarding and | — | 606 | GPL-3.0 | `Mob` |
-| [**File Navigator**](https://github.com/w2sv/FileNavigator) | The missing link between Android and a well-sorted file system | — | 604 | GPL-3.0 | `Mob` |
-| [**ANeko Reborn**](https://github.com/pass-with-high-score/ANeko) | A modern remake of Neko—your classic desktop cat pet on Android. | — | 603 | LGPL-2.1 | `Mob` |
-| [**8Vim Keyboard**](https://github.com/8VIM/8VIM) | A small screen keyboard inspired by VIM and 8Pen | — | 590 | Apache-2.0 | `Mob` |
-| [**Pie Launcher**](https://github.com/markusfisch/PieLauncher) | Control your phone with a dynamic pie menu instead of fixed positioned icons. | — | 580 | MIT | `Mob` |
+| [**Yagni Launcher**](https://github.com/T31n/YagniLauncher) | Stock Android Launcher From Scratch | — | 726 | GPL-3.0 | `Mob` |
+| [**SMS to URL Forwarder**](https://github.com/bogkonstantin/android_income_sms_gateway_webhook) | Simple incoming SMS to URL forwarder | — | 722 | MIT | `Mob` |
+| [**Permission Pilot**](https://github.com/d4rken-org/permission-pilot) | Android app permission overview | — | 712 | GPL-3.0 | `Mob` |
+| [**Quick Search**](https://github.com/teja2495/quick-search) | Search apps, contacts, files, settings, calendar, and the web from one bar | — | 705 | MIT | `Mob` |
+| [**Remote Touchpad**](https://github.com/Unrud/remote-touchpad) | Control mouse and keyboard from a smartphone | — | 703 | GPL-3.0 | `D` |
+| [**WADBS**](https://github.com/Smooth-E/wireless-adb-switch) | Switch Android's Wireless Debugging feature on and off quickly | — | 695 | GPL-3.0 | `Mob` |
+| [**Supernova Launcher**](https://github.com/tanujnotes/Supernova) | A deeply customizable home screen with gestures, folders, widgets and a feed. | — | 678 | AGPL-3.0 | `Mob` |
+| [**AnLinux**](https://github.com/EXALAB/AnLinux-Adfree) | Run Linux On Android Without Root Access | — | 635 | Apache-2.0 | `Mob` |
+| [**Deku SMS**](https://github.com/dekusms/DekuSMS-Android) | DekuSMS is an SMS app that supports end to end encryption, cloud forwarding and | — | 607 | GPL-3.0 | `Mob` |
+| [**ANeko Reborn**](https://github.com/pass-with-high-score/ANeko) | A modern remake of Neko—your classic desktop cat pet on Android. | — | 604 | LGPL-2.1 | `Mob` |
+| [**File Navigator**](https://github.com/w2sv/FileNavigator) | The missing link between Android and a well-sorted file system | — | 603 | GPL-3.0 | `Mob` |
+| [**8Vim Keyboard**](https://github.com/8VIM/8VIM) | A small screen keyboard inspired by VIM and 8Pen | — | 589 | Apache-2.0 | `Mob` |
+| [**Pie Launcher**](https://github.com/markusfisch/PieLauncher) | Control your phone with a dynamic pie menu instead of fixed positioned icons. | — | 584 | MIT | `Mob` |
 | [**Watomatic - Auto Reply For WhatsApp**](https://github.com/adeekshith/watomatic) | Auto reply bot for WhatsApp, FB Messenger and more soon | — | 562 | GPL-3.0 | `Mob` |
-| [**Lunar Launcher**](https://github.com/iamrasel/lunar-launcher) | Feature rich android home with minimal look. | — | 552 | GPL-3.0 | `Mob` |
-| [**Traditional T9**](https://github.com/sspanak/tt9) | A T9 keyboard inspired by the classic Nokia phones of the 2000s. | — | 528 | Apache-2.0 | `Mob` |
-| [**Plus Plus Battery**](https://github.com/dijia1124/plusplusbattery) | Real-time battery stats & health estimator for OnePlus/Oppo/Realme phones | — | 525 | MIT | `Mob` |
-| [**CleverKeys**](https://github.com/tribixbite/CleverKeys) | Open-source gesture keyboard with Termux support | — | 519 | GPL-3.0 | `Mob` |
-| [**ΜLauncher**](https://github.com/jrpie/Launcher) | A distraction-free, minimal homescreen for Android. | — | 517 | Other | `Mob` |
-| [**Running Services Monitor**](https://github.com/biplobsd/running_services_monitor) | Monitor running services on your Android device with Root or Shizuku | — | 498 | MIT | `Mob` |
-| [**Ventoid**](https://github.com/GPLaider/Ventoid) | Prepare Ventoy-style bootable USB drives from Android without root. | — | 491 | GPL-3.0 | `Mob` |
-| [**Flicky**](https://github.com/mlm-games/flicky) | Unofficial Fdroid client (for Android TV) | — | 490 | GPL-3.0 | `Mob` |
-| [**Smart Edge: Sidebar & Gestures**](https://github.com/Imtiaz-Official/Smart-Edge) | A highly customizable Android side panel inspired by OriginOS. | — | 477 | MIT | `Mob` |
-| [**WallFlow**](https://github.com/ammargitham/WallFlow) | Beautiful wallpapers from wallhaven.cc and Reddit | — | 472 | GPL-3.0 | `Mob` |
-| [**Supernova Launcher**](https://github.com/tanujnotes/Supernova) | A deeply customizable, offline home screen with gestures, folders and a feed. | — | 465 | AGPL-3.0 | `Mob` |
-| [**Suntimes**](https://github.com/forrestguice/SuntimesWidget) | Sunlight and moonlight information (clock, alarms, tiles, and widgets). | — | 457 | GPL-3.0 | `Mob` |
-| [**DoNotNotify**](https://github.com/anujja/DoNotNotify) | Block unwanted notifications. Fast, private, and fully offline. | — | 452 | MIT | `Mob` |
-| [**DroidOS Trackpad**](https://github.com/Katsuyamaki/DroidOS) | Phone-as-trackpad and keyboard overlay for DroidOS. | — | 439 | Other | `Mob` |
-| [**Grace Launcher**](https://github.com/Galaxy-rio/GraceLauncher) | A simple launcher with an app list, calendar agenda and music controls | — | 437 | GPL-3.0 | `Mob` |
+| [**Lunar Launcher**](https://github.com/iamrasel/lunar-launcher) | Feature rich android home with minimal look. | — | 551 | GPL-3.0 | `Mob` |
+| [**Plus Plus Battery**](https://github.com/dijia1124/plusplusbattery) | Real-time battery stats & health estimator for OnePlus/Oppo/Realme phones | — | 530 | MIT | `Mob` |
+| [**Traditional T9**](https://github.com/sspanak/tt9) | A T9 keyboard inspired by the classic Nokia phones of the 2000s. | — | 529 | Apache-2.0 | `Mob` |
+| [**CleverKeys**](https://github.com/tribixbite/CleverKeys) | Open-source gesture keyboard with Termux support | — | 523 | GPL-3.0 | `Mob` |
+| [**ΜLauncher**](https://github.com/jrpie/Launcher) | A distraction-free, minimal homescreen for Android. | — | 521 | Other | `Mob` |
+| [**Running Services Monitor**](https://github.com/biplobsd/running_services_monitor) | Monitor running services on your Android device with Root or Shizuku | — | 501 | MIT | `Mob` |
+| [**Ventoid**](https://github.com/GPLaider/Ventoid) | Prepare Ventoy-style bootable USB drives from Android without root. | — | 496 | GPL-3.0 | `Mob` |
+| [**Flicky**](https://github.com/mlm-games/flicky) | Unofficial Fdroid client (for Android TV) | — | 493 | GPL-3.0 | `Mob` |
+| [**Smart Edge: Sidebar & Gestures**](https://github.com/Imtiaz-Official/Smart-Edge) | A highly customizable Android side panel inspired by OriginOS. | — | 483 | MIT | `Mob` |
+| [**WallFlow**](https://github.com/ammargitham/WallFlow) | Beautiful wallpapers from wallhaven.cc and Reddit | — | 474 | GPL-3.0 | `Mob` |
+| [**Grace Launcher**](https://github.com/Galaxy-rio/GraceLauncher) | A simple launcher with an app list, calendar agenda and music controls | — | 462 | GPL-3.0 | `Mob` |
+| [**Suntimes**](https://github.com/forrestguice/SuntimesWidget) | Sunlight and moonlight information (clock, alarms, tiles, and widgets). | — | 461 | GPL-3.0 | `Mob` |
+| [**DoNotNotify**](https://github.com/anujja/DoNotNotify) | Block unwanted notifications. Fast, private, and fully offline. | — | 456 | MIT | `Mob` |
+| [**DroidOS Trackpad**](https://github.com/Katsuyamaki/DroidOS) | Phone-as-trackpad and keyboard overlay for DroidOS. | — | 442 | Other | `Mob` |
 | [**Keep Alive**](https://github.com/keepalivedev/KeepAlive) | Notify others if you haven't used your device in a given period of time | — | 431 | Other | `Mob` |
 | [**Urik Keyboard**](https://github.com/urikdev/Urik) | Privacy-focused Android keyboard | — | 416 | GPL-3.0 | `Mob` |
-| [**Unlauncher**](https://github.com/jkuester/unlauncher) | Freedom from your phone - a clean and simple Android launcher experience! | — | 407 | MIT | `Mob` |
-| [**No More Background**](https://github.com/adil192/no_more_background) | Control your Android™ apps | — | 406 | GPL-3.0 | `D` `Mob` |
-| [**Sumire Japanese Keyboard Lite F-Droid**](https://github.com/KazumaProject/JapaneseKeyboard) | Private offline Japanese keyboard with user dictionary and snippets | — | 386 | MIT | `Mob` |
-| [**Buge App Manager**](https://github.com/BugeStudioTeam/Buge-App-Manager) | A powerful app manager for efficiently managing various apps and permissions | — | 377 | GPL-3.0 | `Mob` |
-| [**Simple Flashlight**](https://github.com/SimpleMobileTools/Simple-Flashlight) | Led light controller with brightness control and customizable color, stroboscope | — | 372 | GPL-3.0 | `Mob` |
-| [**Silence**](https://github.com/x13a/Silence) | Block unknown callers | — | 369 | GPL-3.0 | `Mob` |
-| [**Dragon Launcher**](https://github.com/Elnix90/Dragon-Launcher) | Launch your apps via gesture | — | 359 | GPL-3.0 | `Mob` |
-| [**FluxLinux - Mobile Linux**](https://github.com/zenithblue-oss/fluxlinux) | Run full Linux desktop environments on Android with GPU acceleration | — | 353 | GPL-3.0 | `Mob` |
-| [**Wattz**](https://github.com/dubrowgn/wattz) | A real time battery power consumption and charging indicator in your status bar | — | 353 | MIT | `Mob` |
-| [**Atmo Engine**](https://github.com/saad-khan-rind/nosatmosphereeffect) | Live wallpapers with transitions, wake effects, a wallpaper clock and playlists. | — | 350 | MIT | `Mob` |
-| [**Adaptive Theme**](https://github.com/xLexip/Adaptive-Theme) | Auto-switch dark theme & wallpapers using the ambient light sensor | — | 339 | GPL-3.0 | `Mob` |
-| [**AutoPie**](https://github.com/cryptrr/AutoPie) | Turn Linux commands into Android apps. | — | 331 | Apache-2.0 | `Mob` |
-| [**Let Me Downgrade**](https://github.com/DavidBerdik/Let-Me-Downgrade) | Add support for downgrading apps on Android 12 through 17. | — | 327 | AGPL-3.0 | `Mob` |
-| [**Multi Launcher ‧ Home Screen**](https://github.com/CodeWorksCreativeHub/mLauncher) | Multi Launcher ‧ Home Screen | — | 326 | GPL-3.0 | `Mob` |
-| [**Fokus Launcher**](https://github.com/luantak/FokusLauncher) | Minimal launcher with clock, weather, fast app search, and gesture navigation. | — | 315 | GPL-3.0 | `Mob` |
-| [**TAWC**](https://github.com/wmww/tawc) | Run Linux programs on Android | — | 310 | GPL-3.0 | `Mob` |
+| [**No More Background**](https://github.com/adil192/no_more_background) | Control your Android™ apps | — | 409 | GPL-3.0 | `D` `Mob` |
+| [**Unlauncher**](https://github.com/jkuester/unlauncher) | Freedom from your phone - a clean and simple Android launcher experience! | — | 408 | MIT | `Mob` |
+| [**Buge App Manager**](https://github.com/BugeStudioTeam/Buge-App-Manager) | A powerful app manager for efficiently managing various apps and permissions | — | 397 | GPL-3.0 | `Mob` |
+| [**Sumire Japanese Keyboard Lite F-Droid**](https://github.com/KazumaProject/JapaneseKeyboard) | Private offline Japanese keyboard with user dictionary and snippets | — | 397 | MIT | `Mob` |
+| [**Simple Flashlight**](https://github.com/SimpleMobileTools/Simple-Flashlight) | Led light controller with brightness control and customizable color, stroboscope | — | 373 | GPL-3.0 | `Mob` |
+| [**Silence**](https://github.com/x13a/Silence) | Block unknown callers | — | 370 | GPL-3.0 | `Mob` |
+| [**Dragon Launcher**](https://github.com/Elnix90/Dragon-Launcher) | Launch your apps via gesture | — | 363 | GPL-3.0 | `Mob` |
+| [**FluxLinux - Mobile Linux**](https://github.com/zenithblue-oss/fluxlinux) | Run full Linux desktop environments on Android with GPU acceleration | — | 355 | GPL-3.0 | `Mob` |
+| [**Wattz**](https://github.com/dubrowgn/wattz) | A real time battery power consumption and charging indicator in your status bar | — | 355 | MIT | `Mob` |
+| [**Atmo Engine**](https://github.com/saad-khan-rind/nosatmosphereeffect) | Live wallpapers with transitions, wake effects, a wallpaper clock and playlists. | — | 351 | MIT | `Mob` |
+| [**Adaptive Theme**](https://github.com/xLexip/Adaptive-Theme) | Auto-switch dark theme & wallpapers using the ambient light sensor | — | 342 | GPL-3.0 | `Mob` |
+| [**AutoPie**](https://github.com/cryptrr/AutoPie) | Turn Linux commands into Android apps. | — | 336 | Apache-2.0 | `Mob` |
+| [**Let Me Downgrade**](https://github.com/DavidBerdik/Let-Me-Downgrade) | Add support for downgrading apps on Android 12 through 17. | — | 329 | AGPL-3.0 | `Mob` |
+| [**Multi Launcher ‧ Home Screen**](https://github.com/CodeWorksCreativeHub/mLauncher) | Multi Launcher ‧ Home Screen | — | 329 | GPL-3.0 | `Mob` |
+| [**TAWC**](https://github.com/wmww/tawc) | Run Linux programs on Android | — | 323 | GPL-3.0 | `Mob` |
+| [**Fokus Launcher**](https://github.com/luantak/FokusLauncher) | Minimal launcher with clock, weather, fast app search, and gesture navigation. | — | 318 | GPL-3.0 | `Mob` |
 | [**AN2Linux**](https://github.com/rootkiwi/an2linuxclient) | Sync Android notifications encrypted to a Linux desktop | — | 299 | GPL-3.0 | `Mob` |
-| [**Blue Line Console**](https://github.com/nhirokinet/bluelineconsole) | Keyboard based launcher | — | 296 | Apache-2.0 | `Mob` |
-| [**Mako**](https://github.com/rama-io/mako) | Privacy-first Android launcher designed for focus, speed, and simplicity. | — | 296 | GPL-3.0 | `Mob` |
-| [**Murine Launcher**](https://github.com/alesimula/Murine-launcher) | A modern, lightweight Launcher3 fork for an enhanced stock++ Android experience. | — | 295 | Other | `Mob` |
-| [**XScreenSaver**](https://github.com/Zygo/xscreensaver) | Standard screen saver collection shipped on most Linux and Unix systems | — | 288 | — | `Mob` |
+| [**Blue Line Console**](https://github.com/nhirokinet/bluelineconsole) | Keyboard based launcher | — | 298 | Apache-2.0 | `Mob` |
+| [**Murine Launcher**](https://github.com/alesimula/Murine-launcher) | A modern, lightweight Launcher3 fork for an enhanced stock++ Android experience. | — | 298 | Other | `Mob` |
+| [**Shizako**](https://github.com/cr1437/Shizako) | Borrow privileged Android APIs without root — Shizuku-API compatible | — | 297 | Apache-2.0 | `Mob` |
+| [**Mako**](https://github.com/rama-io/mako) | Privacy-first Android launcher designed for focus, speed, and simplicity. | — | 295 | GPL-3.0 | `Mob` |
+| [**XScreenSaver**](https://github.com/Zygo/xscreensaver) | Standard screen saver collection shipped on most Linux and Unix systems | — | 289 | — | `Mob` |
+| [**NotiFilter**](https://github.com/BURG3R5/NotiFilter) | Silence annoying notifications | — | 279 | GPL-3.0 | `Mob` |
+| [**Victoria Launcher**](https://github.com/adelmonte/victoria-launcher) | An open source Niagara Launcher alternative — a minimal, list-based home screen | — | 279 | GPL-3.0 | `Mob` |
 | [**FreezeYou!**](https://github.com/FreezeYou/FreezeYou) | Light weight app freezer without ROOT | — | 276 | Apache-2.0 | `Mob` |
-| [**NotiFilter**](https://github.com/BURG3R5/NotiFilter) | Silence annoying notifications | — | 274 | GPL-3.0 | `Mob` |
-| [**Sapio**](https://github.com/jonathanklee/Sapio) | Android apps that respect you! | — | 262 | GPL-3.0 | `Mob` |
+| [**Sapio**](https://github.com/jonathanklee/Sapio) | Android apps that respect you! | — | 263 | GPL-3.0 | `Mob` |
 | [**VoIP.ms SMS**](https://github.com/michaelkourlas/voipms-sms-client) | Popular Android messaging app for VoIP.ms, a Canadian VoIP provider | — | 260 | Apache-2.0 | `Mob` |
-| [**Victoria Launcher**](https://github.com/adelmonte/victoria-launcher) | An open source Niagara Launcher alternative — a minimal, list-based home screen | — | 259 | GPL-3.0 | `Mob` |
 | [**Logcat**](https://github.com/tananaev/rootless-logcat) | Android Logcat without Root | — | 251 | Apache-2.0 | `Mob` |
 | [**Device Connect**](https://github.com/cyanomiko/dcnnt-android) | Yet another tool to connect Android phone with desktop | — | 247 | MIT | `Mob` |
 | [**Voice Notify**](https://github.com/pilot51/voicenotify) | Spoken notifications | — | 245 | Apache-2.0 | `Mob` |
 | [**AlwaysOn \| Always On Display**](https://github.com/Domi04151309/AlwaysOn) | Android app which adds an always on display. Free, no ads and open source. | — | 239 | GPL-3.0 | `Mob` |
-| [**Dark Mode Live Wallpaper**](https://github.com/cvzi/darkmodewallpaper) | Live wallpaper that respects dark theme mode | — | 233 | GPL-3.0 | `Mob` |
-| [**Shizako**](https://github.com/cr1437/Shizako) | Borrow privileged Android APIs without root — Shizuku-API compatible | — | 231 | Apache-2.0 | `Mob` |
+| [**Dark Mode Live Wallpaper**](https://github.com/cvzi/darkmodewallpaper) | Live wallpaper that respects dark theme mode | — | 234 | GPL-3.0 | `Mob` |
 | [**SmsMatrix**](https://github.com/tijder/SmsMatrix) | Matrix SMS bridge | — | 228 | GPL-3.0 | `Mob` |
-| [**SMS2Email**](https://github.com/SMS2Email/SMS2Email) | Forwards SMS messages to SMTP (Email) server | — | 212 | Apache-2.0 | `Mob` |
-| [**Pixiv for Muzei 3**](https://github.com/yellowbluesky/PixivforMuzei3) | Best Pixiv plugin for Muzei 3 | — | 208 | GPL-3.0 | `Mob` |
-| [**AppListBackup**](https://github.com/AndroidLabs-org/AppListBackup) | Effortlessly create and manage backups of a list of your installed apps. | — | 204 | GPL-3.0 | `Mob` |
-| [**Quick Ball**](https://github.com/chayanforyou/QuickBall) | A Quick Action Ball that gives fast access to controls —volume, brightness, lock | — | 201 | GPL-3.0 | `Mob` |
+| [**SMS2Email**](https://github.com/SMS2Email/SMS2Email) | Forwards SMS messages to SMTP (Email) server | — | 215 | Apache-2.0 | `Mob` |
+| [**Pixiv for Muzei 3**](https://github.com/yellowbluesky/PixivforMuzei3) | Best Pixiv plugin for Muzei 3 | — | 207 | GPL-3.0 | `Mob` |
+| [**AppListBackup**](https://github.com/AndroidLabs-org/AppListBackup) | Effortlessly create and manage backups of a list of your installed apps. | — | 205 | GPL-3.0 | `Mob` |
+| [**Quick Ball**](https://github.com/chayanforyou/QuickBall) | A Quick Action Ball that gives fast access to controls —volume, brightness, lock | — | 203 | GPL-3.0 | `Mob` |
+| [**Clear SMS**](https://github.com/itsluminous/ClearSMS) | Privacy-first SMS app with smart inbox, finance dashboard and bill reminders | — | 195 | Apache-2.0 | `Mob` |
 | [**TouchDroid**](https://github.com/vitaminncpp/TouchDroid) | Use your Android Device as Touchpad. | — | 194 | GPL-3.0 | `Mob` |
-| [**Launcher314**](https://github.com/bearinmindcat/Launcher314) | Launcher with deep customization on a single screen | — | 190 | GPL-3.0 | `Mob` |
-| [**Beam**](https://github.com/montafra/beam) | Live battery metrics pinned to your status bar | — | 189 | MIT | `Mob` |
-| [**Clear SMS**](https://github.com/itsluminous/ClearSMS) | Privacy-first SMS app with smart inbox, finance dashboard and bill reminders | — | 187 | Apache-2.0 | `Mob` |
-| [**MaterialOS**](https://github.com/materialos/android-icon-pack) | Material Design icons for your homescreen | — | 187 | — | `Mob` |
+| [**Beam**](https://github.com/montafra/beam) | Live battery metrics pinned to your status bar | — | 192 | MIT | `Mob` |
+| [**Launcher314**](https://github.com/bearinmindcat/Launcher314) | Launcher with deep customization on a single screen | — | 192 | GPL-3.0 | `Mob` |
+| [**MaterialOS**](https://github.com/materialos/android-icon-pack) | Material Design icons for your homescreen | — | 188 | — | `Mob` |
 | [**Flashlight Tiramisu**](https://github.com/polodarb/Flashlight-Tiramisu) | An application that allows you to smoothly adjust the brightness of the flashlig | — | 186 | Apache-2.0 | `Mob` |
 | [**Android Permissions**](https://github.com/Arjun-sna/android-permission-checker-app) | Check requested permission details of all installed applications | — | 185 | Apache-2.0 | `Mob` |
-| [**WallpaperExport**](https://github.com/cvzi/WallpaperExport) | Export the current and the default wallpaper | — | 184 | GPL-3.0 | `Mob` |
-| [**kanata-tray**](https://github.com/rszyma/kanata-tray) | System tray for kanata keyboard remapper | — | 181 | GPL-3.0 | `CLI` |
-| [**Logger**](https://github.com/Sanmeet007/logger) | Track, Analyze, and Manage Your Calls | — | 179 | GPL-3.0 | `Mob` |
-| [**Couchy Launcher**](https://github.com/conreo/couchy-launcher) | A fast, private one-screen launcher | — | 178 | GPL-3.0 | `Mob` |
-| [**Lumolight: Screen & Flashlight**](https://github.com/BitMavrick/Lumolight) | Simple, modern & easy-to-use flashlight app that comes with a ton of features. | — | 176 | GPL-3.0 | `Mob` |
-| [**Messages**](https://github.com/PVOT-OSS/Messages) | A fast messaging app designed to make conversations simple and effortless | — | 176 | GPL-3.0 | `Mob` |
+| [**WallpaperExport**](https://github.com/cvzi/WallpaperExport) | Export the current and the default wallpaper | — | 185 | GPL-3.0 | `Mob` |
+| [**kanata-tray**](https://github.com/rszyma/kanata-tray) | System tray for kanata keyboard remapper | — | 182 | GPL-3.0 | `CLI` |
+| [**Couchy Launcher**](https://github.com/conreo/couchy-launcher) | A fast, private one-screen launcher | — | 181 | GPL-3.0 | `Mob` |
+| [**Logger**](https://github.com/Sanmeet007/logger) | Track, Analyze, and Manage Your Calls | — | 180 | GPL-3.0 | `Mob` |
+| [**Lumolight: Screen & Flashlight**](https://github.com/BitMavrick/Lumolight) | Simple, modern & easy-to-use flashlight app that comes with a ton of features. | — | 177 | GPL-3.0 | `Mob` |
+| [**Messages**](https://github.com/PVOT-OSS/Messages) | A fast messaging app designed to make conversations simple and effortless | — | 177 | GPL-3.0 | `Mob` |
 | [**TinyBit Launcher**](https://github.com/TBog/TBLauncher) | Small memory footprint, icon pack support, color and behaviour customizable | — | 176 | GPL-3.0 | `Mob` |
 | [**Private DNS Quick Tile**](https://github.com/joshuawolfsohn/Private-DNS-Quick-Tile) | Quickly toggle and configure Private DNS on Android 9.0+ | — | 175 | GPL-3.0 | `Mob` |
 | [**Aaaaa**](https://github.com/dkter/aaaaa) | A minimalist keyboard | — | 174 | MPL-2.0 | `Mob` |
 | [**Captive Portal Controller**](https://github.com/MuntashirAkon/CaptivePortalController) | Control how Android detects captive portal. | — | 170 | GPL-3.0 | `Mob` |
+| [**Custom RR: ROMs & Recovery**](https://github.com/monsiu/Custom-RR) | Custom ROMs, recoveries & Treble GSIs for your Android, all in one catalog. | — | 168 | GPL-3.0 | `Mob` |
 | [**Kboard**](https://github.com/adgad/kboard) | Keyboard with customisable one-click responses and powerful automation commands. | — | 168 | GPL-3.0 | `Mob` |
-| [**Clock Screensaver & Widget**](https://github.com/schorschii/FsClock-Android) | Fullscreen Analog- and Digital Clock with Alarm, Event & Battery View | — | 166 | GPL-3.0 | `Mob` |
+| [**Clock Screensaver & Widget**](https://github.com/schorschii/FsClock-Android) | Fullscreen Analog- and Digital Clock with Alarm, Event & Battery View | — | 167 | GPL-3.0 | `Mob` |
+| [**Renkin**](https://github.com/renkindevbugs/Renkin) | Make your own icon pack, on your phone | — | 167 | GPL-3.0 | `Mob` |
 | [**QQ Notification Evolution**](https://github.com/ichenhe/QQ-Notify-Evolution) | Optimize QQ notification without ROOT | — | 166 | AGPL-3.0 | `Mob` |
 | [**萊姆輸入法**](https://github.com/plateaukao/sweetlime) | A smaller better Lime (Lightweight Input Method Editor) | — | 166 | GPL-3.0 | `Mob` |
-| [**Custom RR: ROMs & Recovery**](https://github.com/monsiu/Custom-RR) | Custom ROMs, recoveries & Treble GSIs for your Android, all in one catalog. | — | 165 | GPL-3.0 | `Mob` |
+| [**Healthy Battery Charging**](https://github.com/vbresan/HealthyBatteryCharging) | Prolong the life of your battery by keeping it charged between 40% and 80% | — | 164 | MIT | `Mob` |
 | [**Simple sms remote**](https://github.com/tranquvis/SimpleSmsRemote) | Control your device by sending text messages | — | 164 | MIT | `Mob` |
 | [**GIF Live Wallpaper**](https://github.com/redwarp/gif-wallpaper) | A Live Wallpaper that will display animated GIFs as your phone background. | — | 163 | Apache-2.0 | `Mob` |
-| [**Healthy Battery Charging**](https://github.com/vbresan/HealthyBatteryCharging) | Prolong the life of your battery by keeping it charged between 40% and 80% | — | 161 | MIT | `Mob` |
-| [**EweSticker**](https://github.com/fredhappyface/android.EweSticker) | EweSticker: Sticker Keyboard for using custom stickers in messaging | — | 159 | MIT | `Mob` |
-| [**Aurynk**](https://github.com/IshuSinghSE/aurynk) | Android Mirroring Tool for Linux | — | 158 | Other | `D` |
-| [**Renkin**](https://github.com/renkindevbugs/Renkin) | Make your own icon pack, on your phone | — | 156 | GPL-3.0 | `Mob` |
+| [**EweSticker**](https://github.com/fredhappyface/android.EweSticker) | EweSticker: Sticker Keyboard for using custom stickers in messaging | — | 161 | MIT | `Mob` |
+| [**JemRec**](https://github.com/jemcik/JemRec) | Records phone, WhatsApp, Telegram, Viber and Meet calls, both sides, no root | — | 161 | Apache-2.0 | `Mob` |
+| [**Aurynk**](https://github.com/IshuSinghSE/aurynk) | Android Mirroring Tool for Linux | — | 159 | Other | `D` |
+| [**VolumeLockr**](https://github.com/jonathanklee/VolumeLockr) | Volume locker | — | 153 | GPL-3.0 | `Mob` |
 | [**SpeakThat!**](https://github.com/mitchib1440/SpeakThat) | The world's most comprehensive notification reader | — | 150 | GPL-3.0 | `Mob` |
 | [**vulsio-gost**](https://github.com/vulsio/gost) | Local CVE tracker & notification system | — | 150 | MIT | `CLI` |
-| [**VolumeLockr**](https://github.com/jonathanklee/VolumeLockr) | Volume locker | — | 149 | GPL-3.0 | `Mob` |
-| [**DSub2000**](https://github.com/paroj/DSub2000) | Android client for Subsonic servers. | — | 147 | GPL-3.0 | `Mob` |
-| [**Deskflow Android**](https://github.com/jglanz/deskflow-android) | A fully functional (90%) Deskflow client application for Android devices | — | 145 | MIT | `Mob` |
-| [**Live Wallpaper for Heroes 3**](https://github.com/IlyaPomaskin/h3lwp) | Animated Heroes 3 maps as your wallpaper | — | 144 | GPL-3.0 | `Mob` |
-| [**JemRec**](https://github.com/jemcik/JemRec) | Records phone, WhatsApp, Telegram, Viber and Meet calls, both sides, no root | — | 143 | Apache-2.0 | `Mob` |
+| [**DSub2000**](https://github.com/paroj/DSub2000) | Android client for Subsonic servers. | — | 149 | GPL-3.0 | `Mob` |
+| [**Deskflow Android**](https://github.com/jglanz/deskflow-android) | A fully functional (90%) Deskflow client application for Android devices | — | 146 | MIT | `Mob` |
+| [**Live Wallpaper for Heroes 3**](https://github.com/IlyaPomaskin/h3lwp) | Animated Heroes 3 maps as your wallpaper | — | 146 | GPL-3.0 | `Mob` |
+| [**Vulcan**](https://github.com/krishnanunnir/vulcan-launcher) | Fast 0.7 MB Android launcher — no ads, no trackers, no internet access. | — | 146 | MIT | `Mob` |
+| [**Battery Monitor**](https://github.com/tswistak/Battery-Monitor) | Monitor your device's battery status in detail in real time | — | 144 | Other | `Mob` |
+| [**CleanShare**](https://github.com/hxreborn/cleanshare) | Xposed module to clean up Android's Share Sheet | — | 142 | GPL-3.0 | `Mob` |
 | [**Cuscon**](https://github.com/MiepHD/cuscon) | This icon pack adds variety and dynamism to your Home screen | — | 142 | — | `Mob` |
-| [**BatteryBot Pro**](https://github.com/darshan-/Battery-Indicator-Pro) | Battery monitoring tool, "pro" version | — | 140 | Other | `Mob` |
-| [**CleanShare**](https://github.com/hxreborn/cleanshare) | Xposed module to clean up Android's Share Sheet | — | 139 | GPL-3.0 | `Mob` |
+| [**NovaDial**](https://github.com/dhilipmpms/NovaDial) | Unlock a secure, open-source calling experience with NovaDialer | — | 142 | GPL-3.0 | `Mob` |
+| [**BatteryBot Pro**](https://github.com/darshan-/Battery-Indicator-Pro) | Battery monitoring tool, "pro" version | — | 141 | Other | `Mob` |
 | [**Roc Droid**](https://github.com/roc-streaming/roc-droid) | Android app implementing Roc sender and receiver. Work in progress! | — | 139 | MPL-2.0 | `Mob` |
 | [**Break.Down.Timer**](https://github.com/jenspfahl/BDT) | A timer with intermediate notifications | — | 138 | MIT | `Mob` |
-| [**NovaDial**](https://github.com/dhilipmpms/NovaDial) | Unlock a secure, open-source calling experience with NovaDialer | — | 138 | GPL-3.0 | `Mob` |
-| [**Battery Monitor**](https://github.com/tswistak/Battery-Monitor) | Monitor your device's battery status in detail in real time | — | 135 | Other | `Mob` |
-| [**Phylax**](https://github.com/sfortis/phylax) | Viewer for Frigate NVR with smart URL switching and notifications | — | 133 | MIT | `Mob` |
+| [**Phylax**](https://github.com/sfortis/phylax) | Viewer for Frigate NVR with smart URL switching and notifications | — | 136 | MIT | `Mob` |
 | [**Finder**](https://github.com/Seva-coder/Finder) | Remote mobile phone searching via SMS requests. | — | 128 | GPL-3.0 | `Mob` |
 | [**Loophole**](https://github.com/shubhang-d/loophole) | One-tap Quick Settings toggle for Android Developer Options. | — | 128 | MIT | `Mob` |
 | [**Flashy**](https://github.com/Crazy-Marvin/Flashy) | Simple and Privacy-Friendly Flashlight App | — | 127 | Apache-2.0 | `Mob` |
 | [**Wave Lines Live Wallpaper**](https://github.com/markusfisch/WaveLinesWallpaper) | Wavy wallpaper | — | 127 | MIT | `Mob` |
-| [**Vulcan**](https://github.com/krishnanunnir/vulcan-launcher) | A full home screen in half a megabyte, with no internet access or trackers | — | 125 | MIT | `Mob` |
+| [**VirtualGamePad Mobile**](https://github.com/kitswas/VirtualGamePad-Mobile) | Android phone as a gamepad for your PC | — | 126 | GPL-3.0 | `Mob` |
 | [**Android 2 Linux Notifications**](https://github.com/patri9ck/a2ln-app) | A way to display Android phone notifications on Linux | — | 124 | GPL-3.0 | `Mob` |
-| [**VirtualGamePad Mobile**](https://github.com/kitswas/VirtualGamePad-Mobile) | Android phone as a gamepad for your PC | — | 124 | GPL-3.0 | `Mob` |
+| [**XFiles**](https://github.com/Local1stDotApp/XFiles) | Offline dual-pane file manager — archives, apps, root. No network permission. | — | 122 | GPL-3.0 | `Mob` |
+| [**MsgGo**](https://github.com/yztz/MsgGo) | Open source, lightweight, and modern bulk SMS tool for Android. | — | 120 | GPL-3.0 | `Mob` |
+| [**Bubble Notice**](https://github.com/GraceThings/bubble-notice-android) | A lightweight bubble notice tool, providing more intuitive notifications for the | — | 119 | GPL-3.0 | `Mob` |
 | [**Remember My Sort**](https://github.com/hxreborn/remember-my-sort) | Xposed module that persists Android file picker sort order | — | 119 | GPL-3.0 | `Mob` |
-| [**Bubble Notice**](https://github.com/GraceThings/bubble-notice-android) | A lightweight bubble notice tool, providing more intuitive notifications for the | — | 118 | GPL-3.0 | `Mob` |
-| [**MsgGo**](https://github.com/yztz/MsgGo) | Open source, lightweight, and modern bulk SMS tool for Android. | — | 118 | GPL-3.0 | `Mob` |
 | [**MBE Style**](https://github.com/meolunr/MBEStyle) | A fun icon pack | — | 116 | GPL-3.0 | `Mob` |
 | [**Notify**](https://github.com/ranfdev/Notify) | Receive notifications from ntfy.sh. | — | 115 | GPL-3.0 | `D` |
 | [**Emerald Dialer**](https://github.com/HenriDellal/emerald-dialer) | Make calls, view call log | — | 112 | GPL-3.0 | `Mob` |
 | [**A2DP Volume**](https://github.com/jroal/a2dpvolume) | Manage Bluetooth functions | — | 111 | — | `Mob` |
-| [**XFiles**](https://github.com/Local1stDotApp/XFiles) | Offline dual-pane file manager — archives, apps, root. No network permission. | — | 111 | GPL-3.0 | `Mob` |
-| [**Amadz - Calling App**](https://github.com/msusman1/Amadz) | Clean & intuitive Phone Dialer app following Material Design principles. | — | 108 | Apache-2.0 | `Mob` |
+| [**Amadz - Calling App**](https://github.com/msusman1/Amadz) | Clean & intuitive Phone Dialer app following Material Design principles. | — | 109 | Apache-2.0 | `Mob` |
 | [**Open In WhatsApp**](https://github.com/subhamtyagi/openinwa) | Open Chat in WhatsApp | — | 107 | GPL-3.0 | `Mob` |
-| [**Stanley**](https://github.com/xgouchet/Stanley) | An application explorer for developers | — | 107 | Other | `Mob` |
 | [**AutoDND**](https://github.com/im030/android_AutoDND) | A simple tool to toggle DND automatically when using specified apps. | — | 106 | AGPL-3.0 | `Mob` |
+| [**Stanley**](https://github.com/xgouchet/Stanley) | An application explorer for developers | — | 106 | Other | `Mob` |
 | [**CClauncher**](https://github.com/mlm-games/cclauncher) | Minimal home launcher that hides apps by default to reduce distractions | — | 102 | GPL-3.0 | `Mob` |
+| [**Flip 2 DND**](https://github.com/robinsrk/flip_2_dnd) | Toggle Do Not Disturb mode by flipping your phone face down | — | 102 | MIT | `Mob` |
 | [**Simlar - secure calls**](https://github.com/simlar/simlar-android) | Protect your privacy with encrypted phone calls. | — | 102 | GPL-2.0 | `Mob` |
-| [**Flip 2 DND**](https://github.com/robinsrk/flip_2_dnd) | Toggle Do Not Disturb mode by flipping your phone face down | — | 101 | MIT | `Mob` |
-| [**AuraOrbit**](https://github.com/JaiminPatel345/AuraOrbit) | Interactive 3D sphere live wallpaper with Fibonacci app distribution. | — | 97 | GPL-3.0 | `Mob` |
+| [**AuraOrbit**](https://github.com/JaiminPatel345/AuraOrbit) | Interactive 3D sphere live wallpaper with Fibonacci app distribution. | — | 98 | GPL-3.0 | `Mob` |
 | [**Nextcloud SMS**](https://github.com/nerzhul/ncsms-android) | Synchronize your SMS messages with ownCloud | — | 97 | — | `Mob` |
+| [**Notification Vault**](https://github.com/snap24/notification-vault) | A private, secure, open-source notification logger and history manager. | — | 97 | GPL-3.0 | `Mob` |
 | [**Updater for Spotify**](https://github.com/2Ra66it/updater-for-spotify) | Download the latest version of Spotify | — | 95 | MIT | `Mob` |
-| [**Notification Vault**](https://github.com/snap24/notification-vault) | A private, secure, open-source notification logger and history manager. | — | 93 | GPL-3.0 | `Mob` |
 | [**Raise To Answer**](https://github.com/TheLastProject/RaiseToAnswer) | Simply hold your phone to your ear to answer an incoming call | — | 91 | MIT | `Mob` |
 | [**Batch Uninstaller**](https://github.com/sarbajitsaha/Batch-Uninstaller) | Uninstall multiple applications at once | — | 88 | GPL-3.0 | `Mob` |
+| [**Kuaizi IME**](https://github.com/crazydan-studio/kuaizi-ime-android) | Kuaizi IME is an efficient and fast Chinese Pinyin input method editor. | — | 87 | LGPL-3.0 | `Mob` |
 | [**Timed Silence - Don't let your phone rattle you!**](https://github.com/newhinton/Timed-Silence) | An app that manages your phones volume. It will mute your phone for you! | — | 87 | GPL-3.0 | `Mob` |
-| [**Kuaizi IME**](https://github.com/crazydan-studio/kuaizi-ime-android) | Kuaizi IME is an efficient and fast Chinese Pinyin input method editor. | — | 86 | LGPL-3.0 | `Mob` |
+| [**Kinetica**](https://github.com/EZ-eta/kinetica) | Two-thumb keyboard: both thumbs swipe and tap at once. No network access. | — | 86 | GPL-3.0 | `Mob` |
+| [**Seca Contacts**](https://github.com/arditore/Seca) | Private contacts: coloured profiles, duplicate merging, no Internet access | — | 85 | GPL-3.0 | `Mob` |
 | [**Slideshow Wallpaper**](https://github.com/Doubi88/SlideshowWallpaper) | A Live Wallpaper showing a slideshow of user-selected images | — | 84 | GPL-3.0 | `Mob` |
-| [**Kinetica**](https://github.com/EZ-eta/kinetica) | Two-thumb keyboard: both thumbs swipe and tap at once. No network access. | — | 83 | GPL-3.0 | `Mob` |
 | [**LaunchTime Homescreen**](https://github.com/quaap/LaunchTime) | An easy and customizable categorizing homescreen/launcher | — | 83 | GPL-3.0 | `Mob` |
+| [**Pin It!**](https://github.com/ryonakano/pinit) | Pin portable apps to the launcher | — | 83 | GPL-3.0 | `D` |
 | [**Missed Notifications Reminder**](https://github.com/httpdispatch/MissedNotificationsReminder) | Periodical sound reminder for missed notifications | — | 82 | — | `Mob` |
-| [**Pin It!**](https://github.com/ryonakano/pinit) | Pin portable apps to the launcher | — | 82 | GPL-3.0 | `D` |
+| [**Nightbell**](https://github.com/riveerxd/nightbell) | Uptime monitoring that runs on your phone. No server, no account. | — | 82 | Apache-2.0 | `Mob` |
 | [**Folder launcher**](https://github.com/Robby-Blue/SimpleFolderLauncher) | A file structure inspired launcher | — | 81 | MIT | `Mob` |
-| [**Nightbell**](https://github.com/riveerxd/nightbell) | Uptime monitoring that runs on your phone. No server, no account. | — | 81 | Apache-2.0 | `Mob` |
-| [**Seca Contacts**](https://github.com/arditore/Seca) | Private contacts: coloured profiles, duplicate merging, no Internet access | — | 78 | GPL-3.0 | `Mob` |
 | [**ShellMS**](https://github.com/try2codesecure/ShellMS) | Send SMS via Android SDK | — | 76 | GPL-3.0 | `Mob` |
 | [**Dokuwiki Android**](https://github.com/fabienli/DokuwikiAndroid) | Access in local to your dokuwiki | — | 74 | GPL-3.0 | `Mob` |
-| [**Messages**](https://github.com/an1ndra/Messages) | Simple, private SMS messaging. Offline-first, no ads, no tracking. | — | 69 | GPL-3.0 | `Mob` |
+| [**Messages**](https://github.com/an1ndra/Messages) | Simple, private SMS messaging. Offline-first, no ads, no tracking. | — | 73 | GPL-3.0 | `Mob` |
+| [**FloatDeck**](https://github.com/kxxoling/FloatDeck) | 3D parallax live wallpaper with gyroscope sensor support | — | 70 | MIT | `Mob` |
+| [**Luncher**](https://github.com/CVasilakis/luncher) | A zero-permission, lightweight, customizable TV launcher that starts instantly. | — | 69 | MIT | `Mob` |
 | [**Torchie**](https://github.com/anselm94/Torchie-Android) | Access LED flashlight from the Volume buttons | — | 69 | GPL-2.0 | `Mob` |
+| [**Son of Hacker's Keyboard**](https://github.com/AlainKnaff/hackerskeyboard) | Son of Hacker's Keyboard: a PC style keyboard and the ideal companion for Termux | — | 68 | Apache-2.0 | `Mob` |
 | [**WakeUpScreen**](https://github.com/riko2chen/WakeUpScreen) | Wake your screen gently the moment a notification arrives | — | 68 | GPL-3.0 | `Mob` |
 | [**Pineapple Lock Screen (OSS)**](https://github.com/BLumia/pineapple-lock-screen) | Help you turn your phone screen off (lock screen) without using power button. | — | 67 | GPL-3.0 | `Mob` |
-| [**Ntfy Desktop**](https://github.com/emmaexe/ntfyDesktop) | Receive ntfy notifications | — | 66 | GPL-3.0 | `D` |
+| [**ARK-Launcher**](https://github.com/jrs8205/ARK-launcher) | A modern, customizable home-screen launcher built with Jetpack Compose | — | 65 | Apache-2.0 | `Mob` |
 | [**Fast Draw**](https://github.com/peterfajdiga/FastDraw) | A simple Android launcher with categories | — | 65 | — | `Mob` |
+| [**Ntfy Desktop**](https://github.com/emmaexe/ntfyDesktop) | Receive ntfy notifications | — | 65 | GPL-3.0 | `D` |
 | [**ServeIt**](https://github.com/many-fac3d-g0d/ServeIt) | A simple http-server on android using flutter. | — | 65 | — | `Mob` |
 | [**Sound Quick Settings**](https://github.com/SimonMarquis/Android-SoundQuickSettings) | A simple Quick Settings Tile to control the sound volume. | — | 65 | GPL-2.0 | `Mob` |
-| [**ARK-Launcher**](https://github.com/jrs8205/ARK-launcher) | A modern, customizable home-screen launcher built with Jetpack Compose | — | 64 | Apache-2.0 | `Mob` |
-| [**Luncher**](https://github.com/CVasilakis/luncher) | A zero-permission, lightweight, customizable TV launcher that starts instantly. | — | 64 | MIT | `Mob` |
-| [**FloatDeck**](https://github.com/kxxoling/FloatDeck) | 3D parallax live wallpaper with gyroscope sensor support | — | 63 | MIT | `Mob` |
+| [**Tideo Auto Brightness**](https://github.com/faded-penguin021/Tideo-Auto-Brightness) | A glass-box replacement for Android's adaptive brightness | — | 64 | MIT | `Mob` |
 | [**Volume Control**](https://github.com/punksta/volume_control_android) | Simple volume control application without unnecessary features | — | 63 | MIT | `Mob` |
-| [**Son of Hacker's Keyboard**](https://github.com/AlainKnaff/hackerskeyboard) | Son of Hacker's Keyboard: a PC style keyboard and the ideal companion for Termux | — | 62 | Apache-2.0 | `Mob` |
 | [**10-bit Clock Widget**](https://github.com/ashutoshgngwr/10-bitClockWidget) | A beautiful BCD clock for your home screen | — | 61 | GPL-3.0 | `Mob` |
+| [**AppShelf**](https://github.com/Xtratter/appshelf) | List of installed apps with sources — save, sync and restore on a new phone | — | 60 | GPL-3.0 | `Mob` |
 | [**DozeOff**](https://github.com/adolfintel/DozeOff) | Disable Doze on your rooted Android device | — | 60 | GPL-3.0 | `Mob` |
-| [**Tideo Auto Brightness**](https://github.com/faded-penguin021/Tideo-Auto-Brightness) | A glass-box replacement for Android's adaptive brightness | — | 60 | MIT | `Mob` |
-| [**GifBoard**](https://github.com/gifboard/gifboard) | Search and share GIFs directly from your keyboard. | — | 59 | GPL-3.0 | `Mob` |
+| [**GifBoard**](https://github.com/gifboard/gifboard) | Search and share GIFs directly from your keyboard. | — | 60 | GPL-3.0 | `Mob` |
 | [**Battery Notification**](https://github.com/TylerWilliamson/BatteryNotification) | Battery stats at a glance! | — | 58 | GPL-3.0 | `Mob` |
 | [**Hex Launcher**](https://github.com/MrMannWood/launcher) | A minimalist launcher that puts your apps under your thumb | — | 58 | Apache-2.0 | `Mob` |
+| [**SpamBlocker Extended (Call/SMS/Notification)**](https://github.com/KerballOne/SpamBlocker-Extended) | Spam Call/SMS/Notification blocker | — | 57 | MIT | `Mob` |
 | [**Notification Cron**](https://github.com/fi3te/NotificationCron) | Scheduling recurring notifications on your phone | — | 56 | GPL-3.0 | `Mob` |
-| [**Operator**](https://github.com/by-architect/Operator) | List and kill processes that consume a lot of resources | — | 55 | — | `Mob` |
+| [**Operator**](https://github.com/by-architect/Operator) | List and kill processes that consume a lot of resources | — | 56 | — | `Mob` |
+| [**AppList**](https://github.com/StarGW-net/app-list) | A free simple app to list all Apps | — | 55 | Apache-2.0 | `Mob` |
 | [**PaperLaunch: Side launcher**](https://github.com/devmil/PaperLaunch) | Side launcher in material design that launches apps with one gesture | — | 55 | Apache-2.0 | `Mob` |
-| [**SpamBlocker Extended (Call/SMS/Notification)**](https://github.com/KerballOne/SpamBlocker-Extended) | Spam Call/SMS/Notification blocker | — | 55 | MIT | `Mob` |
-| [**AppList**](https://github.com/StarGW-net/app-list) | A free simple app to list all Apps | — | 54 | Apache-2.0 | `Mob` |
 | [**SMS Scheduler**](https://github.com/yeriomin/SmsScheduler) | Lets you schedule an sms to be sent at a specific time | — | 53 | GPL-2.0 | `Mob` |
-| [**AppShelf**](https://github.com/Xtratter/appshelf) | List of installed apps with sources — save, sync and restore on a new phone | — | 50 | GPL-3.0 | `Mob` |
 | [**Average data usage widget**](https://github.com/TrianguloY/Average-data-usage-widget) | Check your data usage and compare it with an indicator of the average usage. | — | 50 | MIT | `Mob` |
+| [**RemotePhone**](https://github.com/dpk404/remote-phone) | Mirror and control your Android phone from a computer over WiFi | — | 50 | MIT | `Mob` |
+| [**SearchLauncher**](https://github.com/ontola/searchlauncher) | Keyboard-first launcher. Search apps, contacts and the web, browse without ads | — | 50 | MIT | `Mob` |
 | [**Snow**](https://github.com/baitmooth/snow) | A monotone icon pack. | — | 50 | GPL-3.0 | `Mob` |
-| [**SearchLauncher**](https://github.com/ontola/searchlauncher) | Keyboard-first launcher. Search apps, contacts and the web, browse without ads | — | 48 | MIT | `Mob` |
+| [**AODLed**](https://github.com/7Ds7/AODLed) | A notification LED for phones without one, drawn on the always-on display | — | 49 | GPL-3.0 | `Mob` |
+| [**Momiji**](https://github.com/yazanj082/momiji) | Unofficial Remote Play: play your PS5 or PS4 on Android, at home and away | — | 48 | AGPL-3.0 | `Mob` |
 | [**Your very own Sun!**](https://github.com/ghisguth/sunlight) | Live wallpaper | — | 48 | Other | `Mob` |
-| [**RemotePhone**](https://github.com/dpk404/remote-phone) | Mirror and control your Android phone from a computer over WiFi | — | 47 | MIT | `Mob` |
+| [**Zinna-IME**](https://github.com/soichi11208/Zinna-IME) | Offline Japanese keyboard with mozc conversion, flick and qwerty | — | 48 | Other | `Mob` |
 | [**Candle**](https://github.com/elastic-rock/Candle) | A display flashlight | — | 46 | GPL-3.0 | `Mob` |
 | [**Alertly**](https://github.com/lightningcpu/Alertly) | Get notified only of important notifications. | — | 45 | Apache-2.0 | `Mob` |
-| [**Zinna-IME**](https://github.com/soichi11208/Zinna-IME) | Offline Japanese keyboard with mozc conversion, flick and qwerty | — | 45 | Other | `Mob` |
 | [**Dark theme**](https://github.com/phstudio2/Darktheme) | Activate dark theme on your device. | — | 44 | GPL-3.0 | `Mob` |
-| [**Momiji**](https://github.com/yazanj082/momiji) | Unofficial Remote Play: play your PS5 or PS4 on Android, at home and away | — | 44 | AGPL-3.0 | `Mob` |
+| [**Slate**](https://github.com/roufsyed/Slate-Minimal-Launcher) | Minimal text-only Android home screen. No icons. No analytics. Zero network. | — | 44 | MIT | `Mob` |
+| [**KeliBoard**](https://github.com/GPLaider/KeliBoard) | Customizable open-source keyboard | — | 43 | GPL-3.0 | `Mob` |
 | [**Muzei Pixiv Source**](https://github.com/james58899/MuzeiPixivSource) | Fetch illustration from Pixiv and provides them as a wallpaper source for muzei | — | 43 | MIT | `Mob` |
 | [**Windy Live Wallpaper**](https://github.com/pgaskin/windy) | Android live wallpaper visualizing local wind patterns | — | 43 | AGPL-3.0 | `Mob` |
-| [**Slate**](https://github.com/roufsyed/Slate-Minimal-Launcher) | Minimal text-only Android home screen. No icons. No analytics. Zero network. | — | 42 | MIT | `Mob` |
 | [**CodeCatcher**](https://github.com/headersalreadysent/tinycodecatcher) | Filter Sms Messages and Automate Your Device | — | 41 | GPL-3.0 | `Mob` |
 | [**MicroPinner**](https://github.com/dotWee/MicroPinner) | Test and customize the statusbar | — | 41 | WTFPL | `Mob` |
+| [**SysReadout Launcher**](https://github.com/AndSni/SysReadout-Launcher) | Minimal launcher that turns your home screen into a live system monitor | — | 41 | GPL-3.0 | `Mob` |
 | [**watch-sim**](https://github.com/alloy/watch-sim) | Command-line WatchKit application launcher | — | 41 | MIT | `CLI` |
+| [**Video Live Wallpaper**](https://github.com/codeg0blin/video-live-wallpaper) | Set a video or animated GIF as a looping live wallpaper | — | 39 | Apache-2.0 | `Mob` |
 | [**NeatLauncher**](https://github.com/moehriegitt/NeatLauncher) | A neat and convenient launcher without icons. | — | 38 | BSD-2-Clause | `Mob` |
-| [**Video Live Wallpaper**](https://github.com/codeg0blin/video-live-wallpaper) | Set a video or animated GIF as a looping live wallpaper | — | 38 | Apache-2.0 | `Mob` |
+| [**Cyclauncher**](https://github.com/msbluesnow/Cyclauncher) | Ergonomic one-handed launcher with side alphabet grid, tags & widgets | — | 37 | GPL-3.0 | `Mob` |
 | [**Otic**](https://github.com/sakethpathike/Otic) | Minimal Android app to stream microphone input to the local network. | — | 37 | MIT | `Mob` |
+| [**Palette-Cycle**](https://github.com/ManApart/palette-cycle) | Live Wallpaper with art from Mark Ferrari and Joseph Huckaby's Canvas Cycle Demo | — | 37 | GPL-3.0 | `Mob` |
 | [**SSHBorg**](https://github.com/payne1982/sshborg) | SSH & SFTP client for cyborgs and Android. No ads, no tracking, no cloud. | — | 37 | GPL-3.0 | `Mob` |
-| [**SysReadout Launcher**](https://github.com/AndSni/SysReadout-Launcher) | Minimal launcher that turns your home screen into a live system monitor | — | 37 | GPL-3.0 | `Mob` |
-| [**Cyclauncher**](https://github.com/msbluesnow/Cyclauncher) | Ergonomic one-handed launcher with side alphabet grid, tags & widgets | — | 36 | GPL-3.0 | `Mob` |
-| [**Palette-Cycle**](https://github.com/ManApart/palette-cycle) | Live Wallpaper with art from Mark Ferrari and Joseph Huckaby's Canvas Cycle Demo | — | 36 | GPL-3.0 | `Mob` |
+| [**Activity Trace**](https://github.com/DavidNeurieder/ActivityTrace) | Find something you saw on your phone — privately and on-device. | — | 36 | GPL-3.0 | `Mob` |
 | [**PhotoPhase**](https://github.com/jruesga/PhotoPhase) | Tiled images wallpaper | — | 36 | Apache-2.0 | `Mob` |
-| [**Activity Trace**](https://github.com/DavidNeurieder/ActivityTrace) | Find something you saw on your phone — privately and on-device. | — | 34 | GPL-3.0 | `Mob` |
+| [**KeyTab**](https://github.com/piot5/keytab) | Keyboard (IME) with tabbed file manager, offline word prediction and TAB key. | — | 35 | MIT | `Mob` |
+| [**Ntfyr**](https://github.com/tobagin/Ntfyr) | Receive and send ntfy notifications | — | 35 | GPL-3.0 | `D` |
+| [**BlackCandy**](https://github.com/blackcandy-org/app) | Black Candy for Android | — | 34 | MIT | `Mob` |
+| [**KeepADB**](https://github.com/m00sfett/KeepADB) | Keep Wifi-ADB active and toggle it from a tile or widget | — | 34 | AGPL-3.0 | `Mob` |
+| [**SOS Ring**](https://github.com/JackRushante/SOSRing) | Make VIP calls and messages audible even in Silent/DND | — | 34 | Other | `Mob` |
 | [**Sound Toggle**](https://github.com/grmasa/Sound-Toggle) | Quickly switch the audio mode of your device | — | 34 | GPL-3.0 | `Mob` |
-| [**BlackCandy**](https://github.com/blackcandy-org/app) | Black Candy for Android | — | 33 | MIT | `Mob` |
-| [**KeepADB**](https://github.com/m00sfett/KeepADB) | Keep Wifi-ADB active and toggle it from a tile or widget | — | 33 | AGPL-3.0 | `Mob` |
-| [**KeyTab**](https://github.com/piot5/keytab) | Keyboard (IME) with tabbed file manager, offline word prediction and TAB key. | — | 33 | MIT | `Mob` |
 | [**Materials Live Wallpaper**](https://github.com/Reminimalism/MaterialsLiveWallpaper) | A live wallpaper that renders materials | — | 33 | GPL-3.0 | `Mob` |
+| [**Scratchpad Launcher**](https://github.com/mstcgalis/scratchpad-launcher) | A minimal launcher with an always-visible scratchpad. Zero ads. | — | 33 | GPL-3.0 | `Mob` |
 | [**Torchlight (Privacy Friendly)**](https://github.com/SecUSo/privacy-friendly-torchlight) | (SECUSO) Torchlight app with minimal permissions (CAMERA) and no advertisement | — | 33 | GPL-3.0 | `Mob` |
 | [**Milki Launcher**](https://github.com/milkiLabs/launcher) | Android launcher with multi-source search | — | 32 | GPL-3.0 | `Mob` |
-| [**Ntfyr**](https://github.com/tobagin/Ntfyr) | Receive and send ntfy notifications | — | 32 | GPL-3.0 | `D` |
-| [**Scratchpad Launcher**](https://github.com/mstcgalis/scratchpad-launcher) | A minimal launcher with an always-visible scratchpad. Zero ads. | — | 32 | GPL-3.0 | `Mob` |
-| [**SOS Ring**](https://github.com/JackRushante/SOSRing) | Make VIP calls and messages audible even in Silent/DND | — | 32 | Other | `Mob` |
 | [**BatteryBot**](https://github.com/darshan-/Battery-Indicator-Free) | Battery monitoring tool, "free" version | — | 31 | Other | `Mob` |
 | [**BatteryTemperatureDisplay**](https://github.com/Eb43/batterytemperature) | Temperature monitor and logging to prevent overheating, damage, and safety risks | — | 31 | GPL-3.0 | `Mob` |
 | [**Dialer for Pebble**](https://github.com/matejdro/PebbleDialer-Android) | Client for the PebbleDialer watchapp | — | 31 | GPL-3.0 | `Mob` |
 | [**MinkLauncher OpenSource**](https://github.com/katoaapps/openminilaunch) | A minimal, keyboard-first Android home-screen launcher | — | 31 | Apache-2.0 | `Mob` |
 | [**OnePlus Flash Control**](https://github.com/Bartixxx32/Opflashcontrol-app) | Advanced LED control for OnePlus (root required) | — | 31 | Other | `Mob` |
-| [**Slauncher**](https://github.com/s4nj1th/Slauncher) | I use this launcher. | — | 30 | GPL-3.0 | `Mob` |
+| [**Slauncher**](https://github.com/s4nj1th/Slauncher) | I use this launcher. | — | 31 | GPL-3.0 | `Mob` |
+| [**BetterLauncher**](https://github.com/pierspad/BetterLauncher) | A text-based home screen with shortcuts, widgets and optional app limits. | — | 30 | GPL-3.0 | `Mob` |
+| [**SysReadout Monitor**](https://github.com/AndSni/SysReadout-Monitor) | Everything your phone reveals about itself, as a KDE Konsole terminal | — | 30 | GPL-3.0 | `Mob` |
 | [**Baby Phone**](https://github.com/babydots/babyphone) | A pretend phone app for little ones who want to practice. | — | 29 | GPL-3.0 | `Mob` |
 | [**Infomaniak kMeet**](https://github.com/Infomaniak/android-infomaniak-meet) | Free and secure videoconferencing solution | — | 29 | GPL-3.0 | `Mob` |
 | [**MemeBoard**](https://github.com/THEbluefirestudios/memeboard-fdroid) | A goofy ahh meme soundboard app for Android. | — | 29 | MIT | `Mob` |
 | [**OG Network Tools**](https://github.com/pisoj/og-nettools) | A modern network toolbox built to feel like original android apps. | — | 28 | Apache-2.0 | `Mob` |
 | [**Vibe**](https://github.com/x13a/Vibe) | Vibrate on a call answer or end | — | 28 | GPL-3.0 | `Mob` |
-| [**BetterLauncher**](https://github.com/pierspad/BetterLauncher) | A text-based home screen with shortcuts, widgets and optional app limits. | — | 27 | GPL-3.0 | `Mob` |
+| [**AdaptKey**](https://github.com/m-froehlich/adaptkey) | Privacy-first Android keyboard that learns your typing style. Fully offline. | — | 27 | GPL-3.0 | `Mob` |
 | [**Circo**](https://github.com/Mookiies/CircoIconPack) | Simple colorful icon pack | — | 27 | Apache-2.0 | `Mob` |
-| [**KeliBoard**](https://github.com/GPLaider/KeliBoard) | Customizable open-source keyboard | — | 27 | GPL-3.0 | `Mob` |
+| [**Screen Off Timer**](https://github.com/doniarifin/screen-off-timer) | Clean sleep timer to stop media and lock screen. | — | 27 | Apache-2.0 | `Mob` |
 | [**Senior Launcher**](https://github.com/tobihille/SeniorLauncher) | Launcher reduced to the essential, intended for elderly people | — | 27 | GPL-3.0 | `Mob` |
+| [**SharkDroid**](https://github.com/ziyuw-Plank/Wireshark-for-Android) | Capture and analyze network packets with Wireshark tools on Android | — | 27 | GPL-2.0 | `Mob` |
 | [**VolumeScroll**](https://github.com/YeapGuy/VolumeScroll) | Scroll anywhere using your volume buttons | — | 27 | MIT | `Mob` |
-| [**AdaptKey**](https://github.com/m-froehlich/adaptkey) | Privacy-first Android keyboard that learns your typing style. Fully offline. | — | 26 | GPL-3.0 | `Mob` |
 | [**Dhwani - Volume Control**](https://github.com/RajnishKMehta/DhwaniControl) | Restore system volume controls on devices with broken volume buttons. | — | 26 | Apache-2.0 | `Mob` |
-| [**Screen Off Timer**](https://github.com/doniarifin/screen-off-timer) | Clean sleep timer to stop media and lock screen. | — | 26 | Apache-2.0 | `Mob` |
 | [**YtAlarm**](https://github.com/turtton/YtAlarm) | A simple alarm application using ytdl-android. | — | 26 | GPL-3.0 | `Mob` |
+| [**DAVY - Daika Anime Viewer because YOLO**](https://github.com/AsfhtgkDavid/davy) | Open-source anime client for phones, Android TV & Google TV | — | 25 | AGPL-3.0 | `Mob` |
 | [**Floating Volume**](https://github.com/mkalmousli/FloatingVolume) | Control your Android device’s volume with a slider, accessible from any app. | — | 25 | GPL-3.0 | `Mob` |
+| [**Launch-R**](https://github.com/resurrectdev1/launch-r) | Find your space. | — | 25 | GPL-3.0 | `Mob` |
 | [**Launcher Studio**](https://github.com/MrArnaudMichel/launcher_studio) | Create Linux app launchers | — | 25 | MIT | `D` |
 | [**Material Flashlight**](https://github.com/garmax1/material-flashlight) | Flashlight with some cool features | — | 25 | Apache-2.0 | `Mob` |
 | [**Muzei Ghibli**](https://github.com/eboudrant/net.ebt.muzei.miyazaki) | Show pictures from Studio Ghibli (Muzei) | — | 25 | Apache-2.0 | `Mob` |
-| [**SharkDroid**](https://github.com/ziyuw-Plank/Wireshark-for-Android) | Capture and analyze network packets with Wireshark tools on Android | — | 25 | GPL-2.0 | `Mob` |
 | [**DroidStress**](https://github.com/TranslucentFoxHuman/DroidStress) | Simple CPU Stress test tool for Android | — | 24 | GPL-3.0 | `Mob` |
+| [**Nyan**](https://github.com/powerje/NyanDroid) | 8-bit wallpaper | — | 24 | Apache-2.0 | `Mob` |
 | [**VolumeX**](https://github.com/snap24/volumeX) | Simple volume control via Quick Settings | — | 24 | Apache-2.0 | `Mob` |
 | [**Zade's wallpaper**](https://github.com/zadeviggers/wallpaper) | Draw on your home screen with coloured shapes | — | 24 | AGPL-3.0 | `Mob` |
-| [**Launch-R**](https://github.com/resurrectdev1/launch-r) | Find your space. | — | 23 | GPL-3.0 | `Mob` |
 | [**Muzei - Bing Image of the Day**](https://github.com/devmil/muzei-bingimageoftheday) | A Muzei art source that retrieves the Bing image of the day | — | 23 | Apache-2.0 | `Mob` |
 | [**NoAd Battery Calibrator [ROOT]**](https://github.com/phrogg/BatteryCalibrator) | Removes old battery configurations to fix software related issues | — | 23 | GPL-3.0 | `Mob` |
-| [**Nyan**](https://github.com/powerje/NyanDroid) | 8-bit wallpaper | — | 23 | Apache-2.0 | `Mob` |
-| [**SysReadout Monitor**](https://github.com/AndSni/SysReadout-Monitor) | Everything your phone reveals about itself, as a KDE Konsole terminal | — | 23 | GPL-3.0 | `Mob` |
+| [**TV Launcher**](https://github.com/wiiguy/lightweight_androidtv_launcher) | Lightweight, low-RAM Android TV home launcher | — | 23 | Other | `Mob` |
 | [**Appstract Icon Pack**](https://github.com/yangchoo/Appstract) | Abstract icon pack with 590 hand-designed icons | — | 22 | Apache-2.0 | `Mob` |
 | [**Conscrypt Provider**](https://github.com/mendhak/Conscrypt-Provider) | Conscrypt Provider provides TLS 1.3 to apps supporting older Android devices | — | 22 | MIT | `Mob` |
-| [**DAVY - Daika Anime Viewer because YOLO**](https://github.com/AsfhtgkDavid/davy) | Open-source anime client for phones, Android TV & Google TV | — | 22 | AGPL-3.0 | `Mob` |
-| [**TV Launcher**](https://github.com/wiiguy/lightweight_androidtv_launcher) | Lightweight, low-RAM Android TV home launcher | — | 22 | Other | `Mob` |
 | [**Call Limiter**](https://github.com/Thiru-Malai/CallLimiter) | Limit call duration per contact and automatically hang up when time is up | — | 21 | GPL-3.0 | `Mob` |
 | [**Micro Timer**](https://github.com/dubrowgn/micro-timer) | A tiny, microwave-inspired timer app for Android | — | 21 | MIT | `Mob` |
 | [**RomanDigital**](https://github.com/dfyockey/RomanDigital) | Digital Clock App and Widget with Roman Numeral Display | — | 21 | Apache-2.0 | `Mob` |
 | [**Alt Launcher**](https://github.com/tabletradio/altlauncher) | Launch apps on boot and fastboot on Phoenix Android (and similar) radios | — | 20 | Apache-2.0 | `Mob` |
 | [**Contextium**](https://github.com/xcy7e/Contextium) | Configurable Android context menu helper | — | 20 | GPL-3.0 | `Mob` |
 | [**Fit Notifications**](https://github.com/abhijitvalluri/fitnotifications) | Enable all notifications for compatible Fitbit devices | — | 20 | Apache-2.0 | `Mob` |
+| [**ReteClock**](https://github.com/rubidus-api/reteclock_apk) | Full-screen digital clock and dock screensaver for old Android phones. | — | 20 | Other | `Mob` |
 | [**SecondsClock**](https://github.com/rparkins999/AndroidSecondsClock) | Clock with seconds as widget or fullscreen | — | 20 | GPL-3.0 | `Mob` |
 | [**TV Remote**](https://github.com/erenseymen/android-tv-remote) | Control an Android TV over the network via ADB | — | 20 | GPL-3.0 | `D` |
 | [**Brownian Particles Live Wallpaper**](https://github.com/DerGenaue/BrownianParticles) | Live Wallpaper simulating the brownian motion of particles in laser light | — | 19 | Apache-2.0 | `Mob` |
+| [**FoxAppMemo**](https://github.com/soraiyu/foxappmemo) | Track, rate, and tag your Android apps with memos. No internet required. | — | 19 | MIT | `Mob` |
+| [**MultiBooter**](https://github.com/werimsoln/MultiBooter) | Create bootable USB media and boot PCs directly from Android. | — | 19 | GPL-3.0 | `Mob` |
 | [**Nebula HDR screensaver**](https://github.com/jordanade/Nebula) | GPU-accelerated HDR nebula fly-through screensaver | — | 19 | GPL-3.0 | `Mob` |
-| [**ReteClock**](https://github.com/rubidus-api/reteclock_apk) | Full-screen digital clock and dock screensaver for old Android phones. | — | 19 | Other | `Mob` |
-| [**MultiBooter**](https://github.com/werimsoln/MultiBooter) | Create bootable USB media and boot PCs directly from Android. | — | 18 | GPL-3.0 | `Mob` |
+| [**HomeTiles**](https://github.com/timkicker/hometiles) | Big, calm home screen with phone and messages built in | — | 18 | GPL-3.0 | `Mob` |
+| [**MTS Dialer (cz.mts.phone)**](https://github.com/martintobola-cz/czmtsphone) | Phone app (calling, blocking, contacts) that you’ll love ! | — | 18 | GPL-3.0 | `Mob` |
+| [**Slate**](https://github.com/braniik/slate) | Minimal customisable launcher. A blank slate where your apps go anywhere. | — | 18 | MIT | `Mob` |
 | [**Text Torch**](https://github.com/mileskrell/text-torch) | Shine a light on your texting behavior | — | 18 | GPL-3.0 | `Mob` |
 | [**CountAway**](https://github.com/santirodriguez/CountAway) | Count days to or from dates with local home-screen widgets | — | 17 | Apache-2.0 | `Mob` |
-| [**FoxAppMemo**](https://github.com/soraiyu/foxappmemo) | Track, rate, and tag your Android apps with memos. No internet required. | — | 17 | MIT | `Mob` |
 | [**SD Contacts**](https://github.com/vmx/sdcontacts) | Automatically store your contacts to your SD card | — | 17 | Apache-2.0 | `Mob` |
-| [**Slate**](https://github.com/braniik/slate) | Minimal customisable launcher. A blank slate where your apps go anywhere. | — | 17 | MIT | `Mob` |
 | [**Fairphone Moments**](https://github.com/althafvly/fairphone-moments) | Fairphone Moments a minimalist way to use your phone with less distraction. | — | 16 | Other | `Mob` |
-| [**HomeTiles**](https://github.com/timkicker/hometiles) | Big, calm home screen with phone and messages built in | — | 16 | GPL-3.0 | `Mob` |
-| [**MTS Dialer (cz.mts.phone)**](https://github.com/martintobola-cz/czmtsphone) | Phone app (calling, blocking, contacts) that you’ll love ! | — | 16 | GPL-3.0 | `Mob` |
 | [**Psychphinder**](https://github.com/daih27/psychphinder) | A searcher for the TV show Psych. | — | 16 | GPL-3.0 | `Mob` |
 | [**TmtLauncher**](https://github.com/tinnamchoi/tmtLauncher) | Minimalist Android Launcher \| made by Timothy Choi | — | 16 | GPL-3.0 | `Mob` |
 | [**Floating Mute**](https://github.com/mkalmousli/FloatingMute) | Quickly mute and unmute your device. | — | 15 | GPL-3.0 | `Mob` |
+| [**Libre SMS Backup**](https://github.com/AshkanRafiee/Libre-SMS-Backup) | Private backups of SMS, MMS, and call logs with optional encryption. | — | 15 | GPL-3.0 | `Mob` |
+| [**Message487**](https://github.com/andre487/AndroidMessage487) | Forward Android notifications, images and SMS to n8n or your webhook | — | 15 | MIT | `Mob` |
 | [**MidnightBeam**](https://github.com/MadeinTaly/midnightbeam) | Screen dimmer and warm filter for Android TV, with phone remote and schedule | — | 15 | MIT | `Mob` |
 | [**Pixel Tag Drawer**](https://github.com/iwadjp/pixel-tag-drawer) | Organize and launch Android apps with tags and usage-based sorting. | — | 15 | MIT | `Mob` |
+| [**Wallpaper Moe**](https://github.com/LeeeeT/WallpaperMoe) | Changes your wallpaper from online collections, a folder or your favorites | — | 15 | MIT | `Mob` |
+| [**AoD: Notification Light**](https://github.com/zoff99/aod) | Notification light for phones without an LED. No root, no internet, no ads. | — | 14 | GPL-3.0 | `Mob` |
 | [**Earth View for Muzei**](https://github.com/RafhaanShah/Earth-View-Muzei) | Google Earth View plugin for Muzei | — | 14 | MIT | `Mob` |
-| [**Message487**](https://github.com/andre487/AndroidMessage487) | Forward Android notifications, images and SMS to n8n or your webhook | — | 14 | MIT | `Mob` |
+| [**Matrix Rain Live Wallpaper**](https://github.com/kushchou/matrixrain) | Customizable Matrix code rain live wallpaper with 6 themes & true OLED black. | — | 14 | MIT | `Mob` |
 | [**Night Mode Enabler**](https://github.com/MichaelEvans/NightModeEnabler) | Enable NightMode on Android7+ | — | 14 | Apache-2.0 | `Mob` |
 | [**The Verge wallpapers for Muzei**](https://github.com/sal0max/muzei-thevergewallpapers) | All the awesome wallpapers of The Verge for Muzei. | — | 14 | GPL-3.0 | `Mob` |
-| [**AoD: Notification Light**](https://github.com/zoff99/aod) | Notification light for phones without an LED. No root, no internet, no ads. | — | 13 | GPL-3.0 | `Mob` |
+| [**Decibel: Volume Booster**](https://github.com/rag-creation/numio-decibel) | Make your phone louder. Volume booster for speakers, videos and calls. No ads. | — | 13 | GPL-3.0 | `Mob` |
 | [**Japanese Traditional Time**](https://github.com/aragaer/jtt_android) | Clock widget | — | 13 | MIT | `Mob` |
 | [**Keep SIM Alive**](https://github.com/kotowski-app/keepsimalive) | Scheduled keep-alive SMS so prepaid, roaming or backup SIMs stay active | — | 13 | GPL-3.0 | `Mob` |
 | [**ProximitySensorFix**](https://github.com/marcolettieri/proximitycallfix) | Simple fix for during call proximity sensor issues | — | 13 | GPL-3.0 | `Mob` |
@@ -381,9 +386,9 @@
 | [**Voltascano**](https://github.com/Eb43/bateryvoltagedisplay) | Voltascano shows battery voltage in the system status bar | — | 13 | GPL-3.0 | `Mob` |
 | [**Zham**](https://github.com/haykh/zham) | Offline world clock with a home-screen widget and time-zone converter. | — | 13 | GPL-3.0 | `Mob` |
 | [**AppStow**](https://github.com/1260er/AppStow) | Organize and launch apps, websites, web apps and deep links | — | 12 | GPL-3.0 | `Mob` |
-| [**Decibel: Volume Booster**](https://github.com/rag-creation/numio-decibel) | Make your phone louder. Volume booster for speakers, videos and calls. No ads. | — | 12 | GPL-3.0 | `Mob` |
-| [**Libre SMS Backup**](https://github.com/AshkanRafiee/Libre-SMS-Backup) | Private backups of SMS, MMS, and call logs with optional encryption. | — | 12 | GPL-3.0 | `Mob` |
+| [**Assistive Menu Tool**](https://github.com/joaohouto/assistive) | Floating accessibility button with quick system actions for Android | — | 12 | MIT | `Mob` |
 | [**LiveWallpaperIt - Muzei plugin for Reddit**](https://github.com/TBog/live-wallpaper-it) | Plugin for Muzei, live wallpaper from Reddit | — | 12 | GPL-3.0 | `Mob` |
+| [**Quedalle**](https://github.com/MatthieuGrr/quedalle-launcher) | Quedalle in ads, tracking, accounts. Just a tile launcher. | — | 12 | GPL-3.0 | `Mob` |
 | [**ReteKey**](https://github.com/rubidus-api/retekey_apk) | Hangul keyboard with Esc, Tab, Ctrl and F-keys. 749 KB, one permission. | — | 12 | MIT | `Mob` |
 | [**WhatsOpen**](https://github.com/harshalbhatia/whatsopen) | Open WhatsApp chats with any number, no contact needed. | — | 12 | Apache-2.0 | `Mob` |
 | [**AFReplacer**](https://github.com/hexedit/amazfit-face-replacer) | Replace Amazfit Bip watchfaces in Mi Fit | — | 11 | GPL-3.0 | `Mob` |
@@ -392,24 +397,21 @@
 | [**GlyphPort**](https://github.com/SebiAi/GlyphPort) | Port Nothing® Glyph Compositions between phones | — | 11 | GPL-3.0 | `Mob` |
 | [**GoL Screensaver**](https://github.com/hbmartin/onyx-boox-screensaver-gol) | Conway's Game of Life screensaver for Onyx Boox devices | — | 11 | MIT | `Mob` |
 | [**JioFi Battery Notifier**](https://github.com/Parveshdhull/Android-JioFi-Battery-Notifier) | Battery Notifier for JioFi Device with battery Icon in Notification and Alerts | — | 11 | Apache-2.0 | `Mob` |
-| [**Quedalle**](https://github.com/MatthieuGrr/quedalle-launcher) | Quedalle in ads, tracking, accounts. Just a tile launcher. | — | 11 | GPL-3.0 | `Mob` |
 | [**Quick Settings Sound Profile**](https://github.com/CurryPlayer/quick-settings-sound-profile) | Change your sound profile (ring, vibrate, mute) via a Quick Settings tile. | — | 11 | GPL-3.0 | `Mob` |
 | [**Unmukto**](https://github.com/maifeeulasad/unmukto) | An offline Bengali keyboard using the Probhat layout. No permissions. | — | 11 | GPL-3.0 | `Mob` |
-| [**Wallpaper Moe**](https://github.com/LeeeeT/WallpaperMoe) | Changes your wallpaper from online collections, a folder or your favorites | — | 11 | MIT | `Mob` |
 | [**ADBio**](https://github.com/yoshi1123/adbio) | Widget that enables/disables the Android Debug Bridge (ADB) | — | 10 | GPL-3.0 | `Mob` |
-| [**Assistive Menu Tool**](https://github.com/joaohouto/assistive) | Floating accessibility button with quick system actions for Android | — | 10 | MIT | `Mob` |
 | [**Coma Phone**](https://github.com/yardenac/comaphone) | Auto-answers calls on speakerphone. Always hear your friends talk, even while in | — | 10 | MIT | `Mob` |
 | [**HexColorTime Wallpaper**](https://github.com/urtxintxa/HexColorTime) | Set the wallpaper color based on time hex value | — | 10 | GPL-3.0 | `Mob` |
 | [**nbimg**](https://github.com/poliva/nbimg) | Smartphone boot splash screen converter for Android and winCE | — | 10 | GPL-3.0 | `CLI` |
 | [**SmsReply**](https://github.com/kzolti/sms-reply) | Automatic SMS replies with customizable templates | — | 10 | MIT | `Mob` |
 | [**Touch Torch**](https://github.com/SoftcodingForYou/touchtorch) | Control your device's flashlight with the tip of your finger | — | 10 | BSD-3-Clause | `Mob` |
 | [**APODroid**](https://github.com/buerlino/APODroid) | Sets NASA's pictures of the day as your wallpaper, on its own | — | 9 | GPL-3.0 | `Mob` |
+| [**Ethic One Call**](https://github.com/IDEH-Labs/ethic-one-call) | Lend your phone for one call while keeping the rest private. | — | 9 | GPL-3.0 | `Mob` |
 | [**Hoplite Polytonic Greek Keyboard**](https://github.com/jeremymarch/HopliteKB-Android) | A keyboard extension which allows the user to type in Polytonic Greek | — | 9 | GPL-3.0 | `Mob` |
 | [**Accessibility Button Launcher**](https://github.com/pedronveloso/a11y-button-launcher-android) | Assign one app or app shortcut to the Android accessibility button | — | 8 | Apache-2.0 | `Mob` |
 | [**AutoNotify**](https://github.com/zehuanli/AutoNotify) | Relay notifications of any apps to Android Auto | — | 8 | MIT | `Mob` |
 | [**Debug Mode Widget**](https://github.com/digitalby/android-debug-mode) | Home screen widget showing USB and wireless ADB debug status at a glance. | — | 8 | MIT | `Mob` |
 | [**Easy-phone**](https://github.com/Paullux/HOSDVK-EasyPhone) | Accessibility helper for the elderly or visually impaired. | — | 8 | GPL-3.0 | `Mob` |
-| [**Ethic One Call**](https://github.com/IDEH-Labs/ethic-one-call) | Lend your phone for one call while keeping the rest private. | — | 8 | GPL-3.0 | `Mob` |
 | [**Metric Time**](https://github.com/mannyamorim/metrictime) | Shows the current metric time in a widget on the home screen | — | 8 | MIT | `Mob` |
 | [**Stratum 0 Widget**](https://github.com/Valodim/Stratum0Widget) | Status Widget for Stratum 0, Hackerspace Braunschweig | — | 8 | GPL-2.0 | `Mob` |
 | [**CallScope**](https://github.com/clintmoyer/callscope) | Local-first call log analytics | — | 7 | GPL-3.0 | `Mob` |
@@ -421,6 +423,8 @@
 | [**Ethic Keyboard**](https://github.com/IDEH-Labs/ethic-keyboard) | An app for those who only need a keyboard and nothing more | — | 6 | Other | `Mob` |
 | [**Ezhuthola: Malayalam Keyboard**](https://github.com/rag-creation/ezhuthola) | Type Malayalam in Manglish. No ads, no tracking, no internet. | — | 6 | GPL-3.0 | `Mob` |
 | [**Hue Widgets**](https://github.com/ZiiS/huewidgets) | Fast control of Philips Hue Lighting. | — | 6 | GPL-3.0 | `Mob` |
+| [**Kitty Launcher**](https://github.com/rwsmith1234/kitty-launcher) | A fast, private one-screen launcher | — | 6 | GPL-3.0 | `Mob` |
+| [**Latarka**](https://github.com/SebastianKuniec/Latarka) | Toggle flashlight with a shake gesture | — | 6 | GPL-3.0 | `Mob` |
 | [**MX3 Launcher**](https://github.com/evilbunny2008/MX3Launcher) | Minimal launcher screen for Google TV | — | 6 | Unlicense | `Mob` |
 | [**Night Light**](https://github.com/pic38/Veilleuse) | Minimal night light, flash or screen, settings, 26 languages. | — | 6 | Other | `Mob` |
 | [**Priority Alerts**](https://github.com/saiga006/message-finder) | Informs you when receiving SMS matches with configured keywords | — | 6 | GPL-3.0 | `Mob` |
@@ -428,9 +432,9 @@
 | [**Video Screensaver**](https://github.com/schorschii/VideoScreensaver-Android) | Displays any of your own videos as a screensaver | — | 6 | — | `Mob` |
 | [**Flick行列輸入法**](https://github.com/crest247/FlickArrayKeyboard) | 本輸入法的核心主打為Flick行列輸入模式，透過flick的方式拖曳按鍵，在手機上提供更好按的行列30輸入體驗。 | — | 5 | MIT | `Mob` |
 | [**Föhnix**](https://github.com/dzmanto/foehnix) | The Foehnix weather widget aims at helping pilots with weather conditions | — | 5 | GPL-3.0 | `Mob` |
-| [**Latarka**](https://github.com/SebastianKuniec/Latarka) | Toggle flashlight with a shake gesture | — | 5 | GPL-3.0 | `Mob` |
 | [**LunaDial**](https://github.com/GT-610/lunadial) | A free, elegant and customizable clock for Android | — | 5 | GPL-3.0 | `Mob` |
 | [**MinLauncher**](https://github.com/ouj4k2q5/Minlauncher) | A minimal, ad-free Android launcher with no internet access and no tracking. | — | 5 | GPL-3.0 | `Mob` |
+| [**NASA APOD for Muzei**](https://github.com/provokateurin/muzei-apod) | NASA Astronomy Picture of the Day for Muzei | — | 5 | GPL-3.0 | `Mob` |
 | [**NetSwitch**](https://github.com/tantecky/android) | Connectivity widget | — | 5 | — | `Mob` |
 | [**Nightblast**](https://github.com/DubsterDev/Nightblast) | Send urgent alerts to your contacts using encrypted SMS messages | — | 5 | GPL-3.0 | `Mob` |
 | [**Volume Icon**](https://github.com/Koitharu/VolumeIcon) | Tiny Android app that show a volume icon in the status bar | — | 5 | GPL-3.0 | `Mob` |
@@ -438,19 +442,19 @@
 | [**BroadBoard**](https://github.com/galagidae/broadboard) | Large, high-contrast on-screen keyboard designed for low vision users | — | 4 | GPL-3.0 | `Mob` |
 | [**DozeOff**](https://github.com/covertwogames/dozeoff) | Fix delayed notifications. Stop Android Doze from holding back your alerts. | — | 4 | Apache-2.0 | `Mob` |
 | [**DuressKeyboardLite**](https://github.com/pofesk0/DuressKeyboardLite) | Keyboard with DuressPassword feature. | — | 4 | Unlicense | `Mob` |
-| [**NASA APOD for Muzei**](https://github.com/provokateurin/muzei-apod) | NASA Astronomy Picture of the Day for Muzei | — | 4 | GPL-3.0 | `Mob` |
 | [**NPM Mobile**](https://github.com/revocx35/ngnix_proxy_manager_mobile) | Native Android client for Nginx Proxy Manager: hosts, SSL, access lists, users | — | 4 | MIT | `Mob` |
 | [**Oriens**](https://github.com/tknv/Oriens) | Roman Timekeeping (Unequal Hours) Widget | — | 4 | GPL-3.0 | `Mob` |
 | [**ViewCarousel**](https://github.com/wandomium/ViewCarousel) | Circular carousel of user configurable views | — | 4 | GPL-3.0 | `Mob` |
+| [**BoshiamyIME (IgG Input Method)**](https://github.com/Solo-man-IGG/IgG-BoshiamyIME) | Fully offline open-source Boshiamy IME | — | 3 | GPL-3.0 | `Mob` |
 | [**ClaviRom**](https://github.com/mhuberch/clavirom) | Customizable open-source keyboard with a flavour of Swiss-Romansh | — | 3 | GPL-3.0 | `Mob` |
 | [**Hide "running in the background" Notification**](https://github.com/gloomy-ghost/sysnotifsnooze) | Hide the annoying "running in the background" notification | — | 3 | Apache-2.0 | `Mob` |
 | [**MX3 Button Mapper**](https://github.com/evilbunny2008/MX3ButtonMapper) | Remap MX3 Air Mouse remote buttons on Google TV | — | 3 | Unlicense | `Mob` |
+| [**Notificapp**](https://github.com/gaferneira/notificapp) | Automate and extract data from your notifications, entirely on-device. | — | 3 | GPL-3.0 | `Mob` |
+| [**Particles Live Wallpaper**](https://github.com/Reminimalism/ParticlesLiveWallpaper) | A live wallpaper that renders floating particles | — | 3 | GPL-3.0 | `Mob` |
 | [**SynSound**](https://github.com/Neurosyn-Dev/SYNSOUND) | Android WebView client for SynSound's hosted acoustic-analysis service | — | 3 | MIT | `Mob` |
 | [**T4 Launcher**](https://github.com/rsteube/t4-launcher) | Simple launcher with predictive text filtering | — | 3 | GPL-2.0 | `Mob` |
 | [**UnlicenseLauncher**](https://github.com/sirdeepsleep/UnlicenseLauncher) | Simple and secure FOSS launcher with fully FREE🐍 license | — | 3 | Unlicense | `Mob` |
-| [**BoshiamyIME (IgG Input Method)**](https://github.com/Solo-man-IGG/IgG-BoshiamyIME) | Fully offline open-source Boshiamy IME | — | 2 | GPL-3.0 | `Mob` |
 | [**Contact**](https://github.com/Public-Emergency-Codes/Contact) | Calling and messaging with built-in emergency tools | — | 2 | 0BSD | `Mob` |
-| [**Particles Live Wallpaper**](https://github.com/Reminimalism/ParticlesLiveWallpaper) | A live wallpaper that renders floating particles | — | 2 | GPL-3.0 | `Mob` |
 | [**NCarousel**](https://github.com/myNemy/NCarousel) | Nextcloud wallpaper carousel (WebDAV) | — | 1 | AGPL-3.0 | `Mob` |
 | [**TTime**](https://github.com/ClemPera/TTime) | Android app to calculate transfer time, data quantity and bandwidth | — | 1 | MPL-2.0 | `Mob` |
 | [**Alembicons**](https://codeberg.org/kaanelloed/Alembicons) | Icon pack creator and Arcticons companion | — | — | — | `Mob` |
@@ -489,6 +493,7 @@
 | [**L9**](https://git.sr.ht/~timofurrer/nine) | Home screen launcher for D-pad and T9 keypad phones | — | — | — | `Mob` |
 | [**Last Launcher**](https://codeberg.org/BW20/last-launcher) | Minimal text-only launcher focused on speed and simplicity | — | — | — | `Mob` |
 | [**Live Burger Wallpaper**](https://gitlab.com/samsumas/LivingBurger) | Get rid of your old boring Wallpaper and replace it with burgers and pizza | — | — | — | `Mob` |
+| [**LocalType**](https://github.com/lukeslp/localtype-android) | Offline keyboard with local predictions, accents, IPA and undoable corrections | — | 0 | Apache-2.0 | `Mob` |
 | [**LukeLauncher**](https://gitlab.com/LukeSoftware/lukelauncher) | A category based launcher | — | — | — | `Mob` |
 | [**Mars Live Wallpaper**](https://codeberg.org/mathewmolt/MarsLWP2026) | Mars, Earth, the Moon and Pluto turning in front of the Milky Way | — | — | — | `Mob` |
 | [**Mitch**](https://sr.ht/~gardenapple/mitch) | Unofficial itch.io client for Android. Buy, install, and play indie games. | — | — | — | `Mob` |
@@ -511,6 +516,7 @@
 | [**Text Launcher**](https://gitlab.com/ademar111190/textlauncher) | A lightweight Android Launcher. | — | — | — | `Mob` |
 | [**Transparent Widget**](https://gitlab.com/easwareapps/TransparentWidget/tree/HEAD) | Create transparent widgets | — | — | — | `Mob` |
 | [**Turtl**](https://gitlab.com/xphnx/icon-request-tool) | Request missing icons in your icon pack | — | — | — | `Mob` |
+| [**WaveWall**](https://gitlab.com/arielrossolato/WaveWall) | Elegant and customizable dynamic sine wave live wallpaper. | — | — | — | `Mob` |
 | [**Welefon**](https://codeberg.org/wivewa/wivewa-dialer-android) | Phone with API | — | — | — | `Mob` |
 | [**WiVeWa**](https://codeberg.org/wivewa/wivewa-android) | Client for the WiVeWa system | — | — | — | `Mob` |
 | [**Wristotle Companion**](https://codeberg.org/wristotle/wristotle-companion) | Voice control for Pebble watches — on-device by default, no account. | — | — | — | `Mob` |

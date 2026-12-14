@@ -2,11 +2,11 @@
 
 [← Full catalog](README.md) · [README](../README.md) · [Searchable site](https://kaandgnsh.github.io/use-this-instead/?k=yedek)
 
-54 entries, sorted by GitHub stars.
+55 entries, sorted by GitHub stars.
 
 | Name | What it does | Instead of | Stars | License | Type |
 |---|---|---|--:|---|---|
-| [**Restic**](https://github.com/restic/restic) ★ | Fast, encrypted, deduplicated backups to many targets. | Acronis, Backblaze | 37.8k | BSD-2-Clause | `CLI` |
+| [**Restic**](https://github.com/restic/restic) ★ | Fast, encrypted, deduplicated backups to many targets. | Acronis, Backblaze | 37.9k | BSD-2-Clause | `CLI` |
 | [**Duplicati**](https://github.com/duplicati/duplicati) ★ | Encrypted backups to cloud targets with a web UI. | Backblaze, Carbonite | 15.3k | Other | `W` `D` |
 | [**Kopia**](https://github.com/kopia/kopia) ★ | Fast, encrypted snapshot backups with a GUI. | Acronis, CrashPlan | 15.1k | Apache-2.0 | `D` `CLI` |
 | [**BorgBackup**](https://github.com/borgbackup/borg) ★ | Compressed, deduplicated, encrypted backups. | Acronis | 14k | Other | `CLI` |
@@ -36,25 +36,26 @@
 | [**bareos-client**](https://github.com/bareos/bareos) | Client for Bareos (Backup Archiving REcovery Open Sourced) | — | 1.3k | Other | `CLI` |
 | [**zrepl**](https://github.com/zrepl/zrepl) | One-stop ZFS backup & replication solution | — | 1.2k | MIT | `CLI` |
 | [**Clonezilla**](https://github.com/stevenshiau/clonezilla) ★ | Disk cloning and imaging. | Norton Ghost, Macrium Reflect | 1k | GPL-2.0 | `D` |
-| [**par2**](https://github.com/Parchive/par2cmdline) | Parchive: Parity Archive Volume Set for data recovery | — | 966 | GPL-2.0 | `CLI` |
-| [**UrBackup**](https://github.com/uroni/urbackup_backend) ★ | Client-server network backup system. | Veeam (server backup) | 960 | AGPL-3.0 | `SH` |
+| [**par2**](https://github.com/Parchive/par2cmdline) | Parchive: Parity Archive Volume Set for data recovery | — | 971 | GPL-2.0 | `CLI` |
+| [**UrBackup**](https://github.com/uroni/urbackup_backend) ★ | Client-server network backup system. | Veeam (server backup) | 969 | AGPL-3.0 | `SH` |
 | [**bupstash**](https://github.com/andrewchambers/bupstash) | Easy and efficient encrypted backups | — | 924 | MIT | `CLI` |
-| [**melt**](https://github.com/charmbracelet/melt) | Backup and restore Ed25519 SSH keys with seed words | — | 736 | MIT | `CLI` |
-| [**znapzend**](https://github.com/oetiker/znapzend) | ZFS backup with remote capabilities and mbuffer integration | — | 676 | GPL-3.0 | `CLI` |
-| [**codesnap**](https://github.com/codesnap-rs/codesnap) | Generates code snapshots in various formats | — | 577 | MIT | `CLI` |
-| [**zpaqfranz**](https://github.com/fcorbelli/zpaqfranz) | Deduplicating command-line archiver and backup tool | — | 518 | MIT | `CLI` |
+| [**melt**](https://github.com/charmbracelet/melt) | Backup and restore Ed25519 SSH keys with seed words | — | 737 | MIT | `CLI` |
+| [**znapzend**](https://github.com/oetiker/znapzend) | ZFS backup with remote capabilities and mbuffer integration | — | 677 | GPL-3.0 | `CLI` |
+| [**codesnap**](https://github.com/codesnap-rs/codesnap) | Generates code snapshots in various formats | — | 578 | MIT | `CLI` |
+| [**zpaqfranz**](https://github.com/fcorbelli/zpaqfranz) | Deduplicating command-line archiver and backup tool | — | 520 | MIT | `CLI` |
 | [**burp**](https://github.com/grke/burp) | Network backup and restore | — | 502 | Other | `CLI` |
 | [**timedog**](https://github.com/nlfiedler/timedog) | Lists files that were saved by a backup of the macOS Time Machine | — | 278 | GPL-2.0 | `CLI` |
-| [**gitbackup**](https://github.com/amitsaha/gitbackup) | Tool to backup your Bitbucket, GitHub and GitLab repositories | — | 243 | MIT | `CLI` |
+| [**gitbackup**](https://github.com/amitsaha/gitbackup) | Tool to backup your Bitbucket, GitHub and GitLab repositories | — | 244 | MIT | `CLI` |
+| [**Restoid - Backup Tool**](https://github.com/hddq/restoid) | All-in-one encrypted, deduplicated Android data backup powered by restic. | — | 237 | GPL-3.0 | `Mob` |
 | [**tarsnapper**](https://github.com/miracle2k/tarsnapper) | Tarsnap wrapper which expires backups using a gfs-scheme | — | 227 | BSD-2-Clause | `CLI` |
 | [**consul-backinator**](https://github.com/myENA/consul-backinator) | Consul backup and restoration application | — | 221 | MPL-2.0 | `CLI` |
-| [**Restoid - Backup Tool**](https://github.com/hddq/restoid) | Secure, deduplicated backup for apps and files powered by the restic engine. | — | 221 | GPL-3.0 | `Mob` |
 | [**qrkey**](https://github.com/Techwolf12/qrkey) | Generate and recover QR codes from files for offline private key backup | — | 197 | MIT | `CLI` |
 | [**scrub**](https://github.com/chaos/scrub) | Writes patterns on magnetic media to thwart data recovery | — | 95 | GPL-2.0 | `CLI` |
 | [**pinboard-notes-backup**](https://github.com/bdesham/pinboard-notes-backup) | Efficiently back up the notes you've saved to Pinboard | — | 91 | GPL-3.0 | `CLI` |
-| [**BombVault**](https://github.com/junkerderprovinz/bombvault) | Watch and open the BombVault backup servers you run yourself. | — | 83 | AGPL-3.0 | `Mob` |
+| [**BombVault**](https://github.com/junkerderprovinz/bombvault) | Watch and open the BombVault backup servers you run yourself. | — | 90 | AGPL-3.0 | `Mob` |
 | [**Backup (Privacy Friendly)**](https://github.com/SecUSo/privacy-friendly-backup) | (SECUSO) Backup Application for Privacy Friendly Apps | — | 64 | GPL-3.0 | `Mob` |
 | [**Limpazap**](https://github.com/lewtec/limpazap) | Clean old WhatsApp backups | — | 18 | MIT | `Mob` |
+| [**MyGround**](https://github.com/backmeupplz/myground) | Self-hosting platform that installs and manages apps on your own hardware with a single command, handling Docker orchestration, Tailscale/Cloudflare networking, encrypted backups and GPU passthrough. | — | 14 | MIT | `SH` |
 | [**BARIA**](https://gitlab.com/easwareapps/BARIA/tree/HEAD) | Backup And Restore Installed Apps | — | — | — | `Mob` |
 | [**Déjà Dup Backups**](https://gitlab.gnome.org/World/deja-dup) | Protect yourself from data loss | — | — | — | `D` |
 | [**JdFlatpakSnapshot**](https://codeberg.org/JakobDev/jdFlatpakSnapshot) | A Program to create Snapshots of Flatpak Apps | — | — | — | `D` |

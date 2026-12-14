@@ -2,39 +2,39 @@
 
 [← Full catalog](README.md) · [README](../README.md) · [Searchable site](https://kaandgnsh.github.io/use-this-instead/?k=proje)
 
-229 entries, sorted by GitHub stars.
+231 entries, sorted by GitHub stars.
 
 | Name | What it does | Instead of | Stars | License | Type |
 |---|---|---|--:|---|---|
-| [**Plane**](https://github.com/makeplane/plane) ★ | Sprints, cycles and roadmaps; Jira/Linear-like. | Jira, Linear | 63.9k | AGPL-3.0 | `W` `SH` |
-| [**Cal.diy (Cal.com)**](https://github.com/calcom/cal.diy) ★ | Scheduling infrastructure. | Calendly | 50.6k | MIT | `W` `SH` |
+| [**Plane**](https://github.com/makeplane/plane) ★ | Sprints, cycles and roadmaps; Jira/Linear-like. | Jira, Linear | 64.2k | AGPL-3.0 | `W` `SH` |
+| [**Cal.diy (Cal.com)**](https://github.com/calcom/cal.diy) ★ | Scheduling infrastructure. | Calendly | 50.8k | MIT | `W` `SH` |
 | [**Gogs**](https://github.com/gogs/gogs) | Painless Git Service written in Go. | — | 48k | MIT | `SH` |
 | [**Huly**](https://github.com/hcengineering/platform) ★ | Team platform combining tasks, chat, docs and calendar. | Linear | 28.3k | EPL-2.0 | `W` `SH` |
 | [**Focalboard**](https://github.com/mattermost-community/focalboard) ★ | Notion/Trello-like boards and tables. | Monday.com | 26.6k | Other | `W` `D` `SH` |
-| [**Super Productivity**](https://github.com/super-productivity/super-productivity) ★ | Tasks, time tracking and Pomodoro with Jira/GitHub integration. | Todoist, TickTick | 24.4k | MIT | `D` `Mob` |
+| [**Super Productivity**](https://github.com/super-productivity/super-productivity) ★ | Tasks, time tracking and Pomodoro with Jira/GitHub integration. | Todoist, TickTick | 24.6k | MIT | `D` `Mob` |
 | [**WeKan**](https://github.com/wekan/wekan) ★ | Trello-like kanban boards. | Trello | 21.2k | MIT | `W` `SH` |
-| [**ActivityWatch**](https://github.com/ActivityWatch/activitywatch) ★ | Tracks computer usage locally; privacy-first. | RescueTime | 20k | MPL-2.0 | `D` |
-| [**OpenProject**](https://github.com/opf/openproject) ★ | Gantt, agile and classic project management for organizations. | Jira | 18.1k | GPL-3.0 | `W` `SH` |
+| [**ActivityWatch**](https://github.com/ActivityWatch/activitywatch) ★ | Tracks computer usage locally; privacy-first. | RescueTime | 20.1k | MPL-2.0 | `D` |
+| [**OpenProject**](https://github.com/opf/openproject) ★ | Gantt, agile and classic project management for organizations. | Jira | 18.3k | GPL-3.0 | `W` `SH` |
 | [**QloApps**](https://github.com/Qloapps/QloApps) | Customizable and intuitive web-based hotel reservation system and a booking engine. | — | 14.6k | OSL-3.0 | `SH` |
-| [**Planka**](https://github.com/plankanban/planka) ★ | Real-time, polished kanban board. | Trello | 12.7k | Other | `W` `SH` |
+| [**Planka**](https://github.com/plankanban/planka) ★ | Real-time, polished kanban board. | Trello | 12.8k | Other | `W` `SH` |
 | [**Leantime**](https://github.com/Leantime/leantime) ★ | Goal-focused project management, neurodiversity-friendly. | Asana, ClickUp | 12.2k | AGPL-3.0 | `W` `SH` |
 | [**Loop Habit Tracker**](https://github.com/iSoron/uhabits) | Track your habits and long-term goals | — | 10.5k | GPL-3.0 | `Mob` |
-| [**Kaneo**](https://github.com/usekaneo/kaneo) | Project management platform focused on simplicity and efficiency. | — | 10k | MIT | `SH` |
+| [**Kaneo**](https://github.com/usekaneo/kaneo) | Project management platform focused on simplicity and efficiency. | — | 10.1k | MIT | `SH` |
 | [**Kanboard**](https://github.com/kanboard/kanboard) ★ | Minimalist, lightweight kanban. | Trello | 10k | MIT | `W` `SH` |
 | [**gitbucket**](https://github.com/gitbucket/gitbucket) | Git platform powered with easy installation, high extensibility & GitHub API compatibility. | GitHub | 9.4k | Apache-2.0 | `CLI` `SH` |
 | [**solidtime**](https://github.com/solidtime-io/solidtime) ★ | Modern time tracking with teams and clients. | Toggl | 9.2k | AGPL-3.0 | `W` `SH` |
 | [**release-it**](https://github.com/release-it/release-it) | Generic CLI tool to automate versioning and package publishing related tasks | — | 9.1k | MIT | `CLI` |
-| [**Ever Gauzy**](https://github.com/ever-co/gauzy) | Open business management platform for collaborative, on-demand and sharing economies (ERP/CRM/HRM/ATS/PM). | — | 8.9k | AGPL-3.0 | `SH` |
-| [**Vikunja**](https://github.com/go-vikunja/vikunja) ★ | Task manager with list, kanban, Gantt and table views. | Asana, Monday.com | 6.3k | AGPL-3.0 | `W` `SH` |
-| [**todo-txt**](https://github.com/todotxt/todo.txt-cli) | Minimal, todo.txt-focused editor | — | 6.2k | GPL-3.0 | `CLI` |
+| [**Ever Gauzy**](https://github.com/ever-co/gauzy) | Open business management platform for collaborative, on-demand and sharing economies (ERP/CRM/HRM/ATS/PM). | — | 9k | AGPL-3.0 | `SH` |
+| [**Vikunja**](https://github.com/go-vikunja/vikunja) ★ | Task manager with list, kanban, Gantt and table views. | Asana, Monday.com | 6.4k | AGPL-3.0 | `W` `SH` |
 | [**task**](https://github.com/GothenburgBitFactory/taskwarrior) | Feature-rich console based todo list manager | — | 6.2k | MIT | `CLI` |
-| [**Kan**](https://github.com/kanbn/kan) | Flexible kanban app that helps you organise work, track progress, and deliver results. | Trello | 6.1k | AGPL-3.0 | `SH` |
+| [**todo-txt**](https://github.com/todotxt/todo.txt-cli) | Minimal, todo.txt-focused editor | — | 6.2k | GPL-3.0 | `CLI` |
+| [**Kan**](https://github.com/kanbn/kan) | Flexible kanban app that helps you organise work, track progress, and deliver results. | Trello | 6.2k | AGPL-3.0 | `SH` |
 | [**Tasks.org**](https://github.com/tasks/tasks) ★ | Android task manager with CalDAV sync. | Todoist | 5.9k | GPL-3.0 | `Mob` |
 | [**Rallly**](https://github.com/lukevella/rallly) ★ | Group polls for picking a meeting time. | Doodle | 5.4k | AGPL-3.0 | `W` `SH` |
 | [**Kimai**](https://github.com/kimai/kimai) ★ | Time tracking, invoicing and reports. | Toggl, Harvest | 5.2k | AGPL-3.0 | `W` `SH` |
 | [**Easy!Appointments**](https://github.com/alextselegidis/easyappointments) ★ | Service-based appointment booking. | Calendly | 4.5k | GPL-3.0 | `W` `SH` |
 | [**Octobox**](https://github.com/octobox/octobox) | Take back control of your GitHub Notifications. | — | 4.5k | AGPL-3.0 | `SH` |
-| [**gnhf**](https://github.com/kunchenguid/gnhf) | Autonomous agent orchestrator for long-running coding tasks | — | 4.3k | MIT | `CLI` |
+| [**gnhf**](https://github.com/kunchenguid/gnhf) | Autonomous agent orchestrator for long-running coding tasks | — | 4.4k | MIT | `CLI` |
 | [**Nullboard**](https://github.com/apankrat/nullboard) | Single-page minimalist kanban board; compact, highly readable and quick to use. | — | 4.1k | Other | `SH` |
 | [**tududi**](https://github.com/chrisvel/tududi) | Task management tool with hierarchical structure, smart recurring tasks, and seamless Telegram integration. | — | 3.6k | MIT | `SH` |
 | [**z.lua**](https://github.com/skywind3000/z.lua) | New cd command that helps you navigate faster by learning your habits | — | 3.1k | MIT | `CLI` |
@@ -49,99 +49,98 @@
 | [**murex**](https://github.com/lmorg/murex) | Bash-like shell designed for greater command-line productivity and safer scripts | — | 1.9k | GPL-2.0 | `CLI` |
 | [**tuxedo**](https://github.com/webstonehq/tuxedo) | Fast, keyboard-driven terminal UI for todo.txt | — | 1.9k | MIT | `CLI` |
 | [**Beaver Habit Tracker**](https://github.com/daya0576/beaverhabits) | Habit tracking app to save your precious moments in your fleeting life. | — | 1.9k | BSD-3-Clause | `SH` |
-| [**Review Board**](https://github.com/reviewboard/reviewboard) | Extensible and friendly code review tool for projects and companies of all sizes. | — | 1.7k | MIT | `SH` |
-| [**Table Habit**](https://github.com/FriesI23/mhabit) | Build micro habits | — | 1.7k | Apache-2.0 | `D` `Mob` |
+| [**Table Habit**](https://github.com/FriesI23/mhabit) | Build micro habits | — | 1.8k | Apache-2.0 | `D` `Mob` |
 | [**ZenTao**](https://github.com/easysoft/zentaopms) | Agile(scrum) project management system/tool. | — | 1.7k | Other | `SH` |
+| [**Review Board**](https://github.com/reviewboard/reviewboard) | Extensible and friendly code review tool for projects and companies of all sizes. | — | 1.7k | MIT | `SH` |
 | [**todoist-cli-go**](https://github.com/sachaos/todoist) | CLI for Todoist | — | 1.7k | MIT | `CLI` |
+| [**App Blocker: Curbox Detox**](https://github.com/curbox-app/curbox-android) | App blocker and screen time tracker. Block apps, websites, reels and shorts. | — | 1.7k | GPL-3.0 | `Mob` |
 | [**timewarrior**](https://github.com/GothenburgBitFactory/timewarrior) | Command-line time tracking application | — | 1.7k | MIT | `CLI` |
-| [**App Blocker: Curbox Detox**](https://github.com/curbox-app/curbox-android) | App blocker and screen time tracker. Block apps, websites, reels and shorts. | — | 1.6k | GPL-3.0 | `Mob` |
 | [**Alf.io**](https://github.com/alfio-event/alf.io) | Ticket reservation system. | — | 1.6k | GPL-3.0 | `SH` |
 | [**Tomato**](https://github.com/nsh07/Tomato) | Minimalist Pomodoro timer | — | 1.6k | GPL-3.0 | `Mob` |
-| [**Streak**](https://github.com/InlitX/streak) | A minimal, private, ad-free habit tracker. One tap to log, watch streaks grow. | — | 1.3k | GPL-3.0 | `Mob` |
+| [**Streak**](https://github.com/InlitX/streak) | A minimal, private, ad-free habit tracker. One tap to log, watch streaks grow. | — | 1.4k | GPL-3.0 | `Mob` |
 | [**Simple Time Tracker**](https://github.com/Razeeman/Android-SimpleTimeTracker) | Time tracker for work, study, and building better daily habits. | — | 1.3k | GPL-3.0 | `Mob` |
 | [**Gerrit**](https://github.com/GerritCodeReview/gerrit) | Code review and project management tool for Git-based projects. | — | 1.2k | Apache-2.0 | `SH` |
 | [**Tracks**](https://github.com/TracksApp/tracks) | Web-based application to help you implement David Allen’s Getting Things Done™ methodology. | — | 1.2k | GPL-2.0 | `SH` |
 | [**topydo**](https://github.com/topydo/topydo) | Todo list application using the todo.txt format | — | 948 | GPL-3.0 | `CLI` |
 | [**Time Cop**](https://github.com/hamaluik/timecop) | A time tracking app that respects your privacy and gets the job done without getting too fancy | — | 892 | Apache-2.0 | `D` `Mob` |
-| [**LibreBooking**](https://github.com/LibreBooking/librebooking) | Resource scheduling solution offering a flexible, mobile-friendly, and extensible interface for organizations to manage resource reservations. | — | 863 | GPL-3.0 | `SH` |
+| [**LibreBooking**](https://github.com/LibreBooking/librebooking) | Resource scheduling solution offering a flexible, mobile-friendly, and extensible interface for organizations to manage resource reservations. | — | 866 | GPL-3.0 | `SH` |
 | [**Taiga**](https://github.com/taigaio/taiga-back) ★ | Simple agile tool for Scrum and Kanban. | Jira | 858 | MPL-2.0 | `W` `SH` |
 | [**zsh-async**](https://github.com/mafredri/zsh-async) | Perform tasks asynchronously without external tools | — | 823 | MIT | `CLI` |
-| [**4ga Boards**](https://github.com/RARgames/4gaBoards) | Straightforward realtime kanban boards management for intuitive task tracking. Featuring an elegant dark mode, collapsible todo lists, and multitasking tools to supercharge your team's productivity. | — | 743 | MIT | `SH` |
-| [**Ideon**](https://github.com/3xpyth0n/ideon) | Project workspace built around an infinite canvas; embed GitHub, GitLab, Gitea, and Forgejo repositories alongside notes, links, and tasks, with real-time collaboration. | — | 711 | AGPL-3.0 | `SH` |
+| [**4ga Boards**](https://github.com/RARgames/4gaBoards) | Straightforward realtime kanban boards management for intuitive task tracking. Featuring an elegant dark mode, collapsible todo lists, and multitasking tools to supercharge your team's productivity. | — | 748 | MIT | `SH` |
+| [**Ideon**](https://github.com/3xpyth0n/ideon) | Project workspace built around an infinite canvas; embed GitHub, GitLab, Gitea, and Forgejo repositories alongside notes, links, and tasks, with real-time collaboration. | — | 713 | AGPL-3.0 | `SH` |
 | [**TimePlanner**](https://github.com/v1tzor/TimePlanner) | TimePlanner - plan your day with ease, speed, and pleasure! | — | 711 | Apache-2.0 | `Mob` |
-| [**klog**](https://github.com/jotaen/klog) | Command-line tool for time tracking in a human-readable, plain-text file format | — | 686 | MIT | `CLI` |
-| [**OpenSlides**](https://github.com/OpenSlides/OpenSlides) | Presentation and assembly system for managing and projecting agenda, motions and elections of an assembly. | — | 669 | MIT | `SH` |
+| [**klog**](https://github.com/jotaen/klog) | Command-line tool for time tracking in a human-readable, plain-text file format | — | 687 | MIT | `CLI` |
+| [**OpenSlides**](https://github.com/OpenSlides/OpenSlides) | Presentation and assembly system for managing and projecting agenda, motions and elections of an assembly. | — | 672 | MIT | `SH` |
 | [**Track & Graph**](https://github.com/SamAmco/track-and-graph) | Dashboards vir jou lewe! | — | 668 | GPL-3.0 | `Mob` |
-| [**Food You - Calorie Tracker & Food Diary**](https://github.com/maksimowiczm/FoodYou) | Track your calories with Material You aesthetic | — | 638 | GPL-3.0 | `Mob` |
-| [**benthos**](https://github.com/redpanda-data/benthos) | Stream processor for mundane tasks written in Go | — | 584 | MIT | `CLI` |
+| [**Food You - Calorie Tracker & Food Diary**](https://github.com/maksimowiczm/FoodYou) | Track your calories with Material You aesthetic | — | 642 | GPL-3.0 | `Mob` |
+| [**benthos**](https://github.com/redpanda-data/benthos) | Stream processor for mundane tasks written in Go | — | 586 | MIT | `CLI` |
 | [**fw**](https://github.com/brocode/fw) | Workspace productivity booster | — | 565 | WTFPL | `CLI` |
-| [**Errands**](https://github.com/mrvladus/Errands) | Manage your tasks | — | 534 | Zlib | `D` |
-| [**tock**](https://github.com/kriuchkov/tock) | Powerful time tracking tool for the command-line | — | 514 | GPL-3.0 | `CLI` |
-| [**Titra**](https://github.com/titraio/titra) | Time-tracking solution for freelancers and small teams. | — | 498 | AGPL-3.0 | `SH` |
+| [**Errands**](https://github.com/mrvladus/Errands) | Manage your tasks | — | 536 | Zlib | `D` |
+| [**tock**](https://github.com/kriuchkov/tock) | Powerful time tracking tool for the command-line | — | 517 | GPL-3.0 | `CLI` |
+| [**Titra**](https://github.com/titraio/titra) | Time-tracking solution for freelancers and small teams. | — | 499 | AGPL-3.0 | `SH` |
 | [**objc-run**](https://github.com/iljaiwas/objc-run) | Use Objective-C files for shell script-like tasks | — | 422 | MIT | `CLI` |
-| [**Furtherance**](https://github.com/unobserved-io/Furtherance) | Time tracker | — | 396 | GPL-3.0 | `D` |
-| [**Habit-Maker**](https://github.com/dessalines/habit-maker) | A reward-based habit tracker for android. | — | 351 | AGPL-3.0 | `Mob` |
-| [**HamsterBase Tasks**](https://github.com/hamsterbase/tasks) | Tool to help organize ideas and build great things. Plan, organize, build and ship. | — | 348 | AGPL-3.0 | `SH` |
-| [**todoist-cli**](https://github.com/todoist/todoist-cli) | Official command-line interface for Todoist | — | 344 | MIT | `CLI` |
-| [**Seatsurfing**](https://github.com/seatsurfing/seatsurfing) | Webbased app to book seats, desks and rooms for offices. | — | 321 | GPL-3.0 | `SH` |
-| [**OpenHabitTracker**](https://github.com/Jinjinov/OpenHabitTracker) | Track habits, tasks and notes with time tracking, calendar view and completion statistics. | — | 313 | GPL-3.0 | `D` `SH` |
+| [**Furtherance**](https://github.com/unobserved-io/Furtherance) | Time tracker | — | 397 | GPL-3.0 | `D` |
+| [**Habit-Maker**](https://github.com/dessalines/habit-maker) | A reward-based habit tracker for android. | — | 354 | AGPL-3.0 | `Mob` |
+| [**HamsterBase Tasks**](https://github.com/hamsterbase/tasks) | Tool to help organize ideas and build great things. Plan, organize, build and ship. | — | 349 | AGPL-3.0 | `SH` |
+| [**todoist-cli**](https://github.com/todoist/todoist-cli) | Official command-line interface for Todoist | — | 346 | MIT | `CLI` |
+| [**Seatsurfing**](https://github.com/seatsurfing/seatsurfing) | Webbased app to book seats, desks and rooms for offices. | — | 323 | GPL-3.0 | `SH` |
+| [**OpenHabitTracker**](https://github.com/Jinjinov/OpenHabitTracker) | Track habits, tasks and notes with time tracking, calendar view and completion statistics. | — | 315 | GPL-3.0 | `D` `SH` |
 | [**td**](https://github.com/Swatto/td) | Your todo list in your terminal | — | 303 | MIT | `CLI` |
-| [**Bluetooth QR & Barcode to PC**](https://github.com/Fabi019/hid-barcode-scanner) | Enables sending QR/Barcodes to a Bluetooth Device (e.g PC) without any Software | — | 294 | GPL-3.0 | `Mob` |
+| [**Bluetooth QR & Barcode to PC**](https://github.com/Fabi019/hid-barcode-scanner) | Enables sending QR/Barcodes to a Bluetooth Device (e.g PC) without any Software | — | 296 | GPL-3.0 | `Mob` |
 | [**ActivityWatch**](https://github.com/ActivityWatch/aw-android) | Track how you spend your time on your devices. | — | 292 | MPL-2.0 | `Mob` |
 | [**Håck mas Castle 2026 Fahrplan**](https://github.com/EventFahrplan/EventFahrplan) | Eine Fahrplan-App für Håck ma’s Castle 2026 | — | 284 | Apache-2.0 | `Mob` |
 | [**ttdl**](https://github.com/VladimirMarkelov/ttdl) | Terminal Todo List Manager | — | 267 | MIT | `CLI` |
-| [**Trale**](https://github.com/QuantumPhysique/trale) | Privacy-respecting body weight-diary | — | 262 | AGPL-3.0 | `Mob` |
-| [**Ziit**](https://github.com/0pandadev/ziit) | Swiss army knife of code time tracking. | WakaTime | 262 | AGPL-3.0 | `SH` |
-| [**harsh**](https://github.com/wakatara/harsh) | Habit tracking for geeks | — | 247 | MIT | `CLI` |
+| [**Trale**](https://github.com/QuantumPhysique/trale) | Privacy-respecting body weight-diary | — | 264 | AGPL-3.0 | `Mob` |
+| [**Ziit**](https://github.com/0pandadev/ziit) | Swiss army knife of code time tracking. | WakaTime | 264 | AGPL-3.0 | `SH` |
+| [**harsh**](https://github.com/wakatara/harsh) | Habit tracking for geeks | — | 248 | MIT | `CLI` |
 | [**Plees-tracker**](https://github.com/vmiklos/plees-tracker) | Plees Tracker is a simple sleep tracker for your Android phone. | — | 242 | MIT | `Mob` |
 | [**Pendulums**](https://github.com/Swing-team/pendulums-web-client) | Manage and track your time more efficiently using a modern time tracking tool | — | 233 | GPL-3.0 | `Mob` |
-| [**Will Be Done**](https://github.com/will-be-done/will-be-done) | Offline-first task manager with weekly planning, project boards, real-time sync, Vim keybindings, desktop quick add, and import from popular task managers. | TickTick, Todoist | 229 | AGPL-3.0 | `SH` |
-| [**Traq**](https://github.com/nirix/traq) | Project management and issue tracking system written in PHP. | — | 206 | GPL-3.0 | `SH` |
+| [**Will Be Done**](https://github.com/will-be-done/will-be-done) | Offline-first task manager with weekly planning, project boards, real-time sync, Vim keybindings, desktop quick add, and import from popular task managers. | TickTick, Todoist | 231 | AGPL-3.0 | `SH` |
+| [**Traq**](https://github.com/nirix/traq) | Project management and issue tracking system written in PHP. | — | 207 | GPL-3.0 | `SH` |
+| [**Quitter: Habit Tracker**](https://github.com/brandonp2412/Quitter) | Track quitting progress, milestones, journals, and recovery reminders. | — | 206 | MIT | `Mob` |
 | [**myTinyTodo**](https://github.com/maxpozdeev/mytinytodo) | Simple way to manage your todo list in AJAX style. Uses PHP, jQuery, SQLite/MySQL. GTD compliant. | — | 204 | — | `SH` |
-| [**Quitter: Habit Tracker**](https://github.com/brandonp2412/Quitter) | Track quitting progress, milestones, journals, and recovery reminders. | — | 203 | MIT | `Mob` |
 | [**BetterCounter**](https://github.com/albertvaka/bettercounter) | A simple, multi-purpose counter app | — | 199 | GPL-2.0 | `Mob` |
 | [**Screen Time**](https://github.com/markusfisch/ScreenTime) | Display your screen time in a permanent notification | — | 193 | Unlicense | `Mob` |
-| [**SCM Manager**](https://github.com/scm-manager/scm-manager) | Easiest way to share and manage your Git, Mercurial and Subversion repositories over http. | — | 191 | AGPL-3.0 | `SH` |
+| [**SCM Manager**](https://github.com/scm-manager/scm-manager) | Easiest way to share and manage your Git, Mercurial and Subversion repositories over http. | — | 192 | AGPL-3.0 | `SH` |
+| [**Koncentro**](https://github.com/kun-codes/Koncentro) | Pomodoro, tasks & website blocking | — | 190 | GPL-3.0 | `D` |
 | [**To Don't**](https://github.com/Crazy-Marvin/ToDont) | ﻿The reverse to-do list. | — | 189 | Apache-2.0 | `Mob` |
-| [**Koncentro**](https://github.com/kun-codes/Koncentro) | Pomodoro, tasks & website blocking | — | 188 | GPL-3.0 | `D` |
-| [**FitBook: Calorie Tracker**](https://github.com/brandonp2412/FitBook) | Track calories, macros, weight, and food — online or offline. | — | 185 | MIT | `Mob` |
+| [**FitBook: Calorie Tracker**](https://github.com/brandonp2412/FitBook) | Track calories, macros, weight, and food — online or offline. | — | 187 | MIT | `Mob` |
 | [**Reservator**](https://github.com/futurice/meeting-room-tablet) | Display availablity of meeting rooms | — | 181 | BSD-3-Clause | `Mob` |
 | [**Everyday Tasks**](https://github.com/jenspfahl/EverydayTasks) | Manage your tasks, everyday | — | 180 | GPL-3.0 | `Mob` |
 | [**VerveDo**](https://github.com/Super12138/VerveDo) | A concise to-do app that follows Material 3 Expressive. | — | 163 | GPL-3.0 | `Mob` |
 | [**Reminders**](https://github.com/remindersdevs/Reminders) | Set reminders for yourself | — | 160 | GPL-3.0 | `D` |
 | [**FOSDEM Companion**](https://github.com/cbeyls/fosdem-companion-android) | Schedule browser for the FOSDEM conference | — | 154 | Apache-2.0 | `Mob` |
-| [**GoForIt!**](https://github.com/JMoerman/Go-For-It) | A stylish to-do list with built-in productivity timer | — | 154 | GPL-3.0 | `D` |
-| [**Mindwendel**](https://github.com/b310-digital/mindwendel) | Brainstorm and upvote ideas and thoughts within your team. | — | 145 | AGPL-3.0 | `SH` |
+| [**Mindwendel**](https://github.com/b310-digital/mindwendel) | Brainstorm and upvote ideas and thoughts within your team. | — | 144 | AGPL-3.0 | `SH` |
+| [**Life Dashboard**](https://github.com/owen282000/life-dashboard-companion-app) | Health Connect and screen time to Home Assistant, MQTT or webhooks. No account. | — | 139 | MIT | `Mob` |
 | [**Petals: Cannabis Use Tracker**](https://github.com/LeoColman/Petals) | Weed tracker to quit, cut down or understand your cannabis use. Open source. | — | 135 | AGPL-3.0 | `Mob` |
-| [**Grove**](https://github.com/resurrectdev1/grove) | Visualize your growth. | — | 133 | GPL-3.0 | `Mob` |
-| [**Life Dashboard**](https://github.com/owen282000/life-dashboard-companion-app) | Health Connect and screen time to Home Assistant, MQTT or webhooks. No account. | — | 129 | MIT | `Mob` |
-| [**Tasks**](https://github.com/cosmic-ext-orbit/cosmic-ext-tasks) | Get things done | — | 125 | GPL-3.0 | `D` |
+| [**Grove**](https://github.com/resurrectdev1/grove) | Visualize your growth. | — | 134 | GPL-3.0 | `Mob` |
+| [**Tasks**](https://github.com/cosmic-ext-orbit/cosmic-ext-tasks) | Get things done | — | 126 | GPL-3.0 | `D` |
 | [**descope**](https://github.com/descope/descopecli) | Command-line utility for performing common tasks on Descope projects | — | 124 | MIT | `CLI` |
 | [**Hidroly: Water Reminder**](https://github.com/om1cael/hidroly) | Track your water intake, privately. | — | 122 | GPL-3.0 | `Mob` |
+| [**Task Keeper**](https://github.com/nymanjens/piga) | List editor for power users, backed by a server. | — | 121 | Other | `SH` |
 | [**Tickmate**](https://github.com/lordi/tickmate) | One bit journal | — | 120 | GPL-3.0 | `Mob` |
-| [**Task Keeper**](https://github.com/nymanjens/piga) | List editor for power users, backed by a server. | — | 119 | Other | `SH` |
 | [**GetFlow**](https://github.com/AdrianMiozga/GetFlow) | Productivity timer | — | 110 | GPL-3.0 | `Mob` |
-| [**AquaDroid**](https://github.com/z3r0c00l-2k/AquaDroid) | Reminds you to drink water and tracks your water intake habit | — | 107 | GPL-3.0 | `Mob` |
+| [**AquaDroid**](https://github.com/z3r0c00l-2k/AquaDroid) | Reminds you to drink water and tracks your water intake habit | — | 106 | GPL-3.0 | `Mob` |
 | [**Agenda**](https://github.com/dahenson/agenda) | Get things done | — | 103 | GPL-3.0 | `D` |
-| [**Ylih - your life in headphones**](https://github.com/ElDavoo/ylih) | Track how many hours each pair of headphones lasts. Offline, forever, private | — | 96 | MIT | `Mob` |
-| [**Progressive**](https://github.com/h8moss/progressive) | Keep track of your tasks | — | 86 | GPL-3.0 | `D` |
+| [**Ylih - your life in headphones**](https://github.com/ElDavoo/ylih) | Track how many hours each pair of headphones lasts. Offline, forever, private | — | 99 | MIT | `Mob` |
+| [**Progressive**](https://github.com/h8moss/progressive) | Keep track of your tasks | — | 87 | GPL-3.0 | `D` |
 | [**YA Habit Tracker**](https://github.com/zaved707/Yet-Another-Habit-Tracker) | YA Habit Tracker is a Modern Habit Tracker | — | 86 | Apache-2.0 | `Mob` |
-| [**Florae**](https://github.com/aeri/Florae) | Keep care of your green, leafy best friends. | — | 84 | GPL-3.0 | `Mob` |
-| [**Fatto**](https://github.com/brokenpip3/fatto) | Your Taskwarrior Android companion | — | 74 | GPL-3.0 | `Mob` |
+| [**Florae**](https://github.com/aeri/Florae) | Keep care of your green, leafy best friends. | — | 85 | GPL-3.0 | `Mob` |
+| [**Fatto**](https://github.com/brokenpip3/fatto) | Your Taskwarrior Android companion | — | 75 | GPL-3.0 | `Mob` |
 | [**Githo**](https://github.com/Glitchy-Tozier/githo) | Gradually build long-lasting habits. | — | 74 | GPL-3.0 | `Mob` |
-| [**Progress**](https://github.com/smolBlackCat/progress-tracker) | Kanban board application | — | 73 | MIT | `D` |
+| [**Progress**](https://github.com/smolBlackCat/progress-tracker) | Kanban board application | — | 74 | MIT | `D` |
 | [**Widget for Trello™**](https://github.com/oryanm/TrelloWidget) | Widget for Trello is an android home screen widget. | — | 64 | MIT | `Mob` |
 | [**Tomodoro**](https://github.com/shahriaarrr/Tomodoro) | A modern Pomodoro timer and task manager. | — | 56 | GPL-3.0 | `Mob` |
 | [**Txori**](https://github.com/rama-io/txori) | Privacy-first focus session app. | — | 53 | GPL-3.0 | `Mob` |
 | [**minimal-git-server**](https://github.com/mcarbonne/minimal-git-server) | Lightweight git server with a basic CLI to manage repositories, supporting multiple accounts and running in a container. | — | 51 | MIT | `SH` |
-| [**Timety**](https://github.com/Benji377/Timety) | Offline-first productivity, focus, and habit tracking. | — | 48 | GPL-3.0 | `Mob` |
+| [**Trayzero: GTD Task Manager**](https://github.com/roman10/trayzero) | GTD inbox and task manager. Capture, clarify and review offline. No account. | — | 50 | GPL-3.0 | `Mob` |
+| [**Timety**](https://github.com/Benji377/Timety) | Offline-first productivity, focus, and habit tracking. | — | 49 | GPL-3.0 | `Mob` |
 | [**Lonewolf**](https://github.com/aichingm/Lonewolf) | Organize your tasks | — | 47 | GPL-3.0 | `D` |
-| [**Trayzero: GTD Task Manager**](https://github.com/roman10/trayzero) | GTD inbox and task manager. Capture, clarify and review offline. No account. | — | 46 | GPL-3.0 | `Mob` |
 | [**Bits & Bäume 2022 Schedule**](https://github.com/johnjohndoe/CampFahrplan) | The conference for digitization and sustainability | — | 43 | Apache-2.0 | `Mob` |
 | [**FastTimes**](https://github.com/tom-murphy-development/FastTimes) | Simple, private, open-source intermittent fasting tracker. | — | 43 | GPL-3.0 | `Mob` |
-| [**SmokingYou**](https://github.com/bodyaant/SmokingYou) | Minimalist, data-oriented smoking tracker with analytics, widgets, and themes. | — | 40 | GPL-3.0 | `Mob` |
+| [**SmokingYou**](https://github.com/bodyaant/SmokingYou) | Minimalist, data-oriented smoking tracker with analytics, widgets, and themes. | — | 39 | GPL-3.0 | `Mob` |
 | [**Chobble Tickets**](https://github.com/chobbledotcom/tickets) | Event ticketing with QR check-in and encrypted attendee records. The complete product is AGPL-3.0 with no open core and no branding requirement, and it runs as an edge script without an always-on server. | Eventbrite | 38 | AGPL-3.0 | `SH` |
-| [**Frequent Habits**](https://github.com/FrequeNCy144/Frequent-Habits) | A beautiful, private & feature-packed open-source habit tracker for Android. | — | 37 | — | `Mob` |
+| [**Frequent Habits**](https://github.com/FrequeNCy144/Frequent-Habits) | A beautiful, private & feature-packed open-source habit tracker for Android. | — | 38 | — | `Mob` |
 | [**Pioneer**](https://github.com/ki-bun/Pioneer) | Open source universal progress tracker | — | 37 | GPL-3.0 | `Mob` |
 | [**Backlog Tracker**](https://github.com/deb0x7/BacklogTracker) | Track study, work, games, habits, and anything that piles up. | — | 30 | Apache-2.0 | `Mob` |
 | [**SkillApp**](https://github.com/Jaimies/SkillApp) | Simple, fully offline time-tracking app | — | 30 | GPL-3.0 | `Mob` |
@@ -157,18 +156,18 @@
 | [**Pause**](https://github.com/dtsykunov/pause-app) | A short, timed pause before chosen apps open, so opening is deliberate. | — | 17 | MIT | `Mob` |
 | [**Remindrop**](https://github.com/ShadowUR0/Remindrop) | Share anything now and get reminded about it later. | — | 17 | GPL-3.0 | `Mob` |
 | [**Tellor**](https://github.com/Voldrix/Tellor) | Minimalist single-user kanban todo app. Clean, simplified, and compact UI. Can import boards from Trello. | — | 16 | MIT | `SH` |
+| [**GTasks**](https://github.com/rafatosta/gtasks) | Organize local and Google tasks | — | 13 | GPL-3.0 | `D` |
 | [**Rowtine**](https://github.com/alxia0/rowtine) | Knitting and crochet app: patterns, stash, counters. Offline and free. | — | 13 | Apache-2.0 | `Mob` |
 | [**Setwork**](https://github.com/itsfaraz/Setwork) | AI-powered notes, smart task scheduling, and learning cards in one place | — | 13 | MIT | `Mob` |
 | [**Sunrise Signal: Morning Wood Tracker**](https://github.com/avizitRX/sunrise_signal) | Morning wood tracker app to gain health insights | — | 13 | GPL-2.0 | `Mob` |
+| [**OpenPlants**](https://github.com/domai-tb/OpenPlants) | Open-source & privacy-friendly companion app for your plants | — | 12 | AGPL-3.0 | `Mob` |
 | [**FocusBuddy**](https://github.com/toprakpt1/focusbuddy) | A cute, privacy-first Pomodoro companion for Android. | — | 11 | GPL-3.0 | `Mob` |
 | [**Listaway**](https://github.com/jeffrpowell/listaway) | List management app for creating and publicly sharing lists of items. Supports auth, admin tools, item notes and priorities, and opt-in public read-only links with randomized URLs. | Amazon Lists | 11 | MIT | `SH` |
-| [**OpenPlants**](https://github.com/domai-tb/OpenPlants) | Open-source & privacy-friendly companion app for your plants | — | 11 | AGPL-3.0 | `Mob` |
 | [**Alarmetrics**](https://github.com/BURG3R5/Alarmetrics) | Track your snoozes | — | 10 | GPL-3.0 | `Mob` |
+| [**UsageDirectPlus**](https://github.com/aahmozart/UsageDirectPlus) | Screen time history with per-session detail and database export | — | 10 | GPL-3.0 | `Mob` |
 | [**Working Time Alert**](https://github.com/spidgorny/workingtimealert) | Never miss the time to go home | — | 10 | Unlicense | `Mob` |
 | [**Deadlines**](https://github.com/EmmanuelMess/DeadlinesApp) | Simple app for managing deadlines | — | 9 | GPL-3.0 | `Mob` |
 | [**Time Tracking**](https://github.com/killi199/time-tracking) | Keep track of your working hours with precision and ease | — | 9 | Apache-2.0 | `Mob` |
-| [**UsageDirectPlus**](https://github.com/aahmozart/UsageDirectPlus) | Screen time history with per-session detail and database export | — | 9 | GPL-3.0 | `Mob` |
-| [**GTasks**](https://github.com/rafatosta/gtasks) | Organize local and Google tasks | — | 8 | GPL-3.0 | `D` |
 | [**TaskMate - Minimal Productive Task Manager**](https://github.com/Amirhossein77-98/taskmate) | A simple, clean, distraction-free task manager for daily focus. | — | 8 | MIT | `Mob` |
 | [**Do The Thing**](https://github.com/BigDadEnergy39/do-the-thing) | A local-first personal coach that surfaces the right tasks each day. | — | 7 | GPL-3.0 | `Mob` |
 | [**Itinerary Planner**](https://github.com/sanandmv7/itinerary_planner) | Plan and manage travel itineraries. | — | 7 | GPL-3.0 | `Mob` |
@@ -188,16 +187,19 @@
 | [**Captain's Log**](https://github.com/francescobonesi/CaptainsLog) | Your Personal Log for Navigating the Inner Cosmos | — | 3 | MIT | `Mob` |
 | [**ClockifyWearOS**](https://github.com/nikosavola/ClockifyWearOS) | Clockify time tracking on your Wear OS watch | — | 3 | Apache-2.0 | `Mob` |
 | [**Grazer Linuxtage**](https://github.com/linuxtage/EventFahrplan) | Browse the "Grazer Linuxtage" schedule | — | 3 | Apache-2.0 | `Mob` |
+| [**Visual Routines**](https://github.com/oikumene-works/visual-routines) | Create and follow calm visual routines one step at a time | — | 3 | GPL-3.0 | `Mob` |
 | [**¡Aquí hay tomate! - Pomodoro**](https://github.com/jorgejiro/aquihaytomate-pomodoro-android) | Pomodoro timer with a one-cell home screen widget. Dark, fast and quiet. | — | 3 | MIT | `Mob` |
 | [**Achie**](https://github.com/IgorKruchinin/AchieApp) | It's a simple app for registering achievements | — | 2 | GPL-2.0 | `Mob` |
 | [**Drink Water!**](https://github.com/jorgejiro/bebe-agua-android) | Track water intake and get timely reminders. No accounts or ads. | — | 2 | MIT | `Mob` |
 | [**FocusFeed**](https://github.com/alunoadsnoite/FocusFeed) | Offline Pomodoro with app blocking and earned social breaks | — | 2 | MIT | `Mob` |
 | [**IBeacon Tasker Plugin**](https://github.com/smailzhu/ibeacon-tasker-plugin) | Scan iBeacon advertisements from Tasker tasks | — | 2 | Apache-2.0 | `Mob` |
-| [**Visual Routines**](https://github.com/oikumene-works/visual-routines) | Create and follow calm visual routines one step at a time | — | 2 | GPL-3.0 | `Mob` |
+| [**RegEventos**](https://github.com/ar0per0/RegEventos) | Quickly log actions and events with date and time | — | 2 | Apache-2.0 | `Mob` |
 | [**Winterkongress 2026 Schedule**](https://github.com/DigitaleGesellschaft/EventFahrplan) | Conference program for the Winterkongress 2026 of digital society | — | 2 | Apache-2.0 | `Mob` |
 | [**Car Coop**](https://github.com/haukepauke/car-coop-app) | Self-hosted car sharing companion for bookings, trips, expenses, and messages. | — | 1 | GPL-3.0 | `Mob` |
 | [**CoyoteTM**](https://github.com/igaldino/coyotetm) | Manage tasks like a coyote | — | 1 | GPL-3.0 | `D` |
 | [**FOSS4G 2024 Schedule**](https://github.com/Smarzaro/Foss4g2024Schedule) | Conference program app for the FOSS4G 2024 conference in Belém, Brazil | — | 1 | Apache-2.0 | `Mob` |
+| [**Momentum**](https://github.com/adarsh-kishore786/momentum) | Track progress on projects, not completion. Keep track of project ideas. | — | 1 | MIT | `Mob` |
+| [**Phone Sense**](https://github.com/mattmccormick/phone-sense) | Understand your phone habits and make mindful choices about your time | — | 1 | GPL-3.0 | `Mob` |
 | [**Was geht App?**](https://github.com/cyberbeat/wasgeht-android) | Discover concerts, partys, theatre, cinema and much more in germany | — | 1 | GPL-3.0 | `Mob` |
 | [**AddictoLogs**](https://gitlab.com/thunderdevs/addictologs) | Activity tracker for your bad habits | — | — | — | `Mob` |
 | [**Agendula: Tasks**](https://codeberg.org/jlmakiola/agendula) | A Material 3 Expressive task app with CalDAV sync. | — | — | — | `Mob` |

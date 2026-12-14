@@ -6,28 +6,27 @@
 
 | Name | What it does | Instead of | Stars | License | Type |
 |---|---|---|--:|---|---|
-| [**Remotion**](https://github.com/remotion-dev/remotion) ★ | Programmatic video creation with React. | After Effects (in code) | 78.2k | Other | `CLI` |
-| [**FFmpeg**](https://github.com/FFmpeg/FFmpeg) ★ | Command-line tool that reads and writes virtually every media format. | Adobe Media Encoder | 69.1k | Other | `CLI` |
-| [**mpv**](https://github.com/mpv-player/mpv) ★ | Lightweight, scriptable, hardware-accelerated media player. | VLC Pro, KMPlayer | 38.5k | Other | `D` |
+| [**Remotion**](https://github.com/remotion-dev/remotion) ★ | Programmatic video creation with React. | After Effects (in code) | 79.5k | Other | `CLI` |
+| [**FFmpeg**](https://github.com/FFmpeg/FFmpeg) ★ | Command-line tool that reads and writes virtually every media format. | Adobe Media Encoder | 69.5k | Other | `CLI` |
+| [**mpv**](https://github.com/mpv-player/mpv) ★ | Lightweight, scriptable, hardware-accelerated media player. | VLC Pro, KMPlayer | 38.6k | Other | `D` |
 | [**lux**](https://github.com/iawia002/lux) | Fast and simple video downloader | — | 31.9k | MIT | `CLI` |
-| [**HandBrake**](https://github.com/HandBrake/HandBrake) ★ | Video transcoding and compression with ready-made presets. | Adobe Media Encoder, Movavi Converter | 25.3k | Other | `D` `CLI` |
-| [**Buzz**](https://github.com/chidiwilliams/buzz) ★ | Local audio/video transcription and translation with Whisper. | Descript (auto transcription) | 23.3k | MIT | `D` |
-| [**Video2X**](https://github.com/k4yt3x/video2x) ★ | AI video upscaling and frame interpolation. | Topaz Video AI | 23k | AGPL-3.0 | `CLI` `D` |
+| [**HandBrake**](https://github.com/HandBrake/HandBrake) ★ | Video transcoding and compression with ready-made presets. | Adobe Media Encoder, Movavi Converter | 25.4k | Other | `D` `CLI` |
+| [**Buzz**](https://github.com/chidiwilliams/buzz) ★ | Local audio/video transcription and translation with Whisper. | Descript (auto transcription) | 23.5k | MIT | `D` |
+| [**Video2X**](https://github.com/k4yt3x/video2x) ★ | AI video upscaling and frame interpolation. | Topaz Video AI | 23.1k | AGPL-3.0 | `CLI` `D` |
 | [**vhs**](https://github.com/charmbracelet/vhs) | Your CLI home video recorder | — | 21.6k | MIT | `CLI` |
 | [**Shotcut**](https://github.com/mltframework/shotcut) ★ | Cross-platform video editor with wide format support. | Premiere Pro | 15.9k | GPL-3.0 | `D` |
-| [**MeTube**](https://github.com/alexta69/metube) | Web GUI for youtube-dl, with playlist support. Allows downloading videos from dozens of websites. | — | 15.4k | AGPL-3.0 | `SH` |
-| [**Subtitle Edit**](https://github.com/SubtitleEdit/subtitleedit) ★ | Subtitle editing, syncing and automatic transcription with Whisper. | Descript, Rev | 15.2k | MIT | `D` |
+| [**MeTube**](https://github.com/alexta69/metube) | Web GUI for youtube-dl, with playlist support. Allows downloading videos from dozens of websites. | — | 15.5k | AGPL-3.0 | `SH` |
+| [**Subtitle Edit**](https://github.com/SubtitleEdit/subtitleedit) ★ | Subtitle editing, syncing and automatic transcription with Whisper. | Descript, Rev | 15.3k | MIT | `D` |
 | [**Radarr**](https://github.com/Radarr/Radarr) | Automatically download movies via Usenet and BitTorrent (fork of Sonarr). | — | 15k | GPL-3.0 | `SH` |
-| [**SimpMusic**](https://github.com/maxrave-dev/SimpMusic) | A simple music app using YouTube Music for backend | — | 14.4k | GPL-3.0 | `Mob` |
-| [**LibreTube**](https://github.com/libre-tube/LibreTube) | Alternative frontend for YouTube with focus on privacy | — | 13.1k | GPL-3.0 | `Mob` |
+| [**SimpMusic**](https://github.com/maxrave-dev/SimpMusic) | A simple music app using YouTube Music for backend | — | 14.7k | GPL-3.0 | `Mob` |
+| [**LibreTube**](https://github.com/libre-tube/LibreTube) | Alternative frontend for YouTube with focus on privacy | — | 13.2k | GPL-3.0 | `Mob` |
 | [**OmniTools**](https://github.com/iib0011/omni-tools) | Collection of powerful web-based tools for everyday tasks (coding, manipulating images/videos, PDFs or crunching numbers...). | — | 10.9k | MIT | `SH` |
-| [**YtDownloader**](https://github.com/aandrew-me/ytDownloader) | Download videos and audios from hundreds of sites | — | 10.8k | GPL-3.0 | `D` |
 | [**Olive**](https://github.com/olive-editor/olive) ★ | Node-based, color-managed next-gen editor (alpha). | DaVinci Resolve, Premiere Pro | 9.2k | GPL-3.0 | `D` |
 | [**yewtube**](https://github.com/mps-youtube/yewtube) | Terminal based YouTube player and downloader | — | 8.8k | GPL-3.0 | `CLI` |
+| [**PipePipe**](https://github.com/InfinityLoop1308/PipePipe) | A FLOSS Android app to let you browse YouTube, NicoNico and BiliBili freely. | — | 7.5k | GPL-3.0 | `Mob` |
 | [**iSponsorBlockTV**](https://github.com/dmunozv04/iSponsorBlockTV) | Block and skip sponsors, while also muting and skipping ads on YouTube. | — | 7.4k | GPL-3.0 | `CLI` `SH` |
-| [**PipePipe**](https://github.com/InfinityLoop1308/PipePipe) | A FLOSS Android app to let you browse YouTube, NicoNico and BiliBili freely. | — | 7.4k | GPL-3.0 | `Mob` |
 | [**OpenShot**](https://github.com/OpenShot/openshot-qt) ★ | Beginner-friendly editor with a simple interface. | iMovie, Filmora | 6.9k | Other | `D` |
-| [**auto-editor**](https://github.com/WyattBlue/auto-editor) | Effort free video editing! | — | 6.3k | Unlicense | `CLI` |
+| [**auto-editor**](https://github.com/WyattBlue/auto-editor) | Effort free video editing! | — | 6.4k | Unlicense | `CLI` |
 | [**Kdenlive**](https://github.com/KDE/kdenlive) ★ | Multi-track editing, effects, proxy editing and subtitles. | Premiere Pro, Final Cut Pro | 6.3k | GPL-3.0 | `D` |
 | [**InnerTune**](https://github.com/z-huang/InnerTune) | A Material 3 YouTube Music client for Android | — | 6.2k | GPL-3.0 | `Mob` |
 | [**Natron**](https://github.com/NatronGitHub/Natron) ★ | Node-based compositing and visual effects. | After Effects | 5.8k | GPL-2.0 | `D` |
@@ -40,15 +39,15 @@
 | [**youtubedr**](https://github.com/kkdai/youtube) | Download Youtube Video in Golang | — | 4k | MIT | `CLI` |
 | [**Ampache**](https://github.com/ampache/ampache) | Web based audio/video streaming application. | — | 3.8k | AGPL-3.0 | `SH` |
 | [**Mpv-android**](https://github.com/mpv-android/mpv-android) | Listen to music and watch videos | — | 3.8k | MIT | `Mob` |
-| [**Just (Video) Player**](https://github.com/moneytoo/Player) | Simple video player based on ExoPlayer library | — | 2.8k | Unlicense | `Mob` |
+| [**Just (Video) Player**](https://github.com/moneytoo/Player) | Simple video player based on ExoPlayer library | — | 2.9k | Unlicense | `Mob` |
 | [**SkyTube**](https://github.com/SkyTubeTeam/SkyTube) | An ad-free and open-source YouTube client. | — | 2.8k | GPL-3.0 | `Mob` |
 | [**tubesync**](https://github.com/meeb/tubesync) | Syncs YouTube channels and playlists to a locally hosted media server. | — | 2.8k | AGPL-3.0 | `SH` |
 | [**timg**](https://github.com/hzeller/timg) | Terminal image and video viewer | — | 2.8k | GPL-2.0 | `CLI` |
 | [**gamdl**](https://github.com/glomatico/gamdl) | Python CLI app for downloading Apple Music songs, music videos and post videos | — | 2.8k | MIT | `CLI` |
-| [**Webcamoid**](https://github.com/webcamoid/webcamoid) | Take photos and record videos with your webcam | — | 2.6k | GPL-3.0 | `D` |
 | [**Drift**](https://github.com/CutWire-Studios/Drift) | Edit and export videos easily | — | 2.6k | GPL-3.0 | `D` |
-| [**NymphCast**](https://github.com/MayaPosch/NymphCast) | Turn your choice of Linux-capable hardware into an audio and video source for a television or powered speakers. | Chromecast | 2.6k | BSD-3-Clause | `SH` |
+| [**Webcamoid**](https://github.com/webcamoid/webcamoid) | Take photos and record videos with your webcam | — | 2.6k | GPL-3.0 | `D` |
 | [**Kyoo**](https://github.com/zoriya/kyoo) | Innovative media browser designed for seamless streaming of anime, series and movies, offering advanced features like dynamic transcoding, auto watch history and intelligent metadata retrieval. | — | 2.6k | GPL-3.0 | `SH` |
+| [**NymphCast**](https://github.com/MayaPosch/NymphCast) | Turn your choice of Linux-capable hardware into an audio and video source for a television or powered speakers. | Chromecast | 2.6k | BSD-3-Clause | `SH` |
 | [**Frame**](https://github.com/66HEX/frame) | Convert video, audio, images, subtitles, and metadata with FFmpeg | — | 2.5k | GPL-3.0 | `D` |
 | [**Hidamari**](https://github.com/jeffshee/hidamari) | Video wallpaper for Linux | — | 2.2k | GPL-3.0 | `D` |
 | [**MilkyTracker**](https://github.com/milkytracker/MilkyTracker) | Fast Tracker II inspired music tracker | — | 2.1k | Other | `D` |
@@ -61,16 +60,16 @@
 | [**mlt**](https://github.com/mltframework/mlt) | Author, manage, and run multitrack audio/video compositions | — | 1.9k | LGPL-2.1 | `CLI` |
 | [**Youtarr**](https://github.com/DialmasterOrg/Youtarr) | Download videos from YouTube channels on a schedule via yt-dlp, with a web UI to browse and selectively download videos. Integrates with Plex Media Server and generates NFO metadata for Jellyfin, Kodi, and Emby. | — | 1.9k | ISC | `SH` |
 | [**video-compare**](https://github.com/pixop/video-compare) | Split screen video comparison tool using FFmpeg and SDL2 | — | 1.8k | GPL-2.0 | `CLI` |
-| [**NouTube**](https://github.com/nonbili/NouTube) | YouTube and YouTube Music in a single app | — | 1.6k | AGPL-3.0 | `D` `Mob` |
+| [**NouTube**](https://github.com/nonbili/NouTube) | YouTube and YouTube Music in a single app | — | 1.7k | AGPL-3.0 | `D` `Mob` |
 | [**Watcharr**](https://github.com/sbondCo/Watcharr) | Add and track all the shows and movies you are watching. Comes with user authentication, modern and clean UI and a very simple setup. | — | 1.6k | GPL-3.0 | `SH` |
 | [**HomeTube**](https://github.com/EgalitarianMonkey/hometube) | Web UI to download videos and playlists from 1700+ sites into a Plex or Jellyfin library, with quality selection, SponsorBlock sponsor removal, subtitles, clip cutting and resilient playlist sync. | — | 1.6k | AGPL-3.0 | `SH` |
 | [**ykdl**](https://github.com/LifeActor/ykdl) | Video downloader that focus on China mainland video sites | — | 1.5k | Other | `CLI` |
-| [**Celluloid**](https://github.com/celluloid-player/celluloid) | Plays videos | — | 1.5k | GPL-3.0 | `D` |
 | [**Transmute**](https://github.com/transmute-app/transmute) | File converter for images, video, audio, json, excel and more. Supports over 2,000 conversions!. | — | 1.5k | MIT | `SH` |
 | [**mcat**](https://github.com/Skardyy/mcat) | Terminal image, video, directory, and Markdown viewer | — | 1.5k | MIT | `CLI` |
+| [**Celluloid**](https://github.com/celluloid-player/celluloid) | Plays videos | — | 1.5k | GPL-3.0 | `D` |
 | [**alass**](https://github.com/kaegi/alass) | Automatic Language-Agnostic Subtitle Synchronization | — | 1.5k | GPL-3.0 | `CLI` |
 | [**nefarious**](https://github.com/lardbit/nefarious) | Automate downloading Movies and TV Shows. | — | 1.3k | GPL-3.0 | `SH` |
-| [**LibreCuts Beta**](https://github.com/tharunbirla/LibreCuts) | LibreCuts is a free, open-source privacy friendly video editor for Android. | — | 1.2k | MIT | `Mob` |
+| [**LibreCuts Beta**](https://github.com/tharunbirla/LibreCuts) | LibreCuts is a free, open-source privacy friendly video editor for Android. | — | 1.3k | MIT | `Mob` |
 | [**Video Downloader**](https://github.com/Unrud/video-downloader) | Download web videos | — | 1.2k | GPL-3.0 | `D` |
 | [**vvenc**](https://github.com/fraunhoferhhi/vvenc) | Fraunhofer Versatile Video Encoder | — | 1.2k | BSD-3-Clause-Clear | `CLI` |
 | [**QMPlay2**](https://github.com/zaps166/QMPlay2) | Video and audio player | — | 1.2k | LGPL-3.0 | `D` |
@@ -79,100 +78,100 @@
 | [**gifify**](https://github.com/jclem/gifify) | Turn movies into GIFs | — | 1.1k | MIT | `CLI` |
 | [**ab-av1**](https://github.com/alexheretic/ab-av1) | AV1 re-encoding using ffmpeg, svt-av1 & vmaf | — | 1.1k | MIT | `CLI` |
 | [**dovi_tool**](https://github.com/quietvoid/dovi_tool) | CLI tool for Dolby Vision metadata on video streams | — | 1.1k | MIT | `CLI` |
-| [**ccextractor**](https://github.com/CCExtractor/ccextractor) | Tool for extracting closed captions from video files | — | 922 | GPL-2.0 | `CLI` |
-| [**lazycut**](https://github.com/ozemin/lazycut) | Terminal-based video trimming TUI | — | 899 | MIT | `CLI` |
-| [**youtubeuploader**](https://github.com/porjo/youtubeuploader) | Scripted uploads to Youtube | — | 899 | Apache-2.0 | `CLI` |
-| [**Movary**](https://github.com/leepeuker/movary) | Web app to track and rate your watched movies. | — | 795 | MIT | `SH` |
+| [**ccextractor**](https://github.com/CCExtractor/ccextractor) | Tool for extracting closed captions from video files | — | 924 | GPL-2.0 | `CLI` |
+| [**youtubeuploader**](https://github.com/porjo/youtubeuploader) | Scripted uploads to Youtube | — | 902 | Apache-2.0 | `CLI` |
+| [**lazycut**](https://github.com/ozemin/lazycut) | Terminal-based video trimming TUI | — | 900 | MIT | `CLI` |
+| [**Movary**](https://github.com/leepeuker/movary) | Web app to track and rate your watched movies. | — | 802 | MIT | `SH` |
 | [**cinecli**](https://github.com/eyeblech/cinecli) | Browse, inspect, and launch movie torrents directly from your terminal | — | 783 | MIT | `CLI` |
-| [**Open Video Editor**](https://github.com/devhyper/open-video-editor) | Open source Android video editor, built with Media3 and Jetpack Compose. | — | 748 | GPL-3.0 | `Mob` |
-| [**fx-upscale**](https://github.com/finnvoor/fx-upscale) | Metal-powered video upscaling | — | 699 | CC0-1.0 | `CLI` |
-| [**Litube**](https://github.com/HydeYYHH/litube) | An unofficial, open-source YouTube client for Android. | — | 671 | GPL-3.0 | `Mob` |
-| [**ffmpegthumbnailer**](https://github.com/dirkvdb/ffmpegthumbnailer) | Create thumbnails for your video files | — | 649 | GPL-2.0 | `CLI` |
+| [**Open Video Editor**](https://github.com/devhyper/open-video-editor) | Open source Android video editor, built with Media3 and Jetpack Compose. | — | 747 | GPL-3.0 | `Mob` |
+| [**fx-upscale**](https://github.com/finnvoor/fx-upscale) | Metal-powered video upscaling | — | 698 | CC0-1.0 | `CLI` |
+| [**Litube**](https://github.com/HydeYYHH/litube) | An unofficial, open-source YouTube client for Android. | — | 682 | GPL-3.0 | `Mob` |
+| [**ffmpegthumbnailer**](https://github.com/dirkvdb/ffmpegthumbnailer) | Create thumbnails for your video files | — | 652 | GPL-2.0 | `CLI` |
 | [**Stretto**](https://github.com/benkaiser/stretto) | Music player with Youtube/Soundcloud import and iTunes/Spotify discovery. | — | 634 | MIT | `SH` |
-| [**ffmate**](https://github.com/welovemedia/ffmate) | FFmpeg automation layer | — | 612 | AGPL-3.0 | `CLI` |
-| [**NeoDLP**](https://github.com/neosubhamoy/neodlp) | Modern feature-rich video/audio downloader based on yt-dlp | — | 593 | MIT | `D` |
+| [**ffmate**](https://github.com/welovemedia/ffmate) | FFmpeg automation layer | — | 621 | AGPL-3.0 | `CLI` |
+| [**NeoDLP**](https://github.com/neosubhamoy/neodlp) | Modern feature-rich video/audio downloader based on yt-dlp | — | 598 | MIT | `D` |
 | [**vvdec**](https://github.com/fraunhoferhhi/vvdec) | Fraunhofer Versatile Video Decoder | — | 577 | BSD-3-Clause-Clear | `CLI` |
-| [**vsd**](https://github.com/clitic/vsd) | Download video streams over HTTP, DASH (.mpd), and HLS (.m3u8) | — | 557 | Apache-2.0 | `CLI` |
-| [**PsTube**](https://github.com/prateekmedia/pstube) | Watch and download videos without ads | — | 548 | GPL-3.0 | `D` |
-| [**tubeup**](https://github.com/bibanon/tubeup) | Use yt-dlp to download video/metadata and upload to the Internet Archive | — | 524 | GPL-3.0 | `CLI` |
-| [**Cine**](https://github.com/diegopvlk/Cine) | Play your videos | — | 510 | GPL-3.0 | `D` |
+| [**vsd**](https://github.com/clitic/vsd) | Download video streams over HTTP, DASH (.mpd), and HLS (.m3u8) | — | 558 | Apache-2.0 | `CLI` |
+| [**PsTube**](https://github.com/prateekmedia/pstube) | Watch and download videos without ads | — | 549 | GPL-3.0 | `D` |
+| [**tubeup**](https://github.com/bibanon/tubeup) | Use yt-dlp to download video/metadata and upload to the Internet Archive | — | 525 | GPL-3.0 | `CLI` |
+| [**Cine**](https://github.com/diegopvlk/Cine) | Play your videos | — | 513 | GPL-3.0 | `D` |
 | [**imagesnap**](https://github.com/rharder/imagesnap) | Tool to capture still images from an iSight or other video source | — | 480 | — | `CLI` |
-| [**vod2pod-rss**](https://github.com/madiele/vod2pod-rss) | Convert YouTube and Twitch channels to podcasts, no storage required. Transcodes VoDs to MP3 192k on the fly, generates an RSS feed to use in podcast clients. | — | 395 | MIT | `SH` |
-| [**BiliDownOut**](https://github.com/10miaomiao/bili-down-out) | Export videos downloaded from the Android version of Bilibili App | — | 394 | GPL-3.0 | `Mob` |
-| [**QCTools**](https://github.com/bavc/qctools) | Quality Control Tools for Video Preservation | — | 392 | Other | `CLI` `D` |
+| [**vod2pod-rss**](https://github.com/madiele/vod2pod-rss) | Convert YouTube and Twitch channels to podcasts, no storage required. Transcodes VoDs to MP3 192k on the fly, generates an RSS feed to use in podcast clients. | — | 397 | MIT | `SH` |
+| [**BiliDownOut**](https://github.com/10miaomiao/bili-down-out) | Export videos downloaded from the Android version of Bilibili App | — | 395 | GPL-3.0 | `Mob` |
+| [**QCTools**](https://github.com/bavc/qctools) | Quality Control Tools for Video Preservation | — | 394 | Other | `CLI` `D` |
 | [**lunarr**](https://github.com/lunarr-app/lunarr-go) | Self-hosted media streaming server and Plex alternative for movies and TV | — | 387 | Apache-2.0 | `CLI` |
+| [**ShowCase**](https://github.com/WirelessAlien/MovieDB) | Explore and organize your personal collection of movies and shows | — | 379 | GPL-3.0 | `Mob` |
 | [**tinyice**](https://github.com/DatanoiseTV/tinyice) | Modern, all-in-one Icecast-compatible audio/video streaming server | — | 377 | Apache-2.0 | `CLI` |
-| [**ShowCase**](https://github.com/WirelessAlien/MovieDB) | Explore and organize your personal collection of movies and shows | — | 375 | GPL-3.0 | `Mob` |
+| [**h26forge**](https://github.com/h26forge/h26forge) | Tool for making syntactically valid but semantically spec-noncompliant videos | — | 342 | MIT | `CLI` |
 | [**ChannelTube**](https://github.com/TheWicklowWolf/ChannelTube) | Download video or audio from YouTube channels on a schedule via yt-dlp. | — | 340 | GPL-3.0 | `SH` |
-| [**h26forge**](https://github.com/h26forge/h26forge) | Tool for making syntactically valid but semantically spec-noncompliant videos | — | 338 | MIT | `CLI` |
-| [**Umihi Music**](https://github.com/ilianoKokoro/umihi-music) | A simple Material YouTube Music player | — | 323 | GPL-3.0 | `Mob` |
+| [**Umihi Music**](https://github.com/ilianoKokoro/umihi-music) | A simple Material YouTube Music player | — | 326 | GPL-3.0 | `Mob` |
 | [**YoutubeDL-Server**](https://github.com/nbr23/youtube-dl-server) | Web and REST interface to Youtube-DL for downloading videos onto a server. | — | 321 | MIT | `SH` |
-| [**openapv**](https://github.com/AcademySoftwareFoundation/openapv) | Open Advanced Professional Video Codec | — | 272 | BSD-3-Clause | `CLI` |
-| [**SoundConverter**](https://github.com/kassoulet/soundconverter) | Convert audio files | — | 267 | GPL-3.0 | `D` |
+| [**openapv**](https://github.com/AcademySoftwareFoundation/openapv) | Open Advanced Professional Video Codec | — | 271 | BSD-3-Clause | `CLI` |
+| [**SoundConverter**](https://github.com/kassoulet/soundconverter) | Convert audio files | — | 266 | GPL-3.0 | `D` |
 | [**Aviator**](https://github.com/gianni-rosato/aviator) | Your Video Copilot: AV1/OPUS Video Encoder | — | 254 | GPL-3.0 | `D` |
+| [**InterTune**](https://github.com/ItzSkyeYT/InterTune) | Material 3 local music player and YouTube Music client | — | 254 | GPL-3.0 | `Mob` |
 | [**svt-vp9**](https://github.com/OpenVisualCloud/SVT-VP9) | Scalable Video Technology for VP9 Encoder | — | 249 | Other | `CLI` |
 | [**ydl_api_ng**](https://github.com/Totonyus/ydl_api_ng) | Simple youtube-dl REST API to launch downloads on a distant server. | — | 240 | GPL-3.0 | `SH` |
 | [**xeve**](https://github.com/mpeg5/xeve) | Very fast Essential Video Encoder, MPEG-5 EVC (Essential Video Coding) | — | 231 | Other | `CLI` |
-| [**InterTune**](https://github.com/ItzSkyeYT/InterTune) | Material 3 local music player and YouTube Music client | — | 224 | GPL-3.0 | `Mob` |
-| [**gifcap**](https://github.com/outlook/gifcap) | Capture video from an Android device and make a gif | — | 208 | MIT | `CLI` |
-| [**youtube-dl-nas**](https://github.com/hyeonsangjeon/youtube-dl-nas) | Authenticated yt-dlp download queue for video, audio and subtitles, with history, mobile sharing and NAS file management (fork of youtube-dl-server). | — | 204 | MIT | `SH` |
-| [**cmyflix**](https://github.com/farfalleflickan/cmyflix) | Minimalist Plex/Jellyfin alternative to stream video. | — | 195 | AGPL-3.0 | `SH` |
+| [**gifcap**](https://github.com/outlook/gifcap) | Capture video from an Android device and make a gif | — | 207 | MIT | `CLI` |
+| [**youtube-dl-nas**](https://github.com/hyeonsangjeon/youtube-dl-nas) | Authenticated yt-dlp download queue for video, audio and subtitles, with history, mobile sharing and NAS file management (fork of youtube-dl-server). | — | 205 | MIT | `SH` |
+| [**cmyflix**](https://github.com/farfalleflickan/cmyflix) | Minimalist Plex/Jellyfin alternative to stream video. | — | 194 | AGPL-3.0 | `SH` |
 | [**ClipBucket**](https://github.com/MacWarrior/clipbucket-v5) | Start your own video sharing website (YouTube/Netflix Clone) in a matter of minutes. | — | 182 | Other | `SH` |
-| [**Odysee**](https://github.com/OdyseeTeam/odysee-android) | Explore a whole universe of videos on Odysee from regular people just like you! | — | 173 | — | `Mob` |
+| [**Odysee**](https://github.com/OdyseeTeam/odysee-android) | Explore a whole universe of videos on Odysee from regular people just like you! | — | 174 | — | `Mob` |
 | [**PlayTube**](https://github.com/arslandaim-hub/PlayTube) | Feature-rich YouTube client, simple fast and secure. | — | 161 | GPL-3.0 | `Mob` |
-| [**vapoursynth-bestsource**](https://github.com/vapoursynth/bestsource) | Audio/video source and FFmpeg wrapper | — | 153 | MIT | `CLI` |
-| [**Osmosis**](https://github.com/KonradIT/osmosis) | Copy photos and videos off DJI Osmo cameras over Bluetooth and Wi-Fi | — | 152 | MIT | `Mob` |
-| [**videoalchemy**](https://github.com/viddotech/videoalchemy) | Toolkit expanding video processing capabilities | — | 140 | MIT | `CLI` |
+| [**Osmosis**](https://github.com/KonradIT/osmosis) | Copy photos and videos off DJI Osmo cameras over Bluetooth and Wi-Fi | — | 156 | MIT | `Mob` |
+| [**vapoursynth-bestsource**](https://github.com/vapoursynth/bestsource) | Audio/video source and FFmpeg wrapper | — | 154 | MIT | `CLI` |
+| [**videoalchemy**](https://github.com/viddotech/videoalchemy) | Toolkit expanding video processing capabilities | — | 141 | MIT | `CLI` |
 | [**ImgurViewer**](https://github.com/SpartanJ/ImgurViewer) | A little image viewer to open image and video links from external applications. | — | 136 | — | `Mob` |
-| [**Pxtone collab**](https://github.com/yuxshao/ptcollab) | Multiplayer Music Sequencer | — | 131 | MIT | `D` |
+| [**Pxtone collab**](https://github.com/yuxshao/ptcollab) | Multiplayer Music Sequencer | — | 132 | MIT | `D` |
 | [**flvmeta**](https://github.com/noirotm/flvmeta) | Manipulate Adobe flash video files (FLV) | — | 126 | GPL-2.0 | `CLI` |
-| [**SkyTube Legacy**](https://github.com/SkyTubeTeam/SkyTubeLegacy) | An ad-free and open-source YouTube client for legacy devices. | — | 110 | GPL-3.0 | `Mob` |
-| [**Flux - Local Video Player**](https://github.com/the-mskd-dev/Flux) | Modern local video player and library for your movies, TV shows, and anime. | — | 108 | GPL-3.0 | `Mob` |
-| [**WebTube**](https://github.com/martykan/webTube) | Play YouTube videos | — | 104 | GPL-3.0 | `Mob` |
-| [**Miniter**](https://github.com/mlm-games/miniter) | Video editor built for simple tasks | — | 99 | GPL-3.0 | `Mob` |
-| [**MovieFlix**](https://github.com/shalenMathew/MovieFlix_App) | Cinephile's Movie Diary | — | 98 | MIT | `Mob` |
-| [**NekoVideo**](https://github.com/FellipitoPV/NekoVideo) | Open-source local video player with folders, private content and DLNA cast | — | 92 | GPL-3.0 | `Mob` |
+| [**SkyTube Legacy**](https://github.com/SkyTubeTeam/SkyTubeLegacy) | An ad-free and open-source YouTube client for legacy devices. | — | 112 | GPL-3.0 | `Mob` |
+| [**Flux - Local Video Player**](https://github.com/the-mskd-dev/Flux) | Modern local video player and library for your movies, TV shows, and anime. | — | 110 | GPL-3.0 | `Mob` |
+| [**WebTube**](https://github.com/martykan/webTube) | Play YouTube videos | — | 103 | GPL-3.0 | `Mob` |
+| [**MovieFlix**](https://github.com/shalenMathew/MovieFlix_App) | Cinephile's Movie Diary | — | 102 | MIT | `Mob` |
+| [**Miniter**](https://github.com/mlm-games/miniter) | Video editor built for simple tasks | — | 100 | GPL-3.0 | `Mob` |
+| [**NekoVideo**](https://github.com/FellipitoPV/NekoVideo) | Open-source local video player with folders, private content and DLNA cast | — | 95 | GPL-3.0 | `Mob` |
+| [**Red**](https://github.com/keshavbhatt/red) | YouTube client with TV mode, no ads | — | 89 | GPL-3.0 | `D` |
 | [**xevd**](https://github.com/mpeg5/xevd) | Very fast Essential Video Decoder, MPEG-5 EVC (Essential Video Coding) | — | 87 | Other | `CLI` |
-| [**Red**](https://github.com/keshavbhatt/red) | YouTube client with TV mode, no ads | — | 86 | GPL-3.0 | `D` |
-| [**Murem**](https://github.com/Ignema/youtube-music-remover) | Remove background music from videos and keep the voices, right on your phone. | — | 79 | MIT | `Mob` |
+| [**Murem**](https://github.com/Ignema/youtube-music-remover) | Remove background music from videos and keep the voices, right on your phone. | — | 80 | MIT | `Mob` |
 | [**MKVPriority**](https://github.com/kennethsible/mkvpriority) | Selects preferred audio and subtitle tracks using configurable priority scores and sets the appropriate default and forced flags. | — | 76 | MIT | `SH` |
-| [**Logline - MovieApp**](https://github.com/Patch4Code/Logline) | An Android Open Source Movie App | — | 67 | GPL-3.0 | `Mob` |
+| [**Logline - MovieApp**](https://github.com/Patch4Code/Logline) | An Android Open Source Movie App | — | 68 | GPL-3.0 | `Mob` |
 | [**termrec**](https://github.com/kilobyte/termrec) | Record videos of terminal output | — | 67 | LGPL-3.0 | `CLI` |
-| [**Elengrab**](https://github.com/neosy/elengrab) | Fast cross-platform video and audio downloader and media viewer with flexible format and quality options. Supports 1000+ websites including YouTube, Instagram, TikTok, Twitch and more. | — | 57 | AGPL-3.0 | `SH` |
-| [**EngPlayer**](https://github.com/Falldaemon/EngPlayer) | Modern IPTV and Media Center | — | 52 | GPL-3.0 | `D` |
+| [**Elengrab**](https://github.com/neosy/elengrab) | Fast cross-platform video and audio downloader and media viewer with flexible format and quality options. Supports 1000+ websites including YouTube, Instagram, TikTok, Twitch and more. | — | 58 | AGPL-3.0 | `SH` |
+| [**EngPlayer**](https://github.com/Falldaemon/EngPlayer) | Modern IPTV and Media Center | — | 53 | GPL-3.0 | `D` |
 | [**MhWaveEdit**](https://github.com/magnush/mhwaveedit) | MhWaveEdit is a graphical program for editing sound files | — | 48 | GPL-2.0 | `D` |
-| [**Mirumoji**](https://github.com/svdC1/mirumoji) | Japanese immersion toolkit providing clickable, tokenized subtitles with dictionary lookups and transcription generation. | — | 46 | MIT | `SH` |
-| [**IPTV Mine Pro**](https://github.com/samyak2403/IPTVMine-Pro) | Watch live TV channels, movies, and shows from M3U playlists. | — | 43 | MIT | `Mob` |
-| [**Sakayori Music**](https://github.com/Sakayorii/sakayori-music) | Material 3 YouTube Music client for Android | — | 42 | GPL-3.0 | `Mob` |
-| [**TV Viewer - IPTV Streaming**](https://github.com/tv-viewer-app/tv_viewer) | Free open-source IPTV player with community channels and opt-in analytics. | — | 42 | MIT | `Mob` |
+| [**Mirumoji**](https://github.com/svdC1/mirumoji) | Japanese immersion toolkit providing clickable, tokenized subtitles with dictionary lookups and transcription generation. | — | 47 | MIT | `SH` |
+| [**IPTV Mine Pro**](https://github.com/samyak2403/IPTVMine-Pro) | Watch live TV channels, movies, and shows from M3U playlists. | — | 46 | MIT | `Mob` |
+| [**Sakayori Music**](https://github.com/Sakayorii/sakayori-music) | Material 3 YouTube Music client for Android | — | 43 | GPL-3.0 | `Mob` |
+| [**TV Viewer - IPTV Streaming**](https://github.com/tv-viewer-app/tv_viewer) | Free open-source IPTV player with community channels and opt-in analytics. | — | 43 | MIT | `Mob` |
 | [**sub2srt**](https://github.com/robelix/sub2srt) | Convert subtitles from .sub to subviewer .srt format | — | 39 | GPL-2.0 | `CLI` |
-| [**MediaConch**](https://github.com/MediaArea/MediaConch) | Implementation checker, policy checker, reporter, and fixer | — | 34 | — | `D` |
+| [**MediaConch**](https://github.com/MediaArea/MediaConch) | Implementation checker, policy checker, reporter, and fixer | — | 35 | — | `D` |
+| [**SleepGuard - dead man's switch**](https://github.com/OlafDrechsler/SleepGuard) | Locks your phone when you fall asleep watching videos. No ads, open source. | — | 32 | GPL-3.0 | `Mob` |
 | [**Cinema**](https://github.com/artemanufrij/playmyvideos) | A video player for watching local video files | — | 31 | — | `D` |
-| [**SleepGuard - dead man's switch**](https://github.com/OlafDrechsler/SleepGuard) | Locks your phone when you fall asleep watching videos. No ads, open source. | — | 31 | GPL-3.0 | `Mob` |
 | [**Aurora Media Player**](https://github.com/daniacosta-dev/auroramediaplayer) | Listen to music, watch local and online videos | — | 26 | GPL-3.0 | `D` |
-| [**LearnTube**](https://github.com/akshvaishnav21/LearnTube) | A learning-focused YouTube client with progress tracking and notes. | — | 25 | GPL-3.0 | `Mob` |
 | [**EcoTubeHQ**](https://github.com/ecotubehq/player) | Hardware Accelerated Video Player | — | 24 | GPL-3.0 | `D` |
+| [**LearnTube**](https://github.com/akshvaishnav21/LearnTube) | A learning-focused YouTube client with progress tracking and notes. | — | 24 | GPL-3.0 | `Mob` |
+| [**Memento**](https://github.com/ans-ibrahim/Memento) | Track movies and TV shows you watch | — | 23 | GPL-3.0 | `D` |
+| [**Frame Extractor**](https://github.com/tailgunnerx/FrameExtractor) | Extract high-resolution frames from any video with millisecond precision. | — | 22 | Apache-2.0 | `Mob` |
 | [**Gyre**](https://github.com/HelpSeeker/Gyre) | A downloader for videos from Coub | — | 22 | GPL-3.0 | `D` |
 | [**Pwall**](https://github.com/ltiber/pwall) | Browse your photos/videos | — | 22 | — | `D` |
 | [**Inventum**](https://github.com/qqq3/inventum) | Learn more about your favorite movies and TV shows | — | 21 | GPL-3.0 | `Mob` |
-| [**Memento**](https://github.com/ans-ibrahim/Memento) | Track movies and TV shows you watch | — | 21 | GPL-3.0 | `D` |
 | [**Ratelog**](https://github.com/golmenero/ratelog) | Movie tracker and rating app. | Letterboxd | 21 | AGPL-3.0 | `SH` |
 | [**OmegaPlayer**](https://github.com/arslandaim-hub/OmegaPlayer) | Better and easier video playback Music player Private Vault with biometric | — | 20 | GPL-3.0 | `Mob` |
-| [**Frame Extractor**](https://github.com/tailgunnerx/FrameExtractor) | Extract high-resolution frames from any video with millisecond precision. | — | 19 | Apache-2.0 | `Mob` |
+| [**Subtitld**](https://github.com/Subtitld/subtitld) | Create, translate and dub subtitles | — | 20 | GPL-3.0 | `D` |
+| [**Sakuro**](https://github.com/LinDevHard/sakuro) | Local video player with real-time, configurable upscaling | — | 19 | GPL-3.0 | `Mob` |
 | [**Seenema: Movie Tracker**](https://github.com/Sitavi/Seenema-movie-tracker) | Track and rate the films and series you have watched. No account, no ads. | — | 19 | GPL-3.0 | `Mob` |
-| [**Sakuro**](https://github.com/LinDevHard/sakuro) | Local video player with real-time, configurable upscaling | — | 18 | GPL-3.0 | `Mob` |
 | [**Souvenirs**](https://github.com/zorgluf/souvenirs-android) | Make photo albums and share them on Nextcloud. Support for image, sound, video, | — | 17 | GPL-3.0 | `Mob` |
-| [**Subtitld**](https://github.com/Subtitld/subtitld) | Create, translate and dub subtitles | — | 17 | GPL-3.0 | `D` |
+| [**DV Analyzer**](https://github.com/MediaArea/DVAnalyzer) | Analyze DV streams and report errors | — | 15 | GPL-3.0 | `D` |
 | [**Shelfly**](https://github.com/stignarnia/shelfly) | A TV shows & movies tracker that backs up to your own WebDAV server | — | 14 | GPL-3.0 | `Mob` |
-| [**DV Analyzer**](https://github.com/MediaArea/DVAnalyzer) | Analyze DV streams and report errors | — | 13 | GPL-3.0 | `D` |
 | [**MOV MetaEdit**](https://github.com/MediaArea/MOVMetaEdit) | Embed and edit Universal Ad ID metadata in MOV or MP4 files | — | 11 | MIT | `D` |
 | [**Ring-R**](https://github.com/samgrande/RingR) | Create custom ringtones from your favorite youtube videos | — | 10 | Other | `Mob` |
 | [**AVI MetaEdit**](https://github.com/MediaArea/AVIMetaEdit) | Embed, validate, and export AVI files metadata | — | 9 | Other | `D` |
 | [**FirTube**](https://github.com/sirdeepsleep/FirTube) | FirTube — simple webView browser for YouTube | — | 8 | Unlicense | `Mob` |
 | [**Animation Maker**](https://github.com/Gh05t-1337/AnimationMaker) | A tool to convert image sequences into video files | — | 7 | 0BSD | `Mob` |
 | [**Baby Touch Lock**](https://github.com/dmici/baby-touch-lock) | Block accidental touches, gestures and buttons while your kid watches videos | — | 7 | GPL-3.0 | `Mob` |
-| [**SponsorCut**](https://github.com/Guy-Steiff/SponsorCut) | Remove unwanted segments from local video and audio files, with optional segment | — | 6 | GPL-3.0 | `Mob` |
-| [**PlusPlay**](https://github.com/kmfoysal06/plus-play) | A minimal, lightweight Android video player app written in Kotlin | — | 5 | MIT | `Mob` |
+| [**PlusPlay**](https://github.com/kmfoysal06/plus-play) | A minimal, lightweight Android video player app written in Kotlin | — | 7 | MIT | `Mob` |
+| [**SponsorCut**](https://github.com/Guy-Steiff/SponsorCut) | Remove unwanted segments from local video and audio files, with optional segment | — | 7 | GPL-3.0 | `Mob` |
 | [**Youtube Video Listing App (By The Creative Team)**](https://github.com/mohamedbelhassen/YoutubeListingApp) | This app is a kind of Youtube Video catalog having an online cloud backend based | — | 5 | Apache-2.0 | `Mob` |
 | [**King Post**](https://github.com/KingAlexGilbert/king-post) | Share videos to YouTube, TikTok, Instagram, and other Android apps | — | 4 | GPL-3.0 | `Mob` |
 | [**liquidsoap**](https://github.com/savonet/liquidsoap-release-assets) | Audio and video streaming language | — | 1 | — | `CLI` |
@@ -198,5 +197,6 @@
 | [**Try LBRY**](https://gitlab.com/gardenappl/try-lbry) | Let's see if your favourite YouTube content is available on LBRY | — | — | — | `Mob` |
 | [**Video Player**](https://gitlab.gnome.org/GNOME/showtime) | Watch without distraction | — | — | — | `D` |
 | [**Videos**](https://gitlab.gnome.org/GNOME/totem) | Play movies | — | — | — | `D` |
+| [**ViMusic**](https://gitlab.com/4the-people-media-group/ViMusic) | Seamlessly stream music from YouTube Music | — | — | — | `Mob` |
 
 ★ hand-picked entry. Sources: curated list, awesome-selfhosted, Flathub, F-Droid, Homebrew ([NOTICE](../NOTICE.md)).

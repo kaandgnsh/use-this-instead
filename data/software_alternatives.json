@@ -241,7 +241,7 @@
     {
      "for": "Substance Painter",
      "use": "ArmorPaint",
-     "repo": "armory3d/armorpaint",
+     "repo": "armory3d/armory",
      "desc": "PBR texture painting for 3D models.",
      "desc_tr": "3B modellere PBR doku boyama.",
      "tags": [
@@ -3716,7 +3716,7 @@
     {
      "for": "Bitly, Rebrandly",
      "use": "Shlink",
-     "repo": "shlinkio/shlink",
+     "repo": "getshlink/shlink",
      "desc": "URL shortener with your own domain and stats.",
      "desc_tr": "Kendi alan adınla URL kısaltıcı ve istatistik.",
      "tags": [

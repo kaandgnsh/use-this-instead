@@ -2,23 +2,23 @@
 
 [← Full catalog](README.md) · [README](../README.md) · [Searchable site](https://kaandgnsh.github.io/use-this-instead/?k=eposta)
 
-228 entries, sorted by GitHub stars.
+229 entries, sorted by GitHub stars.
 
 | Name | What it does | Instead of | Stars | License | Type |
 |---|---|---|--:|---|---|
 | [**Ghost**](https://github.com/TryGhost/Ghost) ★ | Publishing and paid-membership newsletters. | Substack | 56k | MIT | `W` `SH` |
-| [**googleworkspace-cli**](https://github.com/googleworkspace/cli) | CLI for Drive, Gmail, Calendar, Sheets, Docs, Chat, Admin, and more | — | 32.7k | Apache-2.0 | `CLI` |
-| [**listmonk**](https://github.com/knadh/listmonk) ★ | High-performance newsletter and mailing list manager. | Mailchimp | 24.6k | AGPL-3.0 | `W` `SH` |
+| [**googleworkspace-cli**](https://github.com/googleworkspace/cli) | CLI for Drive, Gmail, Calendar, Sheets, Docs, Chat, Admin, and more | — | 32.8k | Apache-2.0 | `CLI` |
+| [**listmonk**](https://github.com/knadh/listmonk) ★ | High-performance newsletter and mailing list manager. | Mailchimp | 24.7k | AGPL-3.0 | `W` `SH` |
 | [**docker-mailserver**](https://github.com/docker-mailserver/docker-mailserver) | Production-ready fullstack but simple mail server (SMTP, IMAP, LDAP, Antispam, Antivirus, etc.) running inside a container. Only configuration files, no SQL database. | — | 19.8k | MIT | `SH` |
 | [**Mailspring**](https://github.com/Foundry376/Mailspring) ★ | Polished desktop email client. | Superhuman, Spark | 18.1k | GPL-3.0 | `D` |
 | [**Postal**](https://github.com/postalserver/postal) ★ | Transactional email sending server. | SendGrid, Postmark | 17k | MIT | `SH` |
-| [**Stalwart Mail**](https://github.com/stalwartlabs/stalwart) ★ | JMAP/IMAP/SMTP mail server written in Rust. | Gmail, Google Workspace | 16.8k | — | `SH` |
+| [**Stalwart Mail**](https://github.com/stalwartlabs/stalwart) ★ | JMAP/IMAP/SMTP mail server written in Rust. | Gmail, Google Workspace | 16.9k | — | `SH` |
 | [**Mail-in-a-Box**](https://github.com/mail-in-a-box/mailinabox) ★ | One-command mail server setup. | Google Workspace | 15.5k | CC0-1.0 | `SH` |
 | [**Thunderbird**](https://github.com/thunderbird/thunderbird-android) ★ | Email, calendar and contacts; Android version (formerly K-9). | Outlook, Apple Mail | 14.4k | Apache-2.0 | `D` `Mob` |
 | [**Mailcow**](https://github.com/mailcow/mailcow-dockerized) ★ | Complete mail server and webmail with Docker. | Gmail, Outlook.com (mail server) | 13.9k | GPL-3.0 | `SH` |
 | [**Mautic**](https://github.com/mautic/mautic) ★ | Marketing automation, segments and campaigns. | Mailchimp, HubSpot Marketing | 11.2k | Other | `W` `SH` |
-| [**mailpit**](https://github.com/axllent/mailpit) | Web and API based SMTP testing | — | 11.1k | MIT | `CLI` |
-| [**Tuta Calendar**](https://github.com/tutao/tutanota) | Quantum-safe encrypted planner to schedule & manage your events & sync calendars | — | 8.2k | GPL-3.0 | `Mob` |
+| [**mailpit**](https://github.com/axllent/mailpit) | Web and API based SMTP testing | — | 11.2k | MIT | `CLI` |
+| [**Tuta Calendar**](https://github.com/tutao/tutanota) | Quantum-safe encrypted planner to schedule & manage your events & sync calendars | — | 8.3k | GPL-3.0 | `Mob` |
 | [**himalaya**](https://github.com/pimalaya/himalaya) | CLI email client written in Rust | — | 7.8k | Apache-2.0 | `CLI` |
 | [**Mailu**](https://github.com/Mailu/Mailu) | Simple yet full-featured mail server as a set of Docker images. | — | 7.7k | Other | `SH` |
 | [**pywhat**](https://github.com/bee-san/pyWhat) | Identify anything: emails, IP addresses, and more | — | 7.4k | MIT | `CLI` |
@@ -26,8 +26,8 @@
 | [**SimpleLogin**](https://github.com/simple-login/app) | Email alias solution to protect your email address. Comes with browser extensions and mobile apps. | — | 7.2k | AGPL-3.0 | `SH` |
 | [**Maddy Mail Server**](https://github.com/foxcpp/maddy) | All-in-one mail server that implements SMTP (both MTA and MX) and IMAP. Replaces Postfix, Dovecot, OpenDKIM, OpenSPF, OpenDMARC with single daemon. | — | 6.1k | GPL-3.0 | `SH` |
 | [**Mox**](https://github.com/mjl-/mox) | Complete e-mail solution with IMAP4, SMTP, SPF, DKIM, DMARC, MTA-STS, DANE and DNSSEC, reputation-based and content-based junk filtering, Internationalization (IDNA), automatic TLS with ACME and Let's Encrypt, account… | — | 6k | MIT | `CLI` `SH` |
-| [**Planify**](https://github.com/alainm23/planify) | Forget about forgetting things | — | 5.8k | GPL-3.0 | `D` |
-| [**Haraka**](https://github.com/haraka/Haraka) | Fast, highly extensible, and event driven SMTP server. | — | 5.6k | MIT | `SH` |
+| [**Planify**](https://github.com/alainm23/planify) | Forget about forgetting things | — | 5.9k | GPL-3.0 | `D` |
+| [**Haraka**](https://github.com/haraka/Haraka) | Fast, highly extensible, and event driven SMTP server. | — | 5.7k | MIT | `SH` |
 | [**Radicale**](https://github.com/Kozea/Radicale) ★ | Lightweight CalDAV/CardDAV server. | Google Calendar (server) | 5.3k | GPL-3.0 | `SH` |
 | [**addy.io**](https://github.com/anonaddy/anonaddy) ★ | Unlimited email aliases for privacy. | SimpleLogin, Firefox Relay | 5k | AGPL-3.0 | `W` `SH` |
 | [**FairEmail**](https://github.com/M66B/FairEmail) | Fully featured email client. Neat, intuitive user interface. Privacy friendly | — | 4.9k | GPL-3.0 | `Mob` |
@@ -40,8 +40,8 @@
 | [**pop**](https://github.com/charmbracelet/pop) | Send emails from your terminal | — | 2.9k | MIT | `CLI` |
 | [**Etar - OpenSource Calendar**](https://github.com/Etar-Group/Etar-Calendar) | Etar is a material designed open source calendar, for everyone! | — | 2.6k | GPL-3.0 | `Mob` |
 | [**Open Archiver**](https://github.com/LogicLabs-OU/OpenArchiver) | Email archiving solution with full-text search and eDiscovery search features. | — | 2.5k | AGPL-3.0 | `SH` |
-| [**Fossify Calendar**](https://github.com/FossifyOrg/Calendar) | Securely plan, schedule, and set reminders with our private calendar app. | — | 2.3k | GPL-3.0 | `Mob` |
 | [**mail-archiver**](https://github.com/s1t5/mail-archiver) | Web application for archiving, searching, and exporting emails from multiple accounts (IMAP, M365 or Import). Featuring folder sync, attachment support, mailbox migration and a dashboard. | — | 2.3k | GPL-3.0 | `SH` |
+| [**Fossify Calendar**](https://github.com/FossifyOrg/Calendar) | Securely plan, schedule, and set reminders with our private calendar app. | — | 2.3k | GPL-3.0 | `Mob` |
 | [**Keila**](https://github.com/pentacent/keila) | Reliable and easy-to-use newsletter tool. | Mailchimp and Sendinblue | 2.3k | AGPL-3.0 | `SH` |
 | [**msgvault**](https://github.com/kenn-io/msgvault) | Archive a lifetime of email and chat with offline search and analytics | — | 2.2k | MIT | `CLI` |
 | [**SOGo**](https://github.com/Alinto/sogo) | SOGo offers multiple ways to access the calendaring and messaging data. CalDAV, CardDAV, GroupDAV, as well as ActiveSync, including native Outlook compatibility and Web interface. | — | 2.2k | GPL-2.0 | `SH` |
@@ -63,122 +63,123 @@
 | [**Orgzly Revived**](https://github.com/orgzly-revived/orgzly-android-revived) | Outliner for taking notes and managing to-do lists in Org-mode format | — | 1.2k | GPL-3.0 | `Mob` |
 | [**git-cal**](https://github.com/k4rthik/git-cal) | GitHub-like contributions calendar but on the command-line | — | 1.1k | MIT | `CLI` |
 | [**Aerion**](https://github.com/hkdb/aerion) | Lightweight open-source email client for Linux | — | 1.1k | Apache-2.0 | `D` |
-| [**Betterbird**](https://github.com/Betterbird/thunderbird-patches) | A better version of Thunderbird | — | 1k | Other | `D` |
+| [**Betterbird**](https://github.com/Betterbird/thunderbird-patches) | A better version of Thunderbird | — | 1.1k | Other | `D` |
 | [**Persian Calendar**](https://github.com/persian-calendar/persian-calendar) | Android Persian Calendar | — | 1k | GPL-3.0 | `Mob` |
-| [**Fossify Contacts**](https://github.com/FossifyOrg/Contacts) | Manage your contacts privately and efficiently with vCard support | — | 969 | GPL-3.0 | `Mob` |
-| [**imapfilter**](https://github.com/lefcha/imapfilter) | IMAP message processor/filter | — | 944 | MIT | `CLI` |
-| [**Birdtray**](https://github.com/gyunaev/birdtray) | System tray new mail notification for Thunderbird | — | 928 | GPL-3.0 | `D` |
-| [**phpList**](https://github.com/phpList/phplist3) | Newsletter and email marketing with advanced management of subscribers, bounces, and plugins. | — | 883 | AGPL-3.0 | `SH` |
-| [**Davis**](https://github.com/tchapi/davis) | Simple, dockerizable and fully translatable admin interface for sabre/dav based on Symfony 5 and Bootstrap 4, largely inspired by Baïkal. | — | 774 | MIT | `SH` |
-| [**Orgro**](https://github.com/amake/orgro) | Live your life in Org Mode? Take it with you on your Android device. | — | 745 | GPL-3.0 | `Mob` |
-| [**Connect You**](https://github.com/you-apps/ConnectYou) | Privacy focused contacts and SMS messenger app build with MD3 | — | 741 | GPL-3.0 | `Mob` |
-| [**Productivity System - timeto.me**](https://github.com/Medvedev91/timeto.me) | Goals, checklists, tasks, repetitive tasks, calendar and 24/7 time tracking. | — | 741 | GPL-3.0 | `Mob` |
-| [**Jtx Board journals\|notes\|tasks**](https://github.com/TechbeeAT/jtxBoard) | Keep track of journals, notes & tasks - iCalendar compliant and syncable with yo | — | 713 | GPL-3.0 | `Mob` |
-| [**Django-CRM**](https://github.com/DjangoCRM/django-crm) | Analytical CRM with tasks management, email marketing and many more. Django CRM is built for individual use, businesses of any size or freelancers and is designed to provide easy customization and quick development. | — | 659 | AGPL-3.0 | `SH` |
-| [**Cyrus IMAP**](https://github.com/cyrusimap/cyrus-imapd) | Email (IMAP/POP3), contacts and calendar server. | — | 656 | Other | `SH` |
-| [**Manage My Damn Life**](https://github.com/intri-in/manage-my-damn-life-nextjs) | Manage my Damn Life (MMDL) is a front end for managing your CalDAV tasks and calendars. | — | 655 | GPL-3.0 | `SH` |
-| [**offlineimap**](https://github.com/OfflineIMAP/offlineimap3) | Synchronizes emails between two repositories | — | 641 | Other | `CLI` |
-| [**Xandikos**](https://github.com/jelmer/xandikos) | CardDAV and CalDAV server with minimal administrative overhead, backed by a Git repository. | — | 612 | GPL-3.0 | `SH` |
-| [**mailsy**](https://github.com/BalliAsghar/Mailsy) | Quickly generate a temporary email address | — | 603 | — | `CLI` |
-| [**OpenSMTPD**](https://github.com/OpenSMTPD/OpenSMTPD) | Secure SMTP server implementation from the OpenBSD project. | — | 591 | Other | `SH` |
+| [**Fossify Contacts**](https://github.com/FossifyOrg/Contacts) | Manage your contacts privately and efficiently with vCard support | — | 977 | GPL-3.0 | `Mob` |
+| [**imapfilter**](https://github.com/lefcha/imapfilter) | IMAP message processor/filter | — | 945 | MIT | `CLI` |
+| [**Birdtray**](https://github.com/gyunaev/birdtray) | System tray new mail notification for Thunderbird | — | 927 | GPL-3.0 | `D` |
+| [**phpList**](https://github.com/phpList/phplist3) | Newsletter and email marketing with advanced management of subscribers, bounces, and plugins. | — | 885 | AGPL-3.0 | `SH` |
+| [**Davis**](https://github.com/tchapi/davis) | Simple, dockerizable and fully translatable admin interface for sabre/dav based on Symfony 5 and Bootstrap 4, largely inspired by Baïkal. | — | 775 | MIT | `SH` |
+| [**Orgro**](https://github.com/amake/orgro) | Live your life in Org Mode? Take it with you on your Android device. | — | 746 | GPL-3.0 | `Mob` |
+| [**Productivity System - timeto.me**](https://github.com/Medvedev91/timeto.me) | Goals, checklists, tasks, repetitive tasks, calendar and 24/7 time tracking. | — | 746 | GPL-3.0 | `Mob` |
+| [**Connect You**](https://github.com/you-apps/ConnectYou) | Privacy focused contacts and SMS messenger app build with MD3 | — | 742 | GPL-3.0 | `Mob` |
+| [**Jtx Board journals\|notes\|tasks**](https://github.com/TechbeeAT/jtxBoard) | Keep track of journals, notes & tasks - iCalendar compliant and syncable with yo | — | 718 | GPL-3.0 | `Mob` |
+| [**Django-CRM**](https://github.com/DjangoCRM/django-crm) | Analytical CRM with tasks management, email marketing and many more. Django CRM is built for individual use, businesses of any size or freelancers and is designed to provide easy customization and quick development. | — | 662 | AGPL-3.0 | `SH` |
+| [**Manage My Damn Life**](https://github.com/intri-in/manage-my-damn-life-nextjs) | Manage my Damn Life (MMDL) is a front end for managing your CalDAV tasks and calendars. | — | 658 | GPL-3.0 | `SH` |
+| [**Cyrus IMAP**](https://github.com/cyrusimap/cyrus-imapd) | Email (IMAP/POP3), contacts and calendar server. | — | 657 | Other | `SH` |
+| [**offlineimap**](https://github.com/OfflineIMAP/offlineimap3) | Synchronizes emails between two repositories | — | 642 | Other | `CLI` |
+| [**Xandikos**](https://github.com/jelmer/xandikos) | CardDAV and CalDAV server with minimal administrative overhead, backed by a Git repository. | — | 613 | GPL-3.0 | `SH` |
+| [**mailsy**](https://github.com/BalliAsghar/Mailsy) | Quickly generate a temporary email address | — | 604 | — | `CLI` |
+| [**OpenSMTPD**](https://github.com/OpenSMTPD/OpenSMTPD) | Secure SMTP server implementation from the OpenBSD project. | — | 592 | Other | `SH` |
 | [**Cloudlog**](https://github.com/magicbug/cloudlog) | Log your amateur radio contacts anywhere. | — | 577 | MIT | `SH` |
-| [**RedNotebook**](https://github.com/jendrikseipp/rednotebook) | Graphical diary and journal | — | 561 | GPL-2.0 | `D` |
-| [**SimpleLogin \| Anti-spam**](https://github.com/simple-login/Simple-Login-Android) | Protect your email inbox with a secure and open source solution by SimpleLogin | — | 540 | Other | `Mob` |
-| [**KashCal**](https://github.com/KashCal/KashCal) | Family on iCloud, work on Google, you on CalDAV? KashCal takes everyone's side. | — | 532 | Other | `Mob` |
-| [**ICSx⁵**](https://github.com/bitfireAT/icsx5) | Subscribe to Webcal (.ics) calendars | — | 415 | GPL-3.0 | `Mob` |
+| [**RedNotebook**](https://github.com/jendrikseipp/rednotebook) | Graphical diary and journal | — | 562 | GPL-2.0 | `D` |
+| [**KashCal**](https://github.com/KashCal/KashCal) | Family on iCloud, work on Google, you on CalDAV? KashCal takes everyone's side. | — | 543 | Other | `Mob` |
+| [**SimpleLogin \| Anti-spam**](https://github.com/simple-login/Simple-Login-Android) | Protect your email inbox with a secure and open source solution by SimpleLogin | — | 541 | Other | `Mob` |
+| [**ICSx⁵**](https://github.com/bitfireAT/icsx5) | Subscribe to Webcal (.ics) calendars | — | 416 | GPL-3.0 | `Mob` |
 | [**NoNonsense Notes**](https://github.com/spacecowboy/NotePad) | A simple notepad and to-do app with an excellent navigation | — | 410 | GPL-3.0 | `Mob` |
-| [**Piler**](https://github.com/jsuto/piler) | Feature-rich email archiving solution. | — | 370 | Other | `SH` |
-| [**Flux**](https://github.com/chindaronit/Flux) | Stay organized. Stay focused. Stay in Flux. | — | 363 | GPL-3.0 | `Mob` |
-| [**Casio G-Shock Smart Sync**](https://github.com/izivkov/CasioGShockSmartSync) | Add smart functions to your Casio square BT G-Shock Watch. | — | 323 | Apache-2.0 | `Mob` |
-| [**Sympa**](https://github.com/sympa-community/sympa) | Mailing list manager. | — | 319 | GPL-2.0 | `SH` |
-| [**egroupware**](https://github.com/EGroupware/egroupware) | Software suite including calendars, address books, notepad, project management tools, client relationship management tools (CRM), knowledge management tools, a wiki and a CMS. | — | 303 | Other | `SH` |
+| [**Piler**](https://github.com/jsuto/piler) | Feature-rich email archiving solution. | — | 373 | Other | `SH` |
+| [**Flux**](https://github.com/chindaronit/Flux) | Stay organized. Stay focused. Stay in Flux. | — | 364 | GPL-3.0 | `Mob` |
+| [**Casio G-Shock Smart Sync**](https://github.com/izivkov/CasioGShockSmartSync) | Add smart functions to your Casio square BT G-Shock Watch. | — | 327 | Apache-2.0 | `Mob` |
+| [**Sympa**](https://github.com/sympa-community/sympa) | Mailing list manager. | — | 320 | GPL-2.0 | `SH` |
+| [**egroupware**](https://github.com/EGroupware/egroupware) | Software suite including calendars, address books, notepad, project management tools, client relationship management tools (CRM), knowledge management tools, a wiki and a CMS. | — | 304 | Other | `SH` |
+| [**tidemail**](https://github.com/allisonhere/tidemail) | TUI email client, supports IMAP, Gmail & Outlook OAuth | — | 302 | MIT | `CLI` |
 | [**Group Office**](https://github.com/Intermesh/groupoffice) | Enterprise CRM and groupware tool. Share projects, calendars, files and e-mail online with co-workers and clients. | — | 290 | AGPL-3.0 | `SH` |
-| [**nmail**](https://github.com/d99kris/nmail) | Terminal-based email client for Linux and macOS | — | 271 | MIT | `CLI` |
-| [**DragonFly**](https://github.com/corecode/dma) | Small MTA for home and office use. Works on Linux and FreeBSD. | — | 267 | Other | `SH` |
-| [**tidemail**](https://github.com/allisonhere/tidemail) | TUI email client, supports IMAP, Gmail & Outlook OAuth | — | 259 | MIT | `CLI` |
+| [**nmail**](https://github.com/d99kris/nmail) | Terminal-based email client for Linux and macOS | — | 272 | MIT | `CLI` |
+| [**DragonFly**](https://github.com/corecode/dma) | Small MTA for home and office use. Works on Linux and FreeBSD. | — | 268 | Other | `SH` |
 | [**urlscan**](https://github.com/firecat53/urlscan) | View/select the URLs in an email message or file | — | 250 | GPL-2.0 | `CLI` |
 | [**Addy.io**](https://github.com/anonaddy/addy-android) | Anonymous Email Forwarding | — | 239 | MIT | `Mob` |
-| [**Infomaniak Mail**](https://github.com/Infomaniak/android-kMail) | The secure messaging service for your emails | — | 225 | GPL-3.0 | `Mob` |
+| [**Infomaniak Mail**](https://github.com/Infomaniak/android-kMail) | The secure messaging service for your emails | — | 226 | GPL-3.0 | `Mob` |
 | [**ChatLaunch for WhatsApp**](https://github.com/theolm/WhatsAppNoContact) | Start WhatsApp chats without adding numbers to contacts. | — | 222 | MIT | `Mob` |
+| [**dayGLANCE**](https://github.com/krelltunez/dayGLANCE) | Day planner with drag-and-drop time blocking, inbox, recurring tasks, habits, routines, goals, projects and Pomodoro focus mode, plus iCal and CalDAV calendar sync. Data stays in the browser, with optional WebDAV or… | — | 208 | MIT | `SH` |
 | [**Did I Take My Meds?**](https://github.com/CorruptedArk/did-i-take-my-meds) | An app to manage and track medication doses | — | 205 | GPL-3.0 | `Mob` |
-| [**dayGLANCE**](https://github.com/krelltunez/dayGLANCE) | Day planner with drag-and-drop time blocking, inbox, recurring tasks, habits, routines, goals, projects and Pomodoro focus mode, plus iCal and CalDAV calendar sync. Data stays in the browser, with optional WebDAV or… | — | 198 | MIT | `SH` |
-| [**hebcal**](https://github.com/hebcal/hebcal) | Perpetual Jewish calendar for the command-line | — | 193 | GPL-2.0 | `CLI` |
-| [**Todo Agenda**](https://github.com/andstatus/todoagenda) | Home screen widgets displaying events from selected calendars and task lists | — | 180 | Apache-2.0 | `Mob` |
-| [**Bloom: Org-mode Notes & Tasks**](https://github.com/rrajath/bloom) | A native Org-mode notes app for Android. Your notes stay plain .org files. | — | 179 | Apache-2.0 | `Mob` |
+| [**hebcal**](https://github.com/hebcal/hebcal) | Perpetual Jewish calendar for the command-line | — | 194 | GPL-2.0 | `CLI` |
+| [**Bloom: Org-mode Notes & Tasks**](https://github.com/rrajath/bloom) | A native Org-mode notes app for Android. Your notes stay plain .org files. | — | 193 | Apache-2.0 | `Mob` |
+| [**Todo Agenda**](https://github.com/andstatus/todoagenda) | Home screen widgets displaying events from selected calendars and task lists | — | 181 | Apache-2.0 | `Mob` |
+| [**Meron**](https://github.com/nonbili/meron) | Chat-style email with boards | — | 167 | AGPL-3.0 | `D` `Mob` |
 | [**Birthday Adapter**](https://github.com/SufficientlySecure/birthday-calendar) | See birthdays and other events from your contacts in your calendar. | — | 160 | GPL-3.0 | `Mob` |
 | [**Dosage**](https://github.com/diegopvlk/Dosage) | Keep track of your treatments | — | 159 | GPL-3.0 | `D` |
-| [**WriteOn: Simple Notepad**](https://github.com/3zpnix/WriteOn) | A clean function-based intuitive note-taking app with Material You design. | — | 159 | Apache-2.0 | `Mob` |
-| [**Linwood Flow Nightly**](https://github.com/LinwoodDev/Flow) | Feature rich event, group and time management system | — | 158 | AGPL-3.0 | `Mob` |
-| [**Dux Calendar**](https://github.com/duxlabs-dev/dux-calendar) | Calendar from the Dux Labs Suite | — | 149 | MIT | `D` |
+| [**Linwood Flow Nightly**](https://github.com/LinwoodDev/Flow) | Feature rich event, group and time management system | — | 159 | AGPL-3.0 | `Mob` |
+| [**WriteOn: Simple Notepad**](https://github.com/3zpnix/WriteOn) | A clean function-based intuitive note-taking app with Material You design. | — | 158 | Apache-2.0 | `Mob` |
+| [**Dux Calendar**](https://github.com/duxlabs-dev/dux-calendar) | Calendar from the Dux Labs Suite | — | 153 | MIT | `D` |
 | [**Giggity**](https://github.com/Wilm0r/giggity) | Schedule viewer for conferences and other events | — | 149 | GPL-2.0 | `Mob` |
+| [**SilentSuite - Secure Data Sync**](https://github.com/silentsuite-io/silentsuite) | End-to-end encrypted sync for calendar, contacts, and tasks | — | 146 | AGPL-3.0 | `Mob` |
 | [**bower-mail**](https://github.com/wangp/bower) | Curses terminal client for the Notmuch email system | — | 145 | Other | `CLI` |
-| [**SilentSuite - Secure Data Sync**](https://github.com/silent-suite/silentsuite) | End-to-end encrypted sync for calendar, contacts, and tasks | — | 144 | AGPL-3.0 | `Mob` |
-| [**Meron**](https://github.com/nonbili/meron) | Fast/secure mail client with kanban and chat views | — | 143 | AGPL-3.0 | `D` `Mob` |
-| [**Aster Mail**](https://github.com/Aster-Privacy/Aster-Mail) | End-to-end encrypted email | — | 138 | AGPL-3.0 | `D` |
-| [**MinCal Widget**](https://github.com/mvmike/min-cal-widget) | Minimal Calendar Widget | — | 127 | BSD-3-Clause | `Mob` |
-| [**Cinnamon**](https://github.com/sosauce/Cinnamon) | Cinnamon is a 3 in 1 messages/contacts/dialer app | — | 121 | GPL-3.0 | `Mob` |
+| [**Aster Mail**](https://github.com/Aster-Privacy/Aster-Mail) | End-to-end encrypted email | — | 142 | AGPL-3.0 | `D` |
+| [**MinCal Widget**](https://github.com/mvmike/min-cal-widget) | Minimal Calendar Widget | — | 129 | BSD-3-Clause | `Mob` |
+| [**Cinnamon**](https://github.com/sosauce/Cinnamon) | Cinnamon is a 3 in 1 messages/contacts/dialer app | — | 127 | GPL-3.0 | `Mob` |
 | [**Calendar Import-Export**](https://github.com/SufficientlySecure/calendar-import-export) | Import, Export & Backup your calendars using ics files | — | 115 | GPL-3.0 | `Mob` |
 | [**mailtrap-local**](https://github.com/mailtrap/mailtrap-local) | Local email sandbox with SMTP server, web UI, and JSON API | — | 114 | MIT | `CLI` |
 | [**Gahshomar**](https://github.com/Gahshomar/gahshomar) | A Persian/Jalali/Farsi calendar | — | 97 | GPL-3.0 | `D` |
 | [**Schedule**](https://github.com/zhrexl/ThisWeekInMyLife) | A simple kanban-styled planner | — | 96 | GPL-3.0 | `D` |
+| [**Aster Mail: Encrypted Email**](https://github.com/Aster-Privacy/Aster-Android) | Private email app with end-to-end encryption, aliases, and custom domains | — | 89 | AGPL-3.0 | `Mob` |
 | [**ripmime**](https://github.com/inflex/ripMIME) | Extract attachments out of MIME encoded email packages | — | 88 | Other | `CLI` |
-| [**Aster Mail: Encrypted Email**](https://github.com/Aster-Privacy/Aster-Android) | Private email app with end-to-end encryption, aliases, and custom domains | — | 85 | AGPL-3.0 | `Mob` |
 | [**ical-buddy**](https://github.com/dkaluta/icalBuddy64) | Get events and tasks from the macOS calendar database | — | 84 | — | `CLI` |
-| [**ImapNotes3**](https://github.com/niendo1/ImapNotes3) | A notes and checklist app that synchronizes in your IMAP mailbox. | — | 81 | GPL-3.0 | `Mob` |
+| [**ImapNotes3**](https://github.com/niendo1/ImapNotes3) | A notes and checklist app that synchronizes in your IMAP mailbox. | — | 82 | GPL-3.0 | `Mob` |
 | [**Birthday Calendar**](https://github.com/saschpe/BirthdayCalendar) | Creates birthday events from all other calendar's data | — | 76 | GPL-3.0 | `Mob` |
 | [**Inbox Pager**](https://github.com/itprojects/InboxPager) | Read and write e-mails | — | 74 | GPL-3.0 | `Mob` |
 | [**HomeServerHQ**](https://github.com/homeserverhq/hshq) | All-in-one home server infrastructure and installer. Have a fully configured email server, VPN, and public website(s) set up in less than an hour, even behind CGNAT. | — | 73 | GPL-3.0 | `SH` |
 | [**Vacation Days**](https://github.com/Crazy-Marvin/VacationDays) | See when you’re free — Vacation Days helps you keep track of your days off. | — | 65 | Apache-2.0 | `Mob` |
 | [**Identiconizer!**](https://github.com/GermainZ/Identiconizer) | Identicons for your contacts | — | 64 | Apache-2.0 | `Mob` |
-| [**Axichat**](https://github.com/axichat/axichat) | Replace your email, messenger, and calendar with one app. | — | 58 | AGPL-3.0 | `Mob` |
+| [**Axichat**](https://github.com/axichat/axichat) | Replace your email, messenger, and calendar with one app. | — | 59 | AGPL-3.0 | `Mob` |
 | [**BlitzMail**](https://github.com/grote/BlitzMail) | Share content and notes via email | — | 58 | AGPL-3.0 | `Mob` |
-| [**Pcontacts**](https://github.com/andreabenetton/pcontacts) | Sync Proton Mail contacts into the Android system address book. | — | 47 | GPL-3.0 | `Mob` |
+| [**Pcontacts**](https://github.com/andreabenetton/pcontacts) | Sync Proton Mail contacts into the Android system address book. | — | 49 | GPL-3.0 | `Mob` |
 | [**Personal Stuff**](https://github.com/rh-id/a-personal-stuff) | App used to track, manage and remind you of your own stuff. | — | 47 | GPL-3.0 | `Mob` |
-| [**Since Us**](https://github.com/DerDieDasLian/sinceus) | Count your days together. Private, ad-free and made for every kind of love. | — | 46 | GPL-3.0 | `Mob` |
+| [**Since Us**](https://github.com/DerDieDasLian/sinceus) | Count your days together. Private, ad-free and made for every kind of love. | — | 47 | GPL-3.0 | `Mob` |
 | [**extract_url**](https://github.com/m3m0ryh0l3/extracturl) | Perl script to extracts URLs from emails or plain text | — | 44 | Other | `CLI` |
-| [**Suntimes Calendars**](https://github.com/forrestguice/SuntimesCalendars) | A calendar provider add-on for Suntimes. | — | 42 | GPL-3.0 | `Mob` |
+| [**Suntimes Calendars**](https://github.com/forrestguice/SuntimesCalendars) | A calendar provider add-on for Suntimes. | — | 44 | GPL-3.0 | `Mob` |
 | [**Time Tracker**](https://github.com/elvishcraftsman/time-tracker) | Track and sync time, local-first | — | 40 | MIT-0 | `D` |
 | [**Autasker**](https://github.com/vadimerenkov/Autasker) | A simple but robust task manager available on Android, Windows and Linux. | — | 36 | GPL-3.0 | `Mob` |
-| [**Libre Contacts Backup**](https://github.com/AshkanRafiee/Libre-Contacts-Backup) | Offline contact backups with optional encryption | — | 36 | GPL-3.0 | `Mob` |
+| [**Libre Contacts Backup**](https://github.com/AshkanRafiee/Libre-Contacts-Backup) | Offline contact backups with optional encryption | — | 35 | GPL-3.0 | `Mob` |
 | [**MailViewer**](https://github.com/alescdb/mailviewer) | EML and MSG file viewer | — | 34 | GPL-3.0 | `D` |
 | [**NoFb Event Scraper**](https://github.com/akaessens/NoFbEventScraper) | Import Facebook-Events to the calendar | — | 34 | GPL-3.0 | `Mob` |
 | [**Clock31**](https://github.com/adolfintel/Clock31) | Clock + Calendar combo widget for Android | — | 31 | GPL-3.0 | `Mob` |
-| [**Gridlink Mail**](https://github.com/tatelink/gridlink-mail) | A fast, private JMAP and IMAP email client. No ads, no tracking, no Google. | — | 28 | GPL-3.0 | `Mob` |
-| [**DayCalcy**](https://github.com/Veevek1/DayCalcy) | Fully offline date calculator with reminders and to-dos. | — | 27 | GPL-3.0 | `Mob` |
+| [**DayCalcy**](https://github.com/Veevek1/DayCalcy) | Fully offline date calculator with reminders and to-dos. | — | 30 | GPL-3.0 | `Mob` |
+| [**Gridlink Mail**](https://github.com/tatelink/gridlink-mail) | A fast, private JMAP and IMAP email client. No ads, no tracking, no Google. | — | 29 | GPL-3.0 | `Mob` |
 | [**TrackWatch**](https://github.com/emlopezr/trackwatch) | Automated music release tracker for Spotify with email notifications, discography generator, and ghost track cleaner. | Release Radar | 27 | MIT | `SH` |
+| [**Kairos**](https://github.com/SKOHscripts/Kairos) | Your tasks sorted, your day planned, your habits anchored. | — | 26 | AGPL-3.0 | `Mob` |
 | [**Infomaniak kSync**](https://github.com/Infomaniak/android-kSync) | Automatically sync your contacts and calendars | — | 25 | GPL-3.0 | `Mob` |
-| [**Kairos**](https://github.com/SKOHscripts/Kairos) | You capture. Kairos decides. A to-do list that sorts itself. | — | 25 | AGPL-3.0 | `Mob` |
 | [**mairix**](https://github.com/vandry/mairix) | Email index and search tool | — | 25 | GPL-2.0 | `CLI` |
 | [**SayWhen**](https://github.com/dmi3dmi3/saywhen) | One phrase — and it's on your calendar. No forms, no fields. | — | 23 | GPL-3.0 | `Mob` |
-| [**Bondwidth**](https://github.com/phonepvr/friends) | Private, offline phone & contacts app that helps you keep up your bonds | — | 21 | GPL-3.0 | `Mob` |
-| [**Tuta (Experimental)**](https://github.com/flathub/com.tutanota.Tutanota) | Secure email, calendar & contacts | — | 20 | — | `D` |
-| [**PlaneTxt**](https://github.com/brvier/PlaneTxt) | Todo, agenda, journal and notes in plain Markdown files | — | 19 | MIT | `Mob` |
+| [**Bondwidth**](https://github.com/phonepvr/friends) | Private, offline phone & contacts app that helps you keep up your bonds | — | 22 | GPL-3.0 | `Mob` |
+| [**PlaneTxt**](https://github.com/brvier/PlaneTxt) | Todo, agenda, journal and notes in plain Markdown files | — | 21 | MIT | `Mob` |
+| [**Tuta (Experimental)**](https://github.com/flathub/com.tutanota.Tutanota) | Secure email, calendar & contacts | — | 21 | — | `D` |
+| [**TaskDav**](https://github.com/TechPonzo/TaskDav) | Tasks, notes and calendar over CalDAV — or local-only on your phone. | — | 19 | GPL-3.0 | `Mob` |
 | [**Mushotoku**](https://github.com/tomfrischmuth/mushotoku) | A private, fully-offline productivity app for focusing on what matters | — | 18 | GPL-3.0 | `Mob` |
-| [**TaskDav**](https://github.com/TechPonzo/TaskDav) | Tasks, notes and calendar over CalDAV — or local-only on your phone. | — | 18 | GPL-3.0 | `Mob` |
 | [**TKWeek**](https://github.com/tkuenneth/TKWeek) | A date and calendaring tool for Android | — | 18 | MIT | `Mob` |
-| [**CalSync - Local Calendar Sync**](https://github.com/henriquecouto/calendar-sync) | Sync local calendars offline. Free, open source, no account needed. | — | 16 | GPL-3.0 | `Mob` |
+| [**CalSync - Local Calendar Sync**](https://github.com/henriquecouto/calendar-sync) | Sync local calendars offline. Free, open source, no account needed. | — | 17 | GPL-3.0 | `Mob` |
+| [**Ynotbit**](https://github.com/yshurik/ynotbit) | Compact desktop Bitmessage client | — | 17 | Other | `D` |
 | [**Tempus Romanum**](https://github.com/xavierfreyburger/tempus-romanum) | Latin date generator with a widget | — | 16 | Apache-2.0 | `Mob` |
 | [**WA Adder**](https://github.com/amr-jawwad/whatsapp_contact_adder) | Add WhatsApp contacts without giving WhatsApp access to your contacts! | — | 16 | GPL-3.0 | `Mob` |
 | [**Valentin's PowerTools #036 - Ease The Waiting**](https://github.com/v4lpt/ETW) | A mix between a calendar and a clock that makes you wait faster. | — | 15 | GPL-3.0 | `Mob` |
 | [**CalEF (Calendar Entry Formatter)**](https://github.com/k3b/CalEF) | Create and send Appointment-Confirmation-Message from Android-Calendar-Entry. | — | 14 | GPL-3.0 | `Mob` |
 | [**PolyCal**](https://github.com/jasongyorog/PolyCal) | Colorful, text-based calendar widget | — | 14 | GPL-2.0 | `Mob` |
 | [**Ubuntu Countdown Widget**](https://github.com/leinardi/UbuntuCountdownWidget) | Keep an eye on the days remaining before the new release of Ubuntu! | — | 14 | Other | `Mob` |
-| [**Ynotbit**](https://github.com/yshurik/ynotbit) | Compact desktop Bitmessage client | — | 14 | Other | `D` |
 | [**CalSync - Notification Calendar Sync**](https://github.com/stevezmtstudios/calsync) | Sync notification time info to calendar automatically | — | 13 | GPL-3.0 | `Mob` |
 | [**French Calendar**](https://github.com/caarmen/FRCAndroidWidget) | French Revolutionary calendar widget | — | 13 | GPL-3.0 | `Mob` |
+| [**Solid Share**](https://github.com/erfangholami/SolidShare) | Files, contacts and passes on your own Solid pod, shared on your terms | — | 13 | MIT | `Mob` |
 | [**Contacts Import**](https://github.com/StarGW-net/contacts-import) | Import your CSV contacts from a desktop client without any cloud syncing. | — | 12 | Apache-2.0 | `Mob` |
-| [**Solid Share**](https://github.com/erfangholami/SolidShare) | Files, contacts and passes on your own Solid pod, shared on your terms | — | 12 | MIT | `Mob` |
 | [**Agenda Tech**](https://github.com/gitubpatrice/AGENDA-TECH) | Private offline calendar: encrypted, zero network, encrypted backups. | — | 11 | Apache-2.0 | `Mob` |
 | [**Calendar Color**](https://github.com/pascalfree/calendar-color) | Change the calendar color | — | 11 | MIT | `Mob` |
 | [**Holidayz**](https://github.com/PaskoZhelev/holidayz-app) | Public and Regional Holidays for 100+ Countries | — | 11 | GPL-3.0 | `Mob` |
 | [**LinCal**](https://github.com/felixwiemuth/LinCal) | Surprise friends with notifications | — | 9 | Other | `Mob` |
 | [**Remail**](https://github.com/CGH0S7/remail) | A clean, high-fidelity Gmail-inspired client for Resend.com. | — | 9 | MIT | `Mob` |
-| [**Solyto**](https://github.com/solyto/mobile) | Free, private, all-in-one personal organizer. Self-hostable. | — | 8 | AGPL-3.0 | `Mob` |
+| [**Solyto**](https://github.com/solyto/mobile) | Free, private, all-in-one personal organizer. Self-hostable. | — | 9 | AGPL-3.0 | `Mob` |
+| [**Mewori**](https://github.com/tempestian/Mewori) | Offline daily planner, reminder manager, and personal memory diary. | — | 8 | Other | `Mob` |
+| [**TagMacro**](https://github.com/Unpiloted0852/TagMacro) | Tap an NFC tag to run actions, or write tags for Wi-Fi, links and contacts | — | 8 | GPL-3.0 | `Mob` |
 | [**Eventix**](https://github.com/hrniels/Eventix) | Event and task manager | — | 7 | GPL-3.0 | `D` |
 | [**Manymail**](https://github.com/bunnypranav/Manymail) | Send from any address on your own domains. No inbox, no sync, no telemetry | — | 7 | GPL-3.0 | `Mob` |
 | [**Slow Mail**](https://github.com/printpagestopdf/slow_mail) | Slow Mail is an Android email client for reading and composing emails | — | 7 | MIT | `Mob` |
 | [**Wishday**](https://github.com/cybersecurityhandle/wishday) | Birthday reminders that text people for you, by SMS, Signal or WhatsApp | — | 7 | GPL-3.0 | `Mob` |
-| [**TagMacro**](https://github.com/Unpiloted0852/TagMacro) | Tap an NFC tag to run actions, or write tags for Wi-Fi, links and contacts | — | 6 | GPL-3.0 | `Mob` |
 | [**Roto**](https://github.com/AnicetusCer/roto) | Offline rota and shift viewer with today/tomorrow focus, widget, zero tracking. | — | 5 | Apache-2.0 | `Mob` |
 | [**Dinomail**](https://github.com/nanoy42/dinomail_app) | App to interact with DinoMail. | — | 4 | GPL-3.0 | `Mob` |
 | [**Facteur**](https://github.com/brainstormtrooper/facteur) | Sends template-based emails to a list of recipients | — | 4 | GPL-3.0 | `D` |
@@ -186,10 +187,10 @@
 | [**Contacts**](https://github.com/StarGW-net/contacts) | Contacts Organised by Group | — | 3 | Apache-2.0 | `Mob` |
 | [**Date-a-base**](https://github.com/francescobonesi/Date-a-base) | Your Personal Assistant for Every Special Occasion. | — | 3 | MIT | `Mob` |
 | [**Elements**](https://github.com/vendelin8/elements-flutter) | Chinese zodiac five elements as a pageable calendar | — | 3 | — | `Mob` |
+| [**GPA Whiz**](https://github.com/Dee-Hem/GPA-Whiz) | Offline academic tracker: GPA, CGPA, timetable, and scholarship deadlines | — | 3 | GPL-3.0 | `Mob` |
+| [**Hebrew Calendar**](https://github.com/attam5740/hebrewcal-android) | Hebrew date, holidays, zmanim and Omer count on your lockscreen | — | 3 | MIT | `Mob` |
+| [**Pagume**](https://github.com/wesenseged/Pagume) | Ethiopian calendar | — | 3 | — | `D` |
 | [**StudiPassau**](https://github.com/ThexXTURBOXx/studipassau) | Access to the Online Portal for Students at the University of Passau | — | 3 | MIT | `Mob` |
-| [**GPA Whiz**](https://github.com/Dee-Hem/GPA-Whiz) | Offline academic tracker: GPA, CGPA, timetable, and scholarship deadlines | — | 2 | GPL-3.0 | `Mob` |
-| [**Hebrew Calendar**](https://github.com/attam5740/hebrewcal-android) | Hebrew date, holidays, zmanim and Omer count on your lockscreen | — | 2 | MIT | `Mob` |
-| [**Pagume**](https://github.com/wesenseged/Pagume) | Ethiopian calendar | — | 2 | — | `D` |
 | [**Hebrew Calendar**](https://github.com/gregnwosu/hebrew_calendar) | Biblical feast days, sabbaths, and moon phases on a lunar calendar | — | 1 | GPL-3.0 | `Mob` |
 | [**Jalali Persian Calendar**](https://github.com/cocodedk/persian-calendar) | Gregorian and Persian (Jalali) calendar with a two-way date converter | — | 1 | MIT | `Mob` |
 | [**Nomad Days**](https://github.com/starboardhome/nomad-days) | Track Schengen 90/180 and tax-residency days. Nothing leaves your phone. | — | 1 | GPL-3.0 | `Mob` |

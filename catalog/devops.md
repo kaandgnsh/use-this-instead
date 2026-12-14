@@ -2,28 +2,28 @@
 
 [← Full catalog](README.md) · [README](../README.md) · [Searchable site](https://kaandgnsh.github.io/use-this-instead/?k=devops)
 
-318 entries, sorted by GitHub stars.
+319 entries, sorted by GitHub stars.
 
 | Name | What it does | Instead of | Stars | License | Type |
 |---|---|---|--:|---|---|
-| [**kubernetes-cli**](https://github.com/kubernetes/kubernetes) | Kubernetes command-line interface | — | 129k | Apache-2.0 | `CLI` |
+| [**kubernetes-cli**](https://github.com/kubernetes/kubernetes) | Kubernetes command-line interface | — | 128.9k | Apache-2.0 | `CLI` |
 | [**docker-engine**](https://github.com/moby/moby) | Pack, ship and run any application as a lightweight container (Daemon) | — | 72.4k | Apache-2.0 | `CLI` |
-| [**Coolify**](https://github.com/coollabsio/coolify) ★ | Heroku/Vercel experience on your own server. | Heroku, Vercel, Netlify | 68k | Apache-2.0 | `SH` `W` |
+| [**Coolify**](https://github.com/coollabsio/coolify) ★ | Heroku/Vercel experience on your own server. | Heroku, Vercel, Netlify | 68.3k | Apache-2.0 | `SH` `W` |
 | [**dive**](https://github.com/wagoodman/dive) | Tool for exploring each layer in a docker image | — | 54.8k | MIT | `CLI` |
 | [**lazydocker**](https://github.com/jesseduffield/lazydocker) | Lazier way to manage everything docker | — | 53.6k | MIT | `CLI` |
 | [**container**](https://github.com/apple/container) | Create and run Linux containers using lightweight virtual machines | — | 52.3k | Apache-2.0 | `CLI` |
-| [**docker-compose**](https://github.com/docker/compose) | Isolated development environments using Docker | — | 39.3k | Apache-2.0 | `CLI` |
+| [**docker-compose**](https://github.com/docker/compose) | Isolated development environments using Docker | — | 39.2k | Apache-2.0 | `CLI` |
+| [**Dokploy**](https://github.com/Dokploy/dokploy) ★ | Deployment platform for apps and Docker Compose. | Vercel, Railway | 39.1k | Other | `SH` `W` |
 | [**Portainer CE**](https://github.com/portainer/portainer) ★ | Management UI for Docker and Kubernetes. | Docker Desktop (management), Portainer BE | 39k | Zlib | `SH` `W` |
-| [**Dokploy**](https://github.com/Dokploy/dokploy) ★ | Deployment platform for apps and Docker Compose. | Vercel, Railway | 38.9k | Other | `SH` `W` |
 | [**k9s**](https://github.com/derailed/k9s) | Kubernetes CLI To Manage Your Clusters In Style! | — | 35.2k | Apache-2.0 | `CLI` |
 | [**podman**](https://github.com/podman-container-tools/podman) | Tool for managing OCI containers and pods | — | 33.5k | Apache-2.0 | `CLI` |
 | [**minikube**](https://github.com/kubernetes/minikube) | Run a Kubernetes cluster locally | — | 32.3k | Apache-2.0 | `CLI` |
 | [**Dokku**](https://github.com/dokku/dokku) ★ | Mini PaaS that deploys with git push. | Heroku | 32.3k | MIT | `SH` `CLI` |
 | [**Colima**](https://github.com/abiosoft/colima) ★ | Lightweight container runtime for macOS/Linux. | Docker Desktop (macOS) | 32k | MIT | `CLI` |
-| [**OpenTofu**](https://github.com/opentofu/opentofu) ★ | Openly licensed fork of Terraform. | Terraform (BSL) | 31.1k | MPL-2.0 | `CLI` |
-| [**helm**](https://github.com/helm/helm) | Kubernetes package manager | — | 30.6k | Apache-2.0 | `CLI` |
-| [**Harbor**](https://github.com/goharbor/harbor) ★ | Container image registry with signing and scanning. | Docker Hub, Artifactory | 29.9k | Apache-2.0 | `SH` `W` |
-| [**beszel**](https://github.com/henrygd/beszel) | Lightweight server monitoring with historical data, Docker stats, and alerts | — | 27.9k | MIT | `CLI` |
+| [**OpenTofu**](https://github.com/opentofu/opentofu) ★ | Openly licensed fork of Terraform. | Terraform (BSL) | 31.2k | MPL-2.0 | `CLI` |
+| [**helm**](https://github.com/helm/helm) | Kubernetes package manager | — | 30.8k | Apache-2.0 | `CLI` |
+| [**Harbor**](https://github.com/goharbor/harbor) ★ | Container image registry with signing and scanning. | Docker Hub, Artifactory | 30.2k | Apache-2.0 | `SH` `W` |
+| [**beszel**](https://github.com/henrygd/beszel) | Lightweight server monitoring with historical data, Docker stats, and alerts | — | 28.1k | MIT | `CLI` |
 | [**OpenFaaS**](https://github.com/openfaas/faas) ★ | Serverless functions on Kubernetes. | AWS Lambda | 26.3k | Other | `SH` |
 | [**Pulumi**](https://github.com/pulumi/pulumi) ★ | Infrastructure as code in real programming languages. | Terraform Cloud | 26k | Apache-2.0 | `CLI` |
 | [**Argo CD**](https://github.com/argoproj/argo-cd) ★ | GitOps continuous delivery for Kubernetes. | Argo CD Enterprise, Harness | 24.8k | Apache-2.0 | `SH` |
@@ -32,39 +32,39 @@
 | [**kubectx**](https://github.com/ahmetb/kubectx) | Tool that can switch between kubectl contexts easily and create aliases | — | 20.2k | Apache-2.0 | `CLI` |
 | [**ctop**](https://github.com/bcicen/ctop) | Top-like interface for container metrics | — | 17.9k | MIT | `CLI` |
 | [**awscli**](https://github.com/aws/aws-cli) | Official Amazon AWS command-line interface | — | 17.4k | Other | `CLI` |
-| [**argo**](https://github.com/argoproj/argo-workflows) | Get stuff done with container-native workflows for Kubernetes | — | 17.1k | Apache-2.0 | `CLI` |
+| [**argo**](https://github.com/argoproj/argo-workflows) | Get stuff done with container-native workflows for Kubernetes | — | 17.2k | Apache-2.0 | `CLI` |
 | [**EMQX**](https://github.com/emqx/emqx) | Scalable MQTT broker. Connect 100M+ IoT devices in one single cluster, move and process real-time IoT data with 1M msg/s throughput at 1ms latency. | — | 17k | Other | `SH` |
 | [**kops**](https://github.com/kubernetes/kops) | Production Grade K8s Installation, Upgrades, and Management | — | 16.7k | Apache-2.0 | `CLI` |
 | [**skaffold**](https://github.com/GoogleContainerTools/skaffold) | Easy and Repeatable Kubernetes Development | — | 15.9k | Apache-2.0 | `CLI` |
 | [**kind**](https://github.com/kubernetes-sigs/kind) | Run local Kubernetes cluster in Docker | — | 15.7k | Apache-2.0 | `CLI` |
 | [**CapRover**](https://github.com/caprover/caprover) ★ | Docker-based one-click app server. | Heroku, Render | 15.2k | Other | `SH` `W` |
-| [**Semaphore UI**](https://github.com/semaphoreui/semaphore) ★ | Web UI for Ansible, Terraform and OpenTofu. | Ansible Tower | 14.5k | MIT | `SH` `W` |
+| [**Semaphore UI**](https://github.com/semaphoreui/semaphore) ★ | Web UI for Ansible, Terraform and OpenTofu. | Ansible Tower | 14.6k | MIT | `SH` `W` |
 | [**runc**](https://github.com/opencontainers/runc) | CLI tool for spawning and running containers according to the OCI specification | — | 13.6k | Apache-2.0 | `CLI` |
-| [**grype**](https://github.com/anchore/grype) | Vulnerability scanner for container images and filesystems | — | 13.4k | Apache-2.0 | `CLI` |
+| [**grype**](https://github.com/anchore/grype) | Vulnerability scanner for container images and filesystems | — | 13.5k | Apache-2.0 | `CLI` |
 | [**kustomize**](https://github.com/kubernetes-sigs/kustomize) | Template-free customization of Kubernetes YAML manifests | — | 12.2k | Apache-2.0 | `CLI` |
 | [**kubeshark**](https://github.com/kubeshark/kubeshark) | API Traffic Analyzer providing real-time visibility into Kubernetes network | — | 12.2k | Apache-2.0 | `CLI` |
-| [**kubescape**](https://github.com/kubescape/kubescape) | Kubernetes testing according to Hardening Guidance by NSA and CISA | — | 12k | Apache-2.0 | `CLI` |
+| [**kubescape**](https://github.com/kubescape/kubescape) | Kubernetes testing according to Hardening Guidance by NSA and CISA | — | 12.1k | Apache-2.0 | `CLI` |
 | [**talosctl**](https://github.com/siderolabs/talos) | CLI for out-of-band management of Kubernetes nodes created by Talos | — | 11.7k | MPL-2.0 | `CLI` |
 | [**vcluster**](https://github.com/loft-sh/vcluster) | Creates fully functional virtual k8s cluster inside host k8s cluster's namespace | — | 11.4k | Apache-2.0 | `CLI` |
 | [**tini**](https://github.com/krallin/tini) | Tiny but valid init for containers | — | 11.3k | MIT | `CLI` |
 | [**deployer**](https://github.com/deployphp/deployer) | Deployment tool written in PHP with support for popular frameworks | — | 11.1k | MIT | `CLI` |
 | [**clair**](https://github.com/quay/clair) | Vulnerability Static Analysis for Containers | — | 11.1k | Apache-2.0 | `CLI` |
-| [**arcane-cli**](https://github.com/getarcaneapp/arcane) | Command-line client for the Arcane Docker management platform | — | 10.9k | BSD-3-Clause | `CLI` |
+| [**arcane-cli**](https://github.com/getarcaneapp/arcane) | Command-line client for the Arcane Docker management platform | — | 11k | BSD-3-Clause | `CLI` |
 | [**kompose**](https://github.com/kubernetes/kompose) | Tool to move from `docker-compose` to Kubernetes | — | 10.7k | Apache-2.0 | `CLI` |
 | [**nerdctl**](https://github.com/containerd/nerdctl) | ContaiNERD CTL - Docker-compatible CLI for containerd | — | 10.5k | Apache-2.0 | `CLI` |
 | [**tilt**](https://github.com/tilt-dev/tilt) | Define your dev environment as code. For microservice apps on Kubernetes | — | 10.2k | Apache-2.0 | `CLI` |
-| [**syft**](https://github.com/anchore/syft) | CLI for generating a Software Bill of Materials from container images | — | 10k | Apache-2.0 | `CLI` |
+| [**syft**](https://github.com/anchore/syft) | CLI for generating a Software Bill of Materials from container images | — | 10.1k | Apache-2.0 | `CLI` |
 | [**kubeseal**](https://github.com/bitnami/sealed-secrets) | Kubernetes controller and tool for one-way encrypted Secrets | — | 9.4k | Apache-2.0 | `CLI` |
+| [**Flux**](https://github.com/fluxcd/flux2) ★ | GitOps toolkit. | Harness, Spinnaker | 8.8k | Apache-2.0 | `SH` |
 | [**Moto**](https://github.com/getmoto/moto) ★ | Mocks AWS services in tests and as a local server. | LocalStack Pro | 8.8k | Apache-2.0 | `CLI` |
 | [**ko**](https://github.com/ko-build/ko) | Build and deploy Go applications on Kubernetes | — | 8.6k | Apache-2.0 | `CLI` |
-| [**Flux**](https://github.com/fluxcd/flux2) ★ | GitOps toolkit. | Harness, Spinnaker | 8.6k | Apache-2.0 | `SH` |
-| [**Warpgate**](https://github.com/warp-tech/warpgate) | Fully transparent SSH, HTTPS, Kubernetes, MySQL and Postgres bastion/PAM that doesn't need additional client-side software. | — | 8.4k | Apache-2.0 | `SH` |
+| [**Warpgate**](https://github.com/warp-tech/warpgate) | Fully transparent SSH, HTTPS, Kubernetes, MySQL and Postgres bastion/PAM that doesn't need additional client-side software. | — | 8.5k | Apache-2.0 | `SH` |
 | [**kyverno**](https://github.com/kyverno/kyverno) | Kubernetes Native Policy Management | — | 8.4k | Apache-2.0 | `CLI` |
 | [**k8sgpt**](https://github.com/k8sgpt-ai/k8sgpt) | Scanning your k8s clusters, diagnosing, and triaging issues in simple English | — | 8.4k | Apache-2.0 | `CLI` |
 | [**kube-bench**](https://github.com/aquasecurity/kube-bench) | Checks Kubernetes deployment against security best practices (CIS Benchmark) | — | 8.3k | Apache-2.0 | `CLI` |
-| [**Podman Desktop**](https://github.com/podman-desktop/podman-desktop) ★ | Desktop UI for containers and Kubernetes. | Docker Desktop | 8.2k | Apache-2.0 | `D` |
+| [**Podman Desktop**](https://github.com/podman-desktop/podman-desktop) ★ | Desktop UI for containers and Kubernetes. | Docker Desktop | 8.3k | Apache-2.0 | `D` |
 | [**kubevela**](https://github.com/kubevela/kubevela) | Application Platform based on Kubernetes and Open Application Model | — | 7.9k | Apache-2.0 | `CLI` |
-| [**Headlamp**](https://github.com/kubernetes-sigs/headlamp) | An easy-to-use and extensible web UI for Kubernetes | — | 7.7k | Apache-2.0 | `D` |
+| [**Headlamp**](https://github.com/kubernetes-sigs/headlamp) | An easy-to-use and extensible web UI for Kubernetes | — | 7.8k | Apache-2.0 | `D` |
 | [**k3sup**](https://github.com/alexellis/k3sup) | Utility to create k3s clusters on any local or remote VM | — | 7.5k | Other | `CLI` |
 | [**Rancher Desktop**](https://github.com/rancher-sandbox/rancher-desktop) ★ | Container management and Kubernetes on the desktop. | Docker Desktop | 7.4k | Apache-2.0 | `D` |
 | [**aws-shell**](https://github.com/awslabs/aws-shell) | Integrated shell for working with the AWS CLI | — | 7.3k | Apache-2.0 | `CLI` |
@@ -96,7 +96,7 @@
 | [**kubefwd**](https://github.com/txn2/kubefwd) | Bulk port forwarding Kubernetes services for local development | — | 4.2k | Apache-2.0 | `CLI` |
 | [**kube-ps1**](https://github.com/jonmosco/kube-ps1) | Kubernetes prompt info for bash and zsh | — | 3.8k | Apache-2.0 | `CLI` |
 | [**kubent**](https://github.com/doitintl/kube-no-trouble) | Easily check your clusters for use of deprecated APIs | — | 3.7k | MIT | `CLI` |
-| [**terramate**](https://github.com/terramate-io/terramate) | Managing Terraform stacks with change detections and code generations | — | 3.6k | MPL-2.0 | `CLI` |
+| [**terramate**](https://github.com/terramate-io/terramate) | Managing Terraform stacks with change detections and code generations | — | 3.7k | MPL-2.0 | `CLI` |
 | [**nixpacks**](https://github.com/railwayapp/nixpacks) | App source + Nix packages + Docker = Image | — | 3.6k | MIT | `CLI` |
 | [**okteto**](https://github.com/okteto/okteto) | Build better apps by developing and testing code directly in Kubernetes | — | 3.6k | Apache-2.0 | `CLI` |
 | [**kube-linter**](https://github.com/stackrox/kube-linter) | Static analysis tool for Kubernetes YAML files and Helm charts | — | 3.5k | Apache-2.0 | `CLI` |
@@ -115,11 +115,11 @@
 | [**container2wasm**](https://github.com/container2wasm/container2wasm) | Container to WASM converter | — | 2.8k | Apache-2.0 | `CLI` |
 | [**cargo-chef**](https://github.com/LukeMathWalker/cargo-chef) | Cargo subcommand to speed up Rust Docker builds using Docker layer caching | — | 2.8k | Apache-2.0 | `CLI` |
 | [**docker-credential-helper-ecr**](https://github.com/awslabs/amazon-ecr-credential-helper) | Docker Credential Helper for Amazon ECR | — | 2.7k | Apache-2.0 | `CLI` |
-| [**tanka**](https://github.com/grafana/tanka) | Flexible, reusable and concise configuration for Kubernetes using Jsonnet | — | 2.7k | Apache-2.0 | `CLI` |
 | [**juju**](https://github.com/juju/juju) | DevOps management tool | — | 2.7k | Other | `CLI` |
+| [**tanka**](https://github.com/grafana/tanka) | Flexible, reusable and concise configuration for Kubernetes using Jsonnet | — | 2.7k | Apache-2.0 | `CLI` |
 | [**cfn-lint**](https://github.com/aws-cloudformation/cfn-lint) | Validate CloudFormation templates against the CloudFormation spec | — | 2.6k | MIT-0 | `CLI` |
-| [**chamber**](https://github.com/segmentio/chamber) | CLI for managing secrets through AWS SSM Parameter Store | — | 2.6k | MIT | `CLI` |
 | [**pluto**](https://github.com/FairwindsOps/pluto) | CLI tool to help discover deprecated apiVersions in Kubernetes | — | 2.6k | Apache-2.0 | `CLI` |
+| [**chamber**](https://github.com/segmentio/chamber) | CLI for managing secrets through AWS SSM Parameter Store | — | 2.6k | MIT | `CLI` |
 | [**cni-plugins**](https://github.com/containernetworking/plugins) | Container Network Interface plugins | — | 2.6k | Apache-2.0 | `CLI` |
 | [**DockSTARTer**](https://github.com/GhostWriters/DockSTARTer) | DockSTARTer helps you get started with home server apps running in Docker. | — | 2.6k | MIT | `SH` |
 | [**kdash**](https://github.com/kdash-rs/kdash) | Simple and fast dashboard for Kubernetes | — | 2.6k | MIT | `CLI` |
@@ -139,15 +139,15 @@
 | [**sofka**](https://github.com/nklmilojevic/sofka) | Kubernetes TUI, reimagined in Rust | — | 2k | Apache-2.0 | `CLI` |
 | [**chaoskube**](https://github.com/linki/chaoskube) | Periodically kills random pods in your Kubernetes cluster | — | 1.9k | MIT | `CLI` |
 | [**aztfexport**](https://github.com/Azure/aztfexport) | Bring your existing Azure resources under the management of Terraform | — | 1.9k | MPL-2.0 | `CLI` |
-| [**kor**](https://github.com/yonahd/kor) | CLI tool to discover unused Kubernetes resources | — | 1.9k | MIT | `CLI` |
 | [**kpt**](https://github.com/kptdev/kpt) | Toolchain for composing, customizing, and deploying Kubernetes packages | — | 1.9k | Apache-2.0 | `CLI` |
+| [**kor**](https://github.com/yonahd/kor) | CLI tool to discover unused Kubernetes resources | — | 1.9k | MIT | `CLI` |
 | [**terraform-provider-libvirt**](https://github.com/dmacvicar/terraform-provider-libvirt) | Terraform provisioning with Linux KVM using libvirt | — | 1.9k | — | `CLI` |
 | [**terraform-inventory**](https://github.com/adammck/terraform-inventory) | Go app which generates a dynamic Ansible inventory from a Terraform state file | — | 1.8k | MIT | `CLI` |
 | [**kubetail**](https://github.com/kubetail-org/kubetail) | Logging tool for Kubernetes with a real-time web dashboard | — | 1.8k | Apache-2.0 | `CLI` |
 | [**copa**](https://github.com/project-copacetic/copacetic) | Tool to directly patch container images given the vulnerability scanning results | — | 1.8k | Apache-2.0 | `CLI` |
 | [**helm-docs**](https://github.com/norwoodj/helm-docs) | Tool for automatically generating markdown documentation for helm charts | — | 1.8k | GPL-3.0 | `CLI` |
-| [**helmify**](https://github.com/arttor/helmify) | Create Helm chart from Kubernetes yaml | — | 1.7k | MIT | `CLI` |
 | [**fleet-cli**](https://github.com/rancher/fleet) | Manage large fleets of Kubernetes clusters | — | 1.7k | Apache-2.0 | `CLI` |
+| [**helmify**](https://github.com/arttor/helmify) | Create Helm chart from Kubernetes yaml | — | 1.7k | MIT | `CLI` |
 | [**podlet**](https://github.com/containers/podlet) | Generate podman quadlet files from a podman command or compose file | — | 1.7k | MPL-2.0 | `CLI` |
 | [**cdebug**](https://github.com/iximiuz/cdebug) | Swiss army knife of container debugging | — | 1.7k | Apache-2.0 | `CLI` |
 | [**chart-testing**](https://github.com/helm/chart-testing) | Testing and linting Helm charts | — | 1.6k | Apache-2.0 | `CLI` |
@@ -166,8 +166,8 @@
 | [**dep-scan**](https://github.com/owasp-dep-scan/dep-scan) | Security and risk audit tool for project dependencies and container images | — | 1.5k | MIT | `CLI` |
 | [**tenv**](https://github.com/tofuutils/tenv) | OpenTofu / Terraform / Terragrunt / Terramate / Atmos version manager | — | 1.5k | Apache-2.0 | `CLI` |
 | [**lazyjournal**](https://github.com/Lifailon/lazyjournal) | TUI for logs from journalctl, file system, Docker, Podman and Kubernetes pods | — | 1.5k | MIT | `CLI` |
-| [**aws-nuke**](https://github.com/ekristen/aws-nuke) | Nuke a whole AWS account and delete all its resources | — | 1.4k | MIT | `CLI` |
 | [**atmos**](https://github.com/cloudposse/atmos) | Universal Tool for DevOps and Cloud Automation | — | 1.4k | Apache-2.0 | `CLI` |
+| [**aws-nuke**](https://github.com/ekristen/aws-nuke) | Nuke a whole AWS account and delete all its resources | — | 1.4k | MIT | `CLI` |
 | [**krane**](https://github.com/Shopify/krane) | Kubernetes deploy tool with rollout verification | — | 1.4k | MIT | `CLI` |
 | [**cloudformation-guard**](https://github.com/aws-cloudformation/cloudformation-guard) | Checks CloudFormation templates for compliance using a declarative syntax | — | 1.4k | Apache-2.0 | `CLI` |
 | [**kubevpn**](https://github.com/kubenetworks/kubevpn) | Offers a Cloud-Native Dev Environment that connects to your K8s cluster network | — | 1.4k | MIT | `CLI` |
@@ -185,8 +185,8 @@
 | [**terraform-ls**](https://github.com/hashicorp/terraform-ls) | Terraform Language Server | — | 1.2k | MPL-2.0 | `CLI` |
 | [**Mother-of-All-Self-Hosting**](https://github.com/mother-of-all-self-hosting/mash-playbook) | Ansible playbook which helps you host services as Docker containers on your own server. | — | 1.2k | AGPL-3.0 | `SH` |
 | [**ktop**](https://github.com/vladimirvivien/ktop) | Top-like tool for your Kubernetes clusters | — | 1.1k | Apache-2.0 | `CLI` |
-| [**Pods**](https://github.com/marhkb/pods) | Manage your containers | — | 1.1k | GPL-3.0 | `D` |
 | [**nelm**](https://github.com/werf/nelm) | Kubernetes deployment tool that manages and deploys Helm Charts | — | 1.1k | Other | `CLI` |
+| [**Pods**](https://github.com/marhkb/pods) | Manage your containers | — | 1.1k | GPL-3.0 | `D` |
 | [**kapp**](https://github.com/carvel-dev/kapp) | CLI tool for Kubernetes users to group and manage bulk resources | — | 1.1k | Apache-2.0 | `CLI` |
 | [**ingress2gateway**](https://github.com/kubernetes-sigs/ingress2gateway) | Convert Kubernetes Ingress resources to Kubernetes Gateway API resources | — | 1.1k | Apache-2.0 | `CLI` |
 | [**terratag**](https://github.com/env0/terratag) | CLI to automate tagging for AWS, Azure & GCP resources in Terraform | — | 1.1k | MPL-2.0 | `CLI` |
@@ -195,108 +195,109 @@
 | [**kubehound**](https://github.com/DataDog/KubeHound) | Tool for building Kubernetes attack paths | — | 1k | Apache-2.0 | `CLI` |
 | [**container-compose**](https://github.com/mcrich23/container-compose) | Manage Apple Container with Docker Compose files | — | 1k | Apache-2.0 | `CLI` |
 | [**azurehound**](https://github.com/SpecterOps/AzureHound) | Azure Data Exporter for BloodHound | — | 1k | GPL-3.0 | `CLI` |
-| [**gimme-aws-creds**](https://github.com/Nike-Inc/gimme-aws-creds) | CLI to retrieve AWS credentials from Okta | — | 973 | Apache-2.0 | `CLI` |
+| [**gimme-aws-creds**](https://github.com/Nike-Inc/gimme-aws-creds) | CLI to retrieve AWS credentials from Okta | — | 974 | Apache-2.0 | `CLI` |
 | [**docker-squash**](https://github.com/goldmann/docker-squash) | Docker image squashing tool | — | 961 | MIT | `CLI` |
-| [**e1s**](https://github.com/keidarcy/e1s) | TUI for managing AWS ECS, inspired by k9s | — | 952 | MIT | `CLI` |
-| [**lfk**](https://github.com/janosmiko/lfk) | Terminal user interface for navigating and managing Kubernetes clusters | — | 947 | Apache-2.0 | `CLI` |
-| [**ducker**](https://github.com/robertpsoane/ducker) | Slightly quackers Docker TUI based on k9s | — | 932 | MIT | `CLI` |
+| [**lfk**](https://github.com/janosmiko/lfk) | Terminal user interface for navigating and managing Kubernetes clusters | — | 953 | Apache-2.0 | `CLI` |
+| [**e1s**](https://github.com/keidarcy/e1s) | TUI for managing AWS ECS, inspired by k9s | — | 951 | MIT | `CLI` |
+| [**ducker**](https://github.com/robertpsoane/ducker) | Slightly quackers Docker TUI based on k9s | — | 934 | MIT | `CLI` |
 | [**stu**](https://github.com/lusingander/stu) | TUI explorer application for Amazon S3 (AWS S3) | — | 931 | MIT | `CLI` |
 | [**dotslash**](https://github.com/meta/dotslash) | Simplified executable deployment | — | 924 | Apache-2.0 | `CLI` |
 | [**risor**](https://github.com/deepnoodle-ai/risor) | Fast and flexible scripting for Go developers and DevOps | — | 919 | Apache-2.0 | `CLI` |
 | [**awscurl**](https://github.com/okigan/awscurl) | Curl like simplicity to access AWS resources | — | 909 | MIT | `CLI` |
 | [**ecs-deploy**](https://github.com/fabfuel/ecs-deploy) | CLI tool to simplify Amazon ECS deployments, rollbacks & scaling | — | 906 | Other | `CLI` |
 | [**tfautomv**](https://github.com/busser/tfautomv) | Generate Terraform moved blocks automatically for painless refactoring | — | 898 | Apache-2.0 | `CLI` |
-| [**nova-fairwinds**](https://github.com/FairwindsOps/nova) | Find outdated or deprecated Helm charts running in your cluster | — | 880 | Apache-2.0 | `CLI` |
-| [**manifest-tool**](https://github.com/estesp/manifest-tool) | Command-line tool to create and query container image manifest list/indexes | — | 841 | Apache-2.0 | `CLI` |
-| [**trailscraper**](https://github.com/flosell/trailscraper) | Tool to get valuable information out of AWS CloudTrail | — | 838 | Apache-2.0 | `CLI` |
+| [**nova-fairwinds**](https://github.com/FairwindsOps/nova) | Find outdated or deprecated Helm charts running in your cluster | — | 882 | Apache-2.0 | `CLI` |
+| [**manifest-tool**](https://github.com/estesp/manifest-tool) | Command-line tool to create and query container image manifest list/indexes | — | 842 | Apache-2.0 | `CLI` |
+| [**trailscraper**](https://github.com/flosell/trailscraper) | Tool to get valuable information out of AWS CloudTrail | — | 839 | Apache-2.0 | `CLI` |
 | [**kuttl**](https://github.com/kudobuilder/kuttl) | KUbernetes Test TooL | — | 828 | Apache-2.0 | `CLI` |
 | [**iam-policy-json-to-terraform**](https://github.com/flosell/iam-policy-json-to-terraform) | Convert a JSON IAM Policy into terraform | — | 815 | Apache-2.0 | `CLI` |
-| [**azqr**](https://github.com/Azure/azqr) | Azure Quick Review | — | 804 | MIT | `CLI` |
-| [**vals**](https://github.com/helmfile/vals) | Helm-like configuration values loader with support for various sources | — | 801 | Apache-2.0 | `CLI` |
+| [**azqr**](https://github.com/Azure/azqr) | Azure Quick Review | — | 806 | MIT | `CLI` |
+| [**vals**](https://github.com/helmfile/vals) | Helm-like configuration values loader with support for various sources | — | 803 | Apache-2.0 | `CLI` |
 | [**yoke**](https://github.com/yokecd/yoke) | Helm-inspired infrastructure-as-code package deployer | — | 781 | MIT | `CLI` |
-| [**tf-summarize**](https://github.com/dineshba/tf-summarize) | CLI to print the summary of the terraform plan | — | 747 | MIT | `CLI` |
-| [**ctlptl**](https://github.com/tilt-dev/ctlptl) | Making local Kubernetes clusters fun and easy to set up | — | 736 | Apache-2.0 | `CLI` |
+| [**tf-summarize**](https://github.com/dineshba/tf-summarize) | CLI to print the summary of the terraform plan | — | 748 | MIT | `CLI` |
+| [**ctlptl**](https://github.com/tilt-dev/ctlptl) | Making local Kubernetes clusters fun and easy to set up | — | 738 | Apache-2.0 | `CLI` |
 | [**clusterawsadm**](https://github.com/kubernetes-sigs/cluster-api-provider-aws) | Home for bootstrapping, AMI, EKS, and other helpers in Cluster API Provider AWS | — | 731 | Apache-2.0 | `CLI` |
 | [**kool**](https://github.com/kool-dev/kool) | Web apps development with containers made easy | — | 725 | MIT | `CLI` |
-| [**docuum**](https://github.com/stepchowfun/docuum) | Perform least recently used (LRU) eviction of Docker images | — | 719 | MIT | `CLI` |
+| [**docuum**](https://github.com/stepchowfun/docuum) | Perform least recently used (LRU) eviction of Docker images | — | 721 | MIT | `CLI` |
 | [**modman**](https://github.com/colinmollenhour/modman) | Module deployment script geared towards Magento development | — | 716 | — | `CLI` |
 | [**pug**](https://github.com/leg100/pug) | Drive terraform at terminal velocity | — | 705 | MPL-2.0 | `CLI` |
 | [**azcopy**](https://github.com/Azure/azure-storage-azcopy) | Azure Storage data transfer utility | — | 701 | MIT | `CLI` |
-| [**socktainer**](https://github.com/socktainer/socktainer) | Docker-compatible REST API on top of Apple container | — | 671 | Apache-2.0 | `CLI` |
+| [**socktainer**](https://github.com/socktainer/socktainer) | Docker-compatible REST API on top of Apple container | — | 677 | Apache-2.0 | `CLI` |
 | [**aws-sso-cli**](https://github.com/synfinatic/aws-sso-cli) | Securely manage AWS API credentials using AWS SSO | — | 668 | GPL-3.0 | `CLI` |
-| [**tfupdate**](https://github.com/minamijoyo/tfupdate) | Update version constraints in your Terraform configurations | — | 659 | MIT | `CLI` |
+| [**tfupdate**](https://github.com/minamijoyo/tfupdate) | Update version constraints in your Terraform configurations | — | 660 | MIT | `CLI` |
 | [**flintrock**](https://github.com/nchammas/flintrock) | Tool for launching Apache Spark clusters | — | 649 | Apache-2.0 | `CLI` |
 | [**draft**](https://github.com/Azure/draft) | Day 0 tool for getting your app on Kubernetes fast | — | 648 | MIT | `CLI` |
 | [**docker-debug**](https://github.com/zeromake/docker-debug) | Use new container attach on already container go on debug | — | 638 | MIT | `CLI` |
-| [**diffoci**](https://github.com/reproducible-containers/diffoci) | Diff for Docker and OCI container images | — | 630 | Apache-2.0 | `CLI` |
-| [**epinio**](https://github.com/epinio/epinio) | CLI for Epinio, the Application Development Engine for Kubernetes | — | 621 | Apache-2.0 | `CLI` |
-| [**cilium-cli**](https://github.com/cilium/cilium-cli) | CLI to install, manage & troubleshoot Kubernetes clusters running Cilium | — | 613 | Apache-2.0 | `CLI` |
+| [**diffoci**](https://github.com/reproducible-containers/diffoci) | Diff for Docker and OCI container images | — | 632 | Apache-2.0 | `CLI` |
+| [**epinio**](https://github.com/epinio/epinio) | CLI for Epinio, the Application Development Engine for Kubernetes | — | 620 | Apache-2.0 | `CLI` |
+| [**cilium-cli**](https://github.com/cilium/cilium-cli) | CLI to install, manage & troubleshoot Kubernetes clusters running Cilium | — | 616 | Apache-2.0 | `CLI` |
 | [**kubectl-explore**](https://github.com/keisku/kubectl-explore) | Better kubectl explain with the fuzzy finder | — | 610 | MIT | `CLI` |
-| [**ku**](https://github.com/bjarneo/ku) | Keyboard-driven Kubernetes terminal interface | — | 603 | MIT | `CLI` |
-| [**aws-es-proxy**](https://github.com/abutaha/aws-es-proxy) | Small proxy between HTTP client and AWS Elasticsearch | — | 602 | Apache-2.0 | `CLI` |
+| [**ku**](https://github.com/bjarneo/ku) | Keyboard-driven Kubernetes terminal interface | — | 607 | MIT | `CLI` |
+| [**aws-es-proxy**](https://github.com/abutaha/aws-es-proxy) | Small proxy between HTTP client and AWS Elasticsearch | — | 601 | Apache-2.0 | `CLI` |
 | [**k0sctl**](https://github.com/k0sproject/k0sctl) | Bootstrapping and management tool for k0s clusters | — | 593 | Other | `CLI` |
-| [**cf2tf**](https://github.com/DontShaveTheYak/cf2tf) | Cloudformation templates to Terraform HCL converter | — | 579 | GPL-3.0 | `CLI` |
-| [**azure-dev**](https://github.com/Azure/azure-dev) | Developer CLI that provides commands for working with Azure resources | — | 575 | MIT | `CLI` |
-| [**tfcmt**](https://github.com/suzuki-shunsuke/tfcmt) | Notify the execution result of terraform command | — | 556 | Other | `CLI` |
-| [**aws-google-auth**](https://github.com/cevoaustralia/aws-google-auth) | Acquire AWS credentials using Google Apps | — | 550 | MIT | `CLI` |
+| [**cf2tf**](https://github.com/DontShaveTheYak/cf2tf) | Cloudformation templates to Terraform HCL converter | — | 580 | GPL-3.0 | `CLI` |
+| [**azure-dev**](https://github.com/Azure/azure-dev) | Developer CLI that provides commands for working with Azure resources | — | 576 | MIT | `CLI` |
+| [**tfcmt**](https://github.com/suzuki-shunsuke/tfcmt) | Notify the execution result of terraform command | — | 558 | Other | `CLI` |
+| [**aws-google-auth**](https://github.com/cevoaustralia/aws-google-auth) | Acquire AWS credentials using Google Apps | — | 549 | MIT | `CLI` |
 | [**dvm**](https://github.com/howtowhale/dvm) | Docker Version Manager | — | 524 | Apache-2.0 | `CLI` |
-| [**cloud-provider-kind**](https://github.com/kubernetes-sigs/cloud-provider-kind) | Cloud provider for KIND clusters | — | 514 | Apache-2.0 | `CLI` |
+| [**cloud-provider-kind**](https://github.com/kubernetes-sigs/cloud-provider-kind) | Cloud provider for KIND clusters | — | 515 | Apache-2.0 | `CLI` |
 | [**conmon**](https://github.com/containers/conmon) | OCI container runtime monitor | — | 514 | Apache-2.0 | `CLI` |
-| [**aws-vault**](https://github.com/ByteNess/aws-vault) | Securely store and access AWS credentials in development environments | — | 506 | MIT | `CLI` |
-| [**notation**](https://github.com/notaryproject/notation) | CLI tool to sign and verify OCI artifacts and container images | — | 506 | Apache-2.0 | `CLI` |
-| [**ansible-language-server**](https://github.com/ansible/vscode-ansible) | Language Server for Ansible Files | — | 497 | MIT | `CLI` |
+| [**aws-vault**](https://github.com/ByteNess/aws-vault) | Securely store and access AWS credentials in development environments | — | 510 | MIT | `CLI` |
+| [**notation**](https://github.com/notaryproject/notation) | CLI tool to sign and verify OCI artifacts and container images | — | 505 | Apache-2.0 | `CLI` |
+| [**ansible-language-server**](https://github.com/ansible/vscode-ansible) | Language Server for Ansible Files | — | 501 | MIT | `CLI` |
 | [**awsweeper**](https://github.com/jckuester/awsweeper) | CLI tool for cleaning your AWS account | — | 496 | MPL-2.0 | `CLI` |
 | [**vscli**](https://github.com/michidk/vscli) | CLI/TUI that launches VSCode projects, with a focus on dev containers | — | 457 | MIT | `CLI` |
 | [**xeol**](https://github.com/xeol-io/xeol) | Xcanner for end-of-life software in container images, filesystems, and SBOMs | — | 453 | Apache-2.0 | `CLI` |
 | [**netfetch**](https://github.com/deggja/netfetch) | K8s tool to scan clusters for network policies and unprotected workloads | — | 449 | MIT | `CLI` |
 | [**nomad-pack**](https://github.com/hashicorp/nomad-pack) | Templating and packaging tool used with HashiCorp Nomad | — | 446 | MPL-2.0 | `CLI` |
 | [**csshx**](https://github.com/brockgr/csshx) | Cluster ssh tool for Terminal.app | — | 442 | — | `CLI` |
-| [**helm-ls**](https://github.com/mrjosh/helm-ls) | Language server for Helm | — | 428 | MIT | `CLI` |
-| [**kubetui**](https://github.com/sarub0b0/kubetui) | TUI tool for monitoring and exploration of Kubernetes resources | — | 411 | MIT | `CLI` |
+| [**levelrail**](https://github.com/glincker/levelrail) | Command-line client for the Levelrail self-hosted deployment platform | — | 441 | Apache-2.0 | `CLI` |
+| [**helm-ls**](https://github.com/mrjosh/helm-ls) | Language server for Helm | — | 429 | MIT | `CLI` |
+| [**kubetui**](https://github.com/sarub0b0/kubetui) | TUI tool for monitoring and exploration of Kubernetes resources | — | 412 | MIT | `CLI` |
 | [**FlowForge**](https://github.com/FlowFuse/flowfuse) | Deploy Node-RED applications in a reliable, scalable and secure manner. The FlowForge platform provides DevOps capabilities for Node-RED development teams. | — | 402 | Other | `SH` |
 | [**terraform-graph-beautifier**](https://github.com/pcasteran/terraform-graph-beautifier) | CLI to beautify `terraform graph` output | — | 387 | Apache-2.0 | `CLI` |
 | [**aws-rotate-key**](https://github.com/stefansundin/aws-rotate-key) | Easily rotate your AWS access key | — | 383 | MIT | `CLI` |
 | [**terrahelp**](https://github.com/opencredo/terrahelp) | Tool providing extra functionality for Terraform | — | 375 | Apache-2.0 | `CLI` |
-| [**lazycontainer**](https://github.com/andreybleme/lazycontainer) | Terminal UI for Apple Containers | — | 370 | MIT | `CLI` |
+| [**lazycontainer**](https://github.com/andreybleme/lazycontainer) | Terminal UI for Apple Containers | — | 371 | MIT | `CLI` |
 | [**mintoolkit**](https://github.com/mintoolkit/mint) | Minify and secure Docker images | — | 368 | Apache-2.0 | `CLI` |
 | [**terraform-iam-policy-validator**](https://github.com/awslabs/terraform-iam-policy-validator) | CLI to validate AWS IAM policies in Terraform templates for best practices | — | 357 | MIT-0 | `CLI` |
 | [**yozefu**](https://github.com/MAIF/yozefu) | TUI for exploring data in a Kafka cluster | — | 357 | Other | `CLI` |
-| [**reckoner**](https://github.com/FairwindsOps/reckoner) | Declaratively install and manage multiple Helm chart releases | — | 355 | Apache-2.0 | `CLI` |
-| [**kubectl-klock**](https://github.com/applejag/kubectl-klock) | Kubectl plugin to render watch output in a more readable fashion | — | 350 | GPL-3.0 | `CLI` |
-| [**levelrail**](https://github.com/glincker/levelrail) | Command-line client for the Levelrail self-hosted deployment platform | — | 344 | Apache-2.0 | `CLI` |
+| [**reckoner**](https://github.com/FairwindsOps/reckoner) | Declaratively install and manage multiple Helm chart releases | — | 356 | Apache-2.0 | `CLI` |
+| [**kubectl-klock**](https://github.com/applejag/kubectl-klock) | Kubectl plugin to render watch output in a more readable fashion | — | 349 | GPL-3.0 | `CLI` |
 | [**yatas**](https://github.com/padok-team/yatas) | Tool to audit AWS/GCP infrastructure for misconfiguration or security issues | — | 344 | Apache-2.0 | `CLI` |
 | [**DistroShelf**](https://github.com/ranfdev/DistroShelf) | Graphical interface for managing Distrobox containers | — | 341 | GPL-3.0 | `D` |
-| [**cloudformation-cli**](https://github.com/aws-cloudformation/cloudformation-cli) | CloudFormation Provider Development Toolkit | — | 336 | Apache-2.0 | `CLI` |
+| [**cloudformation-cli**](https://github.com/aws-cloudformation/cloudformation-cli) | CloudFormation Provider Development Toolkit | — | 337 | Apache-2.0 | `CLI` |
 | [**havener**](https://github.com/homeport/havener) | Swiss army knife for Kubernetes tasks | — | 332 | MIT | `CLI` |
 | [**kbld**](https://github.com/carvel-dev/kbld) | Tool for building and pushing container images in development workflows | — | 330 | Apache-2.0 | `CLI` |
-| [**cek**](https://github.com/bschaatsbergen/cek) | Explore the (overlay) filesystem and layers of OCI container images | — | 315 | MIT | `CLI` |
 | [**tfschema**](https://github.com/minamijoyo/tfschema) | Schema inspector for Terraform/OpenTofu providers | — | 315 | MIT | `CLI` |
+| [**cek**](https://github.com/bschaatsbergen/cek) | Explore the (overlay) filesystem and layers of OCI container images | — | 314 | MIT | `CLI` |
 | [**container-canary**](https://github.com/NVIDIA/container-canary) | Test and validate container requirements against versioned manifests | — | 308 | Apache-2.0 | `CLI` |
 | [**kustomizer**](https://github.com/stefanprodan/kustomizer) | Package manager for distributing Kubernetes configuration as OCI artifacts | — | 305 | Apache-2.0 | `CLI` |
+| [**rungvx**](https://github.com/gfire-sigs/gvx) | Run unmodified Linux containers and ELF64 binaries in an unprivileged process | — | 301 | Apache-2.0 | `CLI` |
 | [**kubesess**](https://github.com/Ramilito/kubesess) | Manage multiple kubernetes cluster at the same time | — | 286 | MIT | `CLI` |
 | [**kubecfg**](https://github.com/kubecfg/kubecfg) | Manage complex enterprise Kubernetes environments as code | — | 257 | Apache-2.0 | `CLI` |
 | [**kwctl**](https://github.com/kubewarden/adm-controller) | CLI tool for the Kubewarden policy engine for Kubernetes | — | 250 | Apache-2.0 | `CLI` |
+| [**dnsweaver**](https://github.com/maxfield-allison/dnsweaver) | Automatic DNS records for containers, VMs and clusters | — | 245 | MIT | `CLI` |
 | [**iamy**](https://github.com/99designs/iamy) | AWS IAM import and export tool | — | 244 | MIT | `CLI` |
 | [**tfsort**](https://github.com/AlexNabokikh/tfsort) | CLI to sort Terraform variables and outputs | — | 241 | Apache-2.0 | `CLI` |
-| [**dnsweaver**](https://github.com/maxfield-allison/dnsweaver) | Automatic DNS records for containers, VMs and clusters | — | 237 | MIT | `CLI` |
 | [**distill-cli**](https://github.com/awslabs/distill-cli) | Use AWS Transcribe and Bedrock to create summaries of your audio recordings | — | 229 | Apache-2.0 | `CLI` |
-| [**depot**](https://github.com/depot/cli) | Build your Docker images in the cloud | — | 217 | MIT | `CLI` |
+| [**depot**](https://github.com/depot/cli) | Build your Docker images in the cloud | — | 218 | MIT | `CLI` |
 | [**terraform-module-versions**](https://github.com/keilerkonzept/terraform-module-versions) | CLI that checks Terraform code for module updates | — | 217 | MIT | `CLI` |
-| [**docker-language-server**](https://github.com/docker/docker-language-server) | Language server for Dockerfiles, Compose files, and Bake files | — | 202 | Apache-2.0 | `CLI` |
+| [**docker-language-server**](https://github.com/docker/docker-language-server) | Language server for Dockerfiles, Compose files, and Bake files | — | 203 | Apache-2.0 | `CLI` |
 | [**powerman-dockerize**](https://github.com/powerman/dockerize) | Utility to simplify running applications in docker containers | — | 194 | MIT | `CLI` |
 | [**uptoc**](https://github.com/bonaysoft/uptoc) | Convenient static file deployment tool that supports multiple platforms | — | 193 | MIT | `CLI` |
 | [**qbec**](https://github.com/splunk/qbec) | Configure Kubernetes objects on multiple clusters using jsonnet | — | 190 | Apache-2.0 | `CLI` |
-| [**okta-aws-cli**](https://github.com/okta/okta-aws-cli) | Okta federated identity for AWS CLI | — | 185 | Other | `CLI` |
+| [**okta-aws-cli**](https://github.com/okta/okta-aws-cli) | Okta federated identity for AWS CLI | — | 186 | Other | `CLI` |
 | [**terraform-cleaner**](https://github.com/sylwit/terraform-cleaner) | Tiny utility which detects unused variables in your terraform modules | — | 180 | MIT | `CLI` |
 | [**shush**](https://github.com/realestate-com-au/shush) | Encrypt and decrypt secrets using the AWS Key Management Service | — | 175 | — | `CLI` |
-| [**harbor-cli**](https://github.com/goharbor/harbor-cli) | CLI for Harbor container registry | — | 169 | Apache-2.0 | `CLI` |
+| [**harbor-cli**](https://github.com/goharbor/harbor-cli) | CLI for Harbor container registry | — | 170 | Apache-2.0 | `CLI` |
 | [**tf-profile**](https://github.com/datarootsio/tf-profile) | CLI tool to profile Terraform runs | — | 162 | MIT | `CLI` |
 | [**tfmv**](https://github.com/suzuki-shunsuke/tfmv) | CLI to rename Terraform resources and generate moved blocks | — | 162 | MIT | `CLI` |
 | [**dory**](https://github.com/freedomben/dory) | Development proxy for docker | — | 157 | MIT | `CLI` |
-| [**docker-compose-langserver**](https://github.com/microsoft/vscode-containers) | Language service for Docker Compose documents | — | 153 | Other | `CLI` |
+| [**docker-compose-langserver**](https://github.com/microsoft/vscode-containers) | Language service for Docker Compose documents | — | 154 | Other | `CLI` |
 | [**decompose**](https://github.com/s0rg/decompose) | Reverse-engineering tool for docker environments | — | 144 | MIT | `CLI` |
-| [**rancher-machine**](https://github.com/rancher/machine) | Machine management for a container-centric world | — | 139 | Apache-2.0 | `CLI` |
-| [**tfproviderlint**](https://github.com/bflad/tfproviderlint) | Terraform Provider Lint Tool | — | 139 | MPL-2.0 | `CLI` |
+| [**tfproviderlint**](https://github.com/bflad/tfproviderlint) | Terraform Provider Lint Tool | — | 138 | MPL-2.0 | `CLI` |
+| [**rancher-machine**](https://github.com/rancher/machine) | Machine management for a container-centric world | — | 137 | Apache-2.0 | `CLI` |
 | [**gwctl**](https://github.com/kubernetes-sigs/gwctl) | CLI for managing and inspecting Gateway API resources in Kubernetes clusters | — | 136 | Apache-2.0 | `CLI` |
 | [**cfnctl**](https://github.com/rogerwelin/cfnctl) | Brings the Terraform cli experience to AWS Cloudformation | — | 135 | Apache-2.0 | `CLI` |
 | [**Whaler**](https://github.com/sdv43/whaler) | Docker Container Management | — | 134 | GPL-3.0 | `D` |
@@ -306,7 +307,7 @@
 | [**rosa-cli**](https://github.com/openshift/rosa) | RedHat OpenShift Service on AWS (ROSA) command-line interface | — | 105 | Apache-2.0 | `CLI` |
 | [**ktmpl**](https://github.com/jimmycuadra/ktmpl) | Parameterized templates for Kubernetes manifests | — | 104 | MIT | `CLI` |
 | [**ocm**](https://github.com/openshift-online/ocm-cli) | CLI for the Red Hat OpenShift Cluster Manager | — | 94 | Apache-2.0 | `CLI` |
-| [**tfplugingen-openapi**](https://github.com/hashicorp/terraform-plugin-codegen-openapi) | OpenAPI to Terraform Provider Code Generation Specification | — | 93 | MPL-2.0 | `CLI` |
+| [**tfplugingen-openapi**](https://github.com/hashicorp/terraform-plugin-codegen-openapi) | OpenAPI to Terraform Provider Code Generation Specification | — | 94 | MPL-2.0 | `CLI` |
 | [**tfprovidercheck**](https://github.com/suzuki-shunsuke/tfprovidercheck) | CLI to prevent malicious Terraform Providers from being executed | — | 90 | MIT | `CLI` |
 | [**terrahash**](https://github.com/ned1313/terrahash) | Create and store a hash of the Terraform modules used by your configuration | — | 79 | MIT | `CLI` |
 | [**wskdeploy**](https://github.com/apache/openwhisk-wskdeploy) | Apache OpenWhisk project deployment utility | — | 75 | Apache-2.0 | `CLI` |

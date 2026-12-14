@@ -2,24 +2,24 @@
 
 [← Full catalog](README.md) · [README](../README.md) · [Searchable site](https://kaandgnsh.github.io/use-this-instead/?k=reading)
 
-242 entries, sorted by GitHub stars.
+244 entries, sorted by GitHub stars.
 
 | Name | What it does | Instead of | Stars | License | Type |
 |---|---|---|--:|---|---|
-| [**KOReader**](https://github.com/koreader/koreader) ★ | Document reader for e-ink devices. | Kindle app | 31.7k | AGPL-3.0 | `Mob` |
-| [**Koodo Reader**](https://github.com/koodo-reader/koodo-reader) | All-in-one ebook reader | — | 29.1k | AGPL-3.0 | `D` |
-| [**Calibre**](https://github.com/kovidgoyal/calibre) ★ | E-book library, conversion and reader. | Adobe Digital Editions, Kindle desktop | 26.6k | GPL-3.0 | `D` |
+| [**KOReader**](https://github.com/koreader/koreader) ★ | Document reader for e-ink devices. | Kindle app | 31.8k | AGPL-3.0 | `Mob` |
+| [**Koodo Reader**](https://github.com/koodo-reader/koodo-reader) | All-in-one ebook reader | — | 29.2k | AGPL-3.0 | `D` |
+| [**Calibre**](https://github.com/kovidgoyal/calibre) ★ | E-book library, conversion and reader. | Adobe Digital Editions, Kindle desktop | 26.7k | GPL-3.0 | `D` |
 | [**Calibre-Web**](https://github.com/janeczku/calibre-web) ★ | Web interface for a Calibre library. | Kindle (library) | 18.7k | GPL-3.0 | `SH` `W` |
-| [**Audiobookshelf**](https://github.com/advplyr/audiobookshelf) ★ | Audiobook and podcast server. | Audible | 15.2k | GPL-3.0 | `SH` `Mob` `W` |
+| [**Audiobookshelf**](https://github.com/advplyr/audiobookshelf) ★ | Audiobook and podcast server. | Audible | 15.3k | GPL-3.0 | `SH` `Mob` `W` |
 | [**Kavita**](https://github.com/Kareadita/Kavita) ★ | Reading server for comics, manga and e-books. | Kindle Unlimited, Comixology | 12.3k | GPL-3.0 | `SH` `W` |
 | [**Foliate**](https://github.com/johnfactotum/foliate) | Read e-books in style | — | 8.9k | GPL-3.0 | `D` |
 | [**Sigil**](https://github.com/Sigil-Ebook/Sigil) | Multi-platform EPUB ebook editor | — | 7.1k | GPL-3.0 | `D` |
 | [**Komga**](https://github.com/gotson/komga) | Media server for comics/mangas/BDs with API and OPDS support, a modern web interface for exploring your libraries, as well as a web reader. | — | 6.9k | MIT | `SH` |
-| [**Calibre Web Automated**](https://github.com/crocodilestick/Calibre-Web-Automated) | All-in-one solution, combining the modern lightweight web UI from Calibre-Web with the robust, versatile feature set of Calibre (fork of Calibre Web). | — | 6.7k | GPL-3.0 | `SH` |
-| [**KCC**](https://github.com/ciromattia/kcc) | Kindle Comic Converter | — | 6.1k | ISC | `D` |
+| [**Calibre Web Automated**](https://github.com/crocodilestick/Calibre-Web-Automated) | All-in-one solution, combining the modern lightweight web UI from Calibre-Web with the robust, versatile feature set of Calibre (fork of Calibre Web). | — | 6.8k | GPL-3.0 | `SH` |
+| [**KCC**](https://github.com/ciromattia/kcc) | Kindle Comic Converter | — | 6.2k | ISC | `D` |
 | [**Miru**](https://github.com/miru-project/miru-app) | An App that unifies websites for watching movies, comics and novels online | — | 5.8k | AGPL-3.0 | `Mob` |
-| [**Librera Reader**](https://github.com/foobnix/LibreraReader) | Book and PDF reader | — | 5.1k | Other | `Mob` |
-| [**Grimmory**](https://github.com/grimmory-tools/grimmory) | Library for ebooks, comics and audiobooks with a built-in reader, metadata lookup, multi-user support, OPDS, and Kobo/KOReader sync. | — | 4.8k | AGPL-3.0 | `SH` |
+| [**Librera Reader**](https://github.com/foobnix/LibreraReader) | Book and PDF reader | — | 5.2k | Other | `Mob` |
+| [**Grimmory**](https://github.com/grimmory-tools/grimmory) | Library for ebooks, comics and audiobooks with a built-in reader, metadata lookup, multi-user support, OPDS, and Kobo/KOReader sync. | — | 5k | AGPL-3.0 | `SH` |
 | [**Voice Audiobook Player**](https://github.com/PaulWoitaschek/Voice) | A calm audiobook player for your own files. No account, no ads. | — | 3.4k | GPL-3.0 | `Mob` |
 | [**lanraragi**](https://github.com/Difegue/LANraragi) | Web application for archival and reading of manga/doujinshi | — | 3.2k | MIT | `CLI` |
 | [**Wikipedia**](https://github.com/wikimedia/apps-android-wikipedia) | The official app for Wikipedia, the world’s largest source of information. | — | 3.1k | Apache-2.0 | `Mob` |
@@ -32,168 +32,169 @@
 | [**Openreads**](https://github.com/mateusz-bak/openreads) | Private and open source books tracker, organizer and reading list. | — | 1.7k | GPL-2.0 | `Mob` |
 | [**standardebooks**](https://github.com/standardebooks/tools) | Tools for producing ebook files | — | 1.7k | Other | `CLI` |
 | [**Kiwix**](https://github.com/kiwix/kiwix-android) | Offline Wikipedia reader | — | 1.6k | GPL-3.0 | `Mob` |
+| [**Episteme Reader**](https://github.com/Aryan-Raj3112/episteme) | A document reader for PDF and E-Books | — | 1.6k | AGPL-3.0 | `Mob` |
 | [**Myne: Download & Read eBooks**](https://github.com/Pool-Of-Tears/Myne) | Android application to download & read ebooks from the Project GutenBerg. | — | 1.6k | Apache-2.0 | `Mob` |
-| [**Episteme Reader**](https://github.com/Aryan-Raj3112/episteme) | A document reader for PDF and E-Books | — | 1.5k | AGPL-3.0 | `Mob` |
 | [**Paperless Mobile**](https://github.com/astubenbord/paperless-mobile) | An (almost) fully fledged mobile paperless-ng*x client. | — | 1.5k | GPL-3.0 | `Mob` |
-| [**Book's Story**](https://github.com/Acclorite/book-story) | Dive into the world of adventure as you discover your favorite book's story! | — | 1.4k | GPL-3.0 | `Mob` |
+| [**Book's Story**](https://github.com/Acclorite/book-story) | Dive into the world of adventure as you discover your favorite book's story! | — | 1.5k | GPL-3.0 | `Mob` |
 | [**epr**](https://github.com/wustho/epr) | Command-line EPUB reader | — | 1.4k | MIT | `CLI` |
-| [**Survival Manual**](https://github.com/ligi/SurvivalManual) | Learn how to survive | — | 1.3k | GPL-3.0 | `Mob` |
 | [**bookokrat**](https://github.com/bugzmanov/bookokrat) | Terminal EPUB Book Reader | — | 1.3k | AGPL-3.0 | `CLI` |
-| [**fanficfare**](https://github.com/JimmXinu/FanFicFare) | Download fanfiction and original stories as e-books | — | 1.1k | Other | `CLI` |
+| [**Survival Manual**](https://github.com/ligi/SurvivalManual) | Learn how to survive | — | 1.3k | GPL-3.0 | `Mob` |
+| [**fanficfare**](https://github.com/JimmXinu/FanFicFare) | Download fanfiction and original stories as e-books | — | 1.2k | Other | `CLI` |
 | [**Kapowarr**](https://github.com/Casvt/Kapowarr) | Build and manage a comic book library. Download, rename, move and convert issues of the volume to your liking. | — | 1.1k | GPL-3.0 | `SH` |
+| [**Artefact**](https://github.com/ArtefactApp/Artefact) | PDFs, notes, lists and voice notes on one beautiful, private desk | — | 1.1k | Apache-2.0 | `Mob` |
 | [**kiwix-serve**](https://github.com/kiwix/kiwix-tools) | HTTP daemon for serving wikis from ZIM files. | — | 1k | GPL-3.0 | `SH` |
-| [**Artefact**](https://github.com/Chethan616/Artefact) | PDFs, notes, lists and voice notes on one beautiful, private desk | — | 972 | Apache-2.0 | `Mob` |
-| [**kepubify**](https://github.com/pgaskin/kepubify) | Convert ebooks from epub to kepub | — | 906 | MIT | `CLI` |
-| [**PassAndroid**](https://github.com/ligi/PassAndroid) | View Passbook files | — | 887 | GPL-3.0 | `Mob` |
-| [**Audioserve**](https://github.com/izderadicka/audioserve) | Simple personal server to serve audio files from directories (audiobooks, music, podcasts...). Focused on simplicity and supports sync of play position between clients. | — | 867 | — | `SH` |
-| [**AndBible: Bible Study**](https://github.com/AndBible/and-bible) | Powerful Bible study toolkit: commentaries, bookmarks, notes, AI tools | — | 844 | GPL-3.0 | `Mob` |
-| [**WikiReader**](https://github.com/nsh07/WikiReader) | Read Wikipedia pages distraction-free | — | 822 | GPL-3.0 | `Mob` |
-| [**Lissen: Audiobookshelf client**](https://github.com/GrakovNe/lissen-android) | Clean Audiobookshelf Player | — | 757 | MIT | `Mob` |
-| [**PDF Toolkit**](https://github.com/Karna14314/Pdf_Tools) | All-in-one PDF and image toolkit for Android | — | 736 | Apache-2.0 | `Mob` |
-| [**Ciyue**](https://github.com/mumu-lhl/Ciyue) | A dictionary supporting MDX, StarDict and ZIM | — | 681 | MIT | `Mob` |
-| [**BookLogr**](https://github.com/Mozzo1000/booklogr) | Manage your personal book library with ease. | — | 641 | Apache-2.0 | `SH` |
-| [**AniHyou - AniList client**](https://github.com/axiel7/AniHyou-android) | Another unofficial Android AniList client | — | 640 | GPL-3.0 | `Mob` |
-| [**PdfCraft**](https://github.com/bearcraft-studios/pdfcraft-android) | Read, comment, fill, sign and edit PDFs on your phone, all on the device | — | 580 | Apache-2.0 | `Mob` |
-| [**Aard 2**](https://github.com/itkach/aard2-android) | Offline dictionary | — | 577 | GPL-3.0 | `Mob` |
-| [**Calibre-Web-Companion**](https://github.com/doen1el/calibre-web-companion) | Unofficial companion app for calibre web (automated) | — | 551 | GPL-3.0 | `Mob` |
+| [**kepubify**](https://github.com/pgaskin/kepubify) | Convert ebooks from epub to kepub | — | 908 | MIT | `CLI` |
+| [**PassAndroid**](https://github.com/ligi/PassAndroid) | View Passbook files | — | 888 | GPL-3.0 | `Mob` |
+| [**Audioserve**](https://github.com/izderadicka/audioserve) | Simple personal server to serve audio files from directories (audiobooks, music, podcasts...). Focused on simplicity and supports sync of play position between clients. | — | 868 | — | `SH` |
+| [**AndBible: Bible Study**](https://github.com/AndBible/and-bible) | Powerful Bible study toolkit: commentaries, bookmarks, notes, AI tools | — | 846 | GPL-3.0 | `Mob` |
+| [**WikiReader**](https://github.com/nsh07/WikiReader) | Read Wikipedia pages distraction-free | — | 828 | GPL-3.0 | `Mob` |
+| [**Lissen: Audiobookshelf client**](https://github.com/GrakovNe/lissen-android) | Clean Audiobookshelf Player | — | 762 | MIT | `Mob` |
+| [**PDF Toolkit**](https://github.com/Karna14314/Pdf_Tools) | All-in-one PDF and image toolkit for Android | — | 745 | Apache-2.0 | `Mob` |
+| [**Ciyue**](https://github.com/mumu-lhl/Ciyue) | A dictionary supporting MDX, StarDict and ZIM | — | 685 | MIT | `Mob` |
+| [**BookLogr**](https://github.com/Mozzo1000/booklogr) | Manage your personal book library with ease. | — | 645 | Apache-2.0 | `SH` |
+| [**AniHyou - AniList client**](https://github.com/axiel7/AniHyou-android) | Another unofficial Android AniList client | — | 642 | GPL-3.0 | `Mob` |
+| [**PdfCraft**](https://github.com/bearcraft-studios/pdfcraft-android) | Read, comment, fill, sign and edit PDFs on your phone, all on the device | — | 636 | Apache-2.0 | `Mob` |
+| [**Aard 2**](https://github.com/itkach/aard2-android) | Offline dictionary | — | 579 | GPL-3.0 | `Mob` |
+| [**Calibre-Web-Companion**](https://github.com/doen1el/calibre-web-companion) | Unofficial companion app for calibre web (automated) | — | 555 | GPL-3.0 | `Mob` |
 | [**Amaze File Utilities**](https://github.com/TeamAmaze/AmazeFileUtilities) | Analyse, transfer and open files all in one app. | — | 547 | GPL-3.0 | `Mob` |
-| [**DA Translator**](https://github.com/sakusaku3939/DA-Translator) | Unofficial Android App for DeepL Translator | — | 532 | MIT | `Mob` |
-| [**Nekome**](https://github.com/Chesire/Nekome) | Keep track of your anime and manga, through the use of the Kitsu API. | — | 522 | Apache-2.0 | `Mob` |
-| [**OpenDocument Reader**](https://github.com/opendocument-app/OpenDocument.droid) | Document reader & file editor for Libreoffice & OpenOffice \| ODF: ODT, ODS +more | — | 517 | MPL-2.0 | `Mob` |
-| [**Futon**](https://github.com/AppFuton/Futon) | Manga reader with online catalogues ( kotatsu fork ) | — | 505 | GPL-3.0 | `Mob` |
-| [**FossWallet**](https://github.com/SeineEloquenz/fosswallet) | FossWallet is a MDY Wallet for Apple Passbook (.pkpass) files | — | 477 | GPL-3.0 | `Mob` |
-| [**overdrive**](https://github.com/chbrown/overdrive) | Bash script to download mp3s from the OverDrive audiobook service | — | 467 | — | `CLI` |
-| [**Komelia**](https://github.com/Snd-R/Komelia) | Komga media client | — | 447 | Apache-2.0 | `Mob` |
-| [**ACBR**](https://github.com/binarynonsense/comic-book-reader) | Comic book reader and converter | — | 446 | Other | `D` |
+| [**DA Translator**](https://github.com/sakusaku3939/DA-Translator) | Unofficial Android App for DeepL Translator | — | 537 | MIT | `Mob` |
+| [**Nekome**](https://github.com/Chesire/Nekome) | Keep track of your anime and manga, through the use of the Kitsu API. | — | 523 | Apache-2.0 | `Mob` |
+| [**OpenDocument Reader**](https://github.com/opendocument-app/OpenDocument.droid) | Document reader & file editor for Libreoffice & OpenOffice \| ODF: ODT, ODS +more | — | 520 | MPL-2.0 | `Mob` |
+| [**Futon**](https://github.com/AppFuton/Futon) | Manga and light novel reader with online catalogs (Kotatsu fork) | — | 509 | GPL-3.0 | `Mob` |
+| [**FossWallet**](https://github.com/SeineEloquenz/fosswallet) | FossWallet is a MDY Wallet for Apple Passbook (.pkpass) files | — | 480 | GPL-3.0 | `Mob` |
+| [**overdrive**](https://github.com/chbrown/overdrive) | Bash script to download mp3s from the OverDrive audiobook service | — | 466 | — | `CLI` |
+| [**Komelia**](https://github.com/Snd-R/Komelia) | Komga media client | — | 451 | Apache-2.0 | `Mob` |
+| [**ACBR**](https://github.com/binarynonsense/comic-book-reader) | Comic book reader and converter | — | 450 | Other | `D` |
 | [**QuickDic**](https://github.com/rdoeffinger/Dictionary) | Offline translation dictionary | — | 415 | Apache-2.0 | `Mob` |
 | [**papeer**](https://github.com/lapwat/papeer) | Convert websites into eBooks and Markdown | — | 406 | GPL-3.0 | `CLI` |
-| [**Kahon**](https://github.com/AmanoTeam/Kahon) | A fork of Mihon with some annoying restrictions removed | — | 379 | Apache-2.0 | `Mob` |
-| [**Seeneva: smart comic reader**](https://github.com/Seeneva/seeneva-reader-android) | Fully open source smart comic book reader with the ability to use OCR and TTS. | — | 365 | — | `Mob` |
-| [**CBconvert**](https://github.com/gen2brain/cbconvert) | A Comic Book converter | — | 362 | GPL-3.0 | `D` |
+| [**Kahon**](https://github.com/AmanoTeam/Kahon) | A fork of Mihon with some annoying restrictions removed | — | 380 | Apache-2.0 | `Mob` |
+| [**Seeneva: smart comic reader**](https://github.com/Seeneva/seeneva-reader-android) | Fully open source smart comic book reader with the ability to use OCR and TTS. | — | 364 | — | `Mob` |
+| [**CBconvert**](https://github.com/gen2brain/cbconvert) | A Comic Book converter | — | 363 | GPL-3.0 | `D` |
 | [**bk**](https://github.com/aeosynth/bk) | Terminal EPUB Reader | — | 342 | MIT | `CLI` |
-| [**PaperKnife+**](https://github.com/potatameister/PaperKnifePlus) | Privacy-first PDF utility: merge, split, rotate, and protect | — | 321 | GPL-3.0 | `Mob` |
-| [**Orion Viewer - Pdf & Djvu**](https://github.com/max-kammerer/orion-viewer) | Fast PDF, DjVu, XPS, TIFF and comic book (CBZ, CBR, CB7, CBT) viewer | — | 314 | Other | `Mob` |
-| [**Usagi**](https://github.com/UsagiApp/Usagi) | Open-source manga reader for Android | — | 312 | GPL-3.0 | `Mob` |
+| [**PaperKnife+**](https://github.com/potatameister/PaperKnifePlus) | Privacy-first PDF utility: merge, split, rotate, and protect | — | 331 | GPL-3.0 | `Mob` |
+| [**Usagi**](https://github.com/UsagiApp/Usagi) | Open-source manga reader for Android | — | 318 | GPL-3.0 | `Mob` |
+| [**Orion Viewer - Pdf & Djvu**](https://github.com/max-kammerer/orion-viewer) | Fast PDF, DjVu, XPS, TIFF and comic book (CBZ, CBR, CB7, CBT) viewer | — | 317 | Other | `Mob` |
+| [**DropSauce**](https://github.com/HuzaifaKhalid1311/DropSauce) | Light, M3 Expressive comic & novel reader with wide extension support | — | 287 | GPL-3.0 | `Mob` |
 | [**worm-scraper**](https://github.com/domenic/worm-scraper) | Scrape Worm, Ward, and Glow-worm web serials into EPUB ebooks | — | 278 | Other | `CLI` |
-| [**DropSauce**](https://github.com/HuzaifaKhalid1311/DropSauce) | Comic and novel reader with Mihon extension and LNReader plugin support | — | 277 | GPL-3.0 | `Mob` |
-| [**Fossify Documents Beta**](https://github.com/FossifyOrg/Documents) | Read PDF, DOCX, text, Markdown, CSV and HTML files privately and offline. | — | 262 | GPL-3.0 | `Mob` |
-| [**Kitsune**](https://github.com/Drumber/Kitsune) | Discover and track anime and manga on Kitsu, with feeds, groups and reactions. | — | 247 | Apache-2.0 | `Mob` |
-| [**Quran Companion**](https://github.com/0xzer0x/quran-companion) | Read and listen to the Quran | — | 240 | Other | `D` |
-| [**FreeDictionaryApp**](https://github.com/yamin8000/freeDictionaryApp) | A dictionary app for Free Dictionary API and Wiktionary API | — | 222 | GPL-3.0 | `Mob` |
-| [**Ichaival**](https://github.com/Utazukin/Ichaival) | Mobile client for the LANraragi manga/doujinshi web manager | — | 221 | GPL-3.0 | `Mob` |
+| [**Fossify Documents Beta**](https://github.com/FossifyOrg/Documents) | Read PDF, DOCX, text, Markdown, CSV and HTML files privately and offline. | — | 273 | GPL-3.0 | `Mob` |
+| [**Kitsune**](https://github.com/Drumber/Kitsune) | Discover and track anime and manga on Kitsu, with feeds, groups and reactions. | — | 246 | Apache-2.0 | `Mob` |
+| [**Quran Companion**](https://github.com/0xzer0x/quran-companion) | Read and listen to the Quran | — | 241 | Other | `D` |
+| [**FreeDictionaryApp**](https://github.com/yamin8000/freeDictionaryApp) | A dictionary app for Free Dictionary API and Wiktionary API | — | 223 | GPL-3.0 | `Mob` |
+| [**Ichaival**](https://github.com/Utazukin/Ichaival) | Mobile client for the LANraragi manga/doujinshi web manager | — | 222 | GPL-3.0 | `Mob` |
 | [**SimplyTranslate Mobile**](https://github.com/ManeraKai/simplytranslate_mobile) | A privacy friendly frontend to Google Translate | — | 219 | GPL-3.0 | `Mob` |
 | [**OSS-Dict**](https://github.com/Akylas/OSS-Dict) | Offline Dictionaries | — | 215 | GPL-3.0 | `Mob` |
 | [**Notification Dictionary**](https://github.com/tirkarthi/NotificationDictionary) | An Android app to display meaning of the word as notification. | — | 211 | MIT | `Mob` |
-| [**MuPDF viewer**](https://github.com/ArtifexSoftware/mupdf-android-viewer) | Lightweight document viewer | — | 202 | AGPL-3.0 | `Mob` |
-| [**Atsumeru**](https://github.com/Atsumeru-xyz/Atsumeru) | Manga/comic/light novel media server with clients for Windows, Linux, macOS and Android. | — | 199 | MIT | `SH` |
+| [**MuPDF viewer**](https://github.com/ArtifexSoftware/mupdf-android-viewer) | Lightweight document viewer | — | 203 | AGPL-3.0 | `Mob` |
+| [**Atsumeru**](https://github.com/Atsumeru-xyz/Atsumeru) | Manga/comic/light novel media server with clients for Windows, Linux, macOS and Android. | — | 200 | MIT | `SH` |
+| [**AniSync**](https://github.com/Marco-9456/AniSync) | Native AniList client for anime and manga tracking with widgets | — | 187 | GPL-3.0 | `Mob` |
 | [**Paperless Share**](https://github.com/qcasey/paperless_share) | Share your documents with your Paperless server | — | 187 | GPL-3.0 | `Mob` |
-| [**Areada**](https://github.com/iTsMe-Zen/Areada) | A lightweight offline reader for EPUB, PDF, TXT, and FB2. | — | 181 | Apache-2.0 | `Mob` |
-| [**AniSync**](https://github.com/Marco-9456/AniSync) | Native AniList client for anime and manga tracking with widgets | — | 180 | GPL-3.0 | `Mob` |
+| [**Areada**](https://github.com/iTsMe-Zen/Areada) | A lightweight offline reader for EPUB, PDF, TXT, and FB2. | — | 182 | Apache-2.0 | `Mob` |
 | [**Easy Xkcd**](https://github.com/tom-anders/Easy_xkcd) | Easy xkcd is an Open Source reader for xkcd | — | 175 | Apache-2.0 | `Mob` |
-| [**Quotes.app**](https://github.com/shalenMathew/Quotes-app) | A minimalistic quotes app | — | 150 | MIT | `Mob` |
+| [**Quotes.app**](https://github.com/shalenMathew/Quotes-app) | A minimalistic quotes app | — | 151 | MIT | `Mob` |
 | [**Zandy**](https://github.com/avram/zandy) | Library assistance | — | 149 | AGPL-3.0 | `Mob` |
+| [**Tome**](https://github.com/bndct-devops/tome) | Ebook and manga library server with web reader, OPDS and metadata fetching. A KOReader plugin records every reading session and syncs positions both ways, powering streaks, pace, heatmaps and per-book stats. | — | 145 | AGPL-3.0 | `SH` |
+| [**Logical Defense**](https://github.com/LukeStonehm/LogicalDefence) | Encyclopedia of logical fallacies | — | 140 | GPL-2.0 | `Mob` |
 | [**MuPDF mini**](https://github.com/ArtifexSoftware/mupdf-android-viewer-mini) | Minimalist viewer for PDF, XPS, CBZ, unprotected EPUB, and FB2 documents | — | 140 | AGPL-3.0 | `Mob` |
-| [**Logical Defense**](https://github.com/LukeStonehm/LogicalDefence) | Encyclopedia of logical fallacies | — | 139 | GPL-2.0 | `Mob` |
-| [**Tome**](https://github.com/bndct-devops/tome) | Ebook and manga library server with web reader, OPDS and metadata fetching. A KOReader plugin records every reading session and syncs positions both ways, powering streaks, pace, heatmaps and per-book stats. | — | 139 | AGPL-3.0 | `SH` |
-| [**Chaka Book Reader**](https://github.com/elementdavv/chaka) | Committed to improving reading experience | — | 135 | AGPL-3.0 | `Mob` |
+| [**Chaka Book Reader**](https://github.com/elementdavv/chaka) | Committed to improving reading experience | — | 136 | AGPL-3.0 | `Mob` |
 | [**Elfeed Mobile**](https://github.com/areina/elfeed-cljsrn) | Mobile client for Elfeed, an extensible web feed reader for Emacs | — | 116 | Apache-2.0 | `Mob` |
 | [**Markdown Widget**](https://github.com/Tiim/Android-Markdown-Widget) | Display markdown files as widgets on the home screen | — | 114 | GPL-3.0 | `Mob` |
+| [**Markdown Reader - PilcrowMD**](https://github.com/pilcrowmd/pilcrow) | Read & edit Markdown beautifully. No ads, no account, open source. | — | 110 | GPL-3.0 | `Mob` |
 | [**Lentil Translate**](https://github.com/yaxarat/lingvaandroid) | Privacy focused open source translator. | — | 109 | AGPL-3.0 | `Mob` |
+| [**CO3**](https://github.com/tbvns/CO3) | Feature riche, open source, AO3 mobile client | — | 105 | GPL-3.0 | `Mob` |
 | [**Noor-Ul-Huda نور الهدى**](https://github.com/mirfatif/NoorUlHuda) | A simple, open source Quran reader app with extras, completely free forever | — | 105 | AGPL-3.0 | `Mob` |
-| [**CO3**](https://github.com/tbvns/CO3) | Feature riche, open source, AO3 mobile client | — | 103 | GPL-3.0 | `Mob` |
-| [**Kaori**](https://github.com/riyaniii/Kaori) | Discover and read comics | — | 102 | GPL-3.0 | `D` |
+| [**Kaori**](https://github.com/riyaniii/Kaori) | Discover and read comics | — | 104 | GPL-3.0 | `D` |
 | [**Quote Unquote**](https://github.com/jameshnsears/QuoteUnquote) | A Quotations / Affirmations App Widget | — | 100 | Apache-2.0 | `Mob` |
-| [**Markdown Reader - PilcrowMD**](https://github.com/pilcrowmd/pilcrow) | Read & edit Markdown beautifully. No ads, no account, open source. | — | 98 | GPL-3.0 | `Mob` |
-| [**Storii - audiobookshelf client**](https://github.com/likhithpraveenk/storii) | Audiobookshelf client with downloads, accurate playback sync, and Android Auto | — | 98 | GPL-3.0 | `Mob` |
-| [**Bhagavad Gita**](https://github.com/WirelessAlien/BhagavadGitaApp) | A Simple Android App for Bhagavad Gita | — | 88 | GPL-3.0 | `Mob` |
-| [**素扉**](https://github.com/wceng/SuFei) | Minimalist and immersive Chinese traditional poetry reader | — | 84 | MIT | `Mob` |
+| [**Storii - audiobookshelf client**](https://github.com/likhithpraveenk/storii) | Audiobookshelf client with downloads, accurate playback sync, and Android Auto | — | 100 | GPL-3.0 | `Mob` |
+| [**Bhagavad Gita**](https://github.com/WirelessAlien/BhagavadGitaApp) | A Simple Android App for Bhagavad Gita | — | 89 | GPL-3.0 | `Mob` |
+| [**Omnitext**](https://github.com/hikashop-nicolas/omnitext) | Private, offline editor for text, code, PDF, Word, spreadsheets and more. | — | 89 | MIT | `Mob` |
+| [**素扉**](https://github.com/wceng/SuFei) | Minimalist and immersive Chinese traditional poetry reader | — | 85 | MIT | `Mob` |
 | [**ArchWiki Viewer**](https://github.com/kevinhinterlong/archwiki-viewer) | View Arch Linux Wiki articles | — | 82 | Apache-2.0 | `Mob` |
-| [**OpenBible**](https://github.com/SchweGELBin/OpenBible2) | OpenBible provides the Bible with as little distractions as possible | — | 80 | Apache-2.0 | `Mob` |
-| [**Omnitext**](https://github.com/hikashop-nicolas/omnitext) | Private, offline editor for text, code, PDF, Word, spreadsheets and more. | — | 78 | MIT | `Mob` |
-| [**Khushu**](https://github.com/greykaizen/khushu) | Private Muslim app for prayer, tasbih, study, and gentle reminders | — | 75 | GPL-3.0 | `Mob` |
-| [**MarkReader - Markdown Reader**](https://github.com/usamaiqb/mark-reader) | Offline Markdown reader & editor for .md notes and code, with math and diagrams | — | 74 | GPL-3.0 | `Mob` |
+| [**OpenBible**](https://github.com/SchweGELBin/OpenBible2) | OpenBible provides the Bible with as little distractions as possible | — | 81 | Apache-2.0 | `Mob` |
+| [**MarkReader - Document Reader**](https://github.com/usamaiqb/mark-reader) | Document reader for Markdown, code and text files. Offline, with an editor. | — | 77 | GPL-3.0 | `Mob` |
+| [**Brevier**](https://github.com/gurov/brevier) | A reading browser: the web without JavaScript, set in your own type | — | 76 | Apache-2.0 | `Mob` |
+| [**Khushu**](https://github.com/greykaizen/khushu) | Private Muslim app for prayer, tasbih, study, and gentle reminders | — | 74 | GPL-3.0 | `Mob` |
+| [**NClientV3**](https://github.com/yosefario-dev/NClientV3) | A configurable manga client for Android. Fork of NClientV2. | — | 74 | Apache-2.0 | `Mob` |
 | [**Aggregator**](https://github.com/tughi/aggregator-android) | Simple and flexible feed reader | — | 72 | GPL-3.0 | `Mob` |
-| [**Brevier**](https://github.com/gurov/brevier) | A reading browser: the web without JavaScript, set in your own type | — | 71 | Apache-2.0 | `Mob` |
-| [**NClientV3**](https://github.com/yosefario-dev/NClientV3) | A configurable manga client for Android. Fork of NClientV2. | — | 71 | Apache-2.0 | `Mob` |
-| [**ArXiv eXplorer - Mobile App for arXiv.org**](https://github.com/GarrettBeatty/arXiv-eXplorer) | Browse, search, and download arXiv articles with arXiv eXplorer! | — | 69 | MIT | `Mob` |
+| [**ArXiv eXplorer - Mobile App for arXiv.org**](https://github.com/GarrettBeatty/arXiv-eXplorer) | Browse, search, and download arXiv articles with arXiv eXplorer! | — | 70 | MIT | `Mob` |
 | [**EQuran**](https://github.com/ya27hw/equran_app) | Read, listen, choose from 5 reciters, and track your Quran journey. | — | 69 | MIT | `Mob` |
 | [**JS-Dict**](https://github.com/petlyh/JS-Dict) | Japanese-English dictionary app powered by Jisho.org. | — | 69 | GPL-3.0 | `Mob` |
-| [**Bindery**](https://github.com/jarynclouatre/bindery) | Folder-watching converter for e-books and comics. EPUB to Kobo KEPUB via kepubify, CBZ/CBR/PDF via Kindle Comic Converter, with per-device profiles, ComicInfo.xml naming, chapter-to-volume bundling and a web UI. | — | 67 | MIT | `SH` |
+| [**Bindery**](https://github.com/jarynclouatre/bindery) | Folder-watching converter for e-books and comics. EPUB to Kobo KEPUB via kepubify, CBZ/CBR/PDF via Kindle Comic Converter, with per-device profiles, ComicInfo.xml naming, chapter-to-volume bundling and a web UI. | — | 68 | MIT | `SH` |
+| [**EbookConverter**](https://github.com/bilec/econverter) | Android ebook converter — epub, mobi, azw3, docx and more. No Calibre needed. | — | 67 | GPL-3.0 | `Mob` |
 | [**AELF - Bible and day's reading**](https://github.com/HackMyChurch/aelf-dailyreadings) | A simple and discrete daily reading application | — | 66 | MIT | `Mob` |
-| [**EbookConverter**](https://github.com/bilec/econverter) | Android ebook converter — epub, mobi, azw3, docx and more. No Calibre needed. | — | 63 | GPL-3.0 | `Mob` |
 | [**Relatrix**](https://github.com/saad-ibra/gray-matter) | An active knowledge-management and multi-modal note-taking platform. | — | 63 | — | `Mob` |
 | [**Aftergleam - academic papers**](https://github.com/jakobkreft/Aftergleam) | A private reader for new research papers, ranked on your phone. | — | 62 | GPL-3.0 | `Mob` |
 | [**ShelfDroid**](https://github.com/100nandoo/shelfdroid) | Audiobookshelf Android client with playback, downloads, and server management | — | 62 | AGPL-3.0 | `Mob` |
 | [**Manga Reader**](https://github.com/g-fb/mangareader) | Manga Reader for local files | — | 58 | — | `D` |
 | [**Al-Azkar**](https://github.com/muslimpack/Al-Azkar) | Imam Al-Hafiz Yahya bin Sharafah Al-Din Al-Nawawi. | — | 52 | GPL-3.0 | `Mob` |
-| [**Badreads**](https://github.com/fenimore/badreads) | Book tracking for logging books and looking them up at OpenLibrary | — | 49 | GPL-3.0 | `Mob` |
+| [**BookOrbit**](https://github.com/deranjer/bookorbit-android) | Your self-hosted ebook & audiobook library client. | — | 52 | AGPL-3.0 | `Mob` |
+| [**Freedium**](https://github.com/birmehto/Freedium) | Read Medium stories free in a clean reader. No account, no ads. | — | 52 | MIT | `Mob` |
+| [**Badreads**](https://github.com/fenimore/badreads) | Book tracking for logging books and looking them up at OpenLibrary | — | 50 | GPL-3.0 | `Mob` |
+| [**OpenComicVine**](https://github.com/proninyaroslav/OpenComicVine) | Comic Vine client, website on comics | — | 50 | GPL-3.0 | `Mob` |
 | [**Comfort Reader**](https://github.com/mschlauch/comfortreader) | Streams text directly to your eyes | — | 49 | GPL-3.0 | `Mob` |
-| [**OpenComicVine**](https://github.com/proninyaroslav/OpenComicVine) | Comic Vine client, website on comics | — | 49 | GPL-3.0 | `Mob` |
+| [**Openshelf**](https://github.com/Swappppy/Openshelf) | Free, open-source personal library manager and book tracker. | — | 49 | GPL-3.0 | `Mob` |
 | [**Quran Revision Companion**](https://github.com/Waqar144/quran_memorization_helper) | Quran for huffaz with mutashabihat(similar ayats) and mistake marking | — | 49 | MIT | `Mob` |
 | [**SilverDict**](https://github.com/Crissium/SilverDict-mobile) | Android client of the SilverDict dictionary server | — | 49 | GPL-3.0 | `Mob` |
-| [**BookOrbit**](https://github.com/deranjer/bookorbit-android) | Your self-hosted ebook & audiobook library client. | — | 48 | AGPL-3.0 | `Mob` |
-| [**Readwide**](https://github.com/k1717/Readwide) | Local-first reader and file browser | — | 46 | Other | `Mob` |
+| [**Readwide**](https://github.com/k1717/Readwide) | Local-first reader and file browser | — | 47 | Other | `Mob` |
 | [**TaiwanEbookSearcher**](https://github.com/YuanLiou/TaiwanEbookSearch) | EBook search tool mainly for Taiwan | — | 46 | MIT | `Mob` |
 | [**Inkcast**](https://github.com/andrew-malitchuk/inkcast-kmp) | The companion app for Xteink X4 CrossPoint Reader | — | 44 | Apache-2.0 | `Mob` |
-| [**Openshelf**](https://github.com/Swappppy/Openshelf) | Free, open-source personal library manager and book tracker. | — | 44 | GPL-3.0 | `Mob` |
+| [**Wikisource Reader**](https://github.com/cis-india/Wikisource-Reader) | Access public domain and freely licensed works from the Wikisource project. | — | 44 | Apache-2.0 | `Mob` |
 | [**Bible Notify**](https://github.com/BibleNotify/BibleNotify) | Free and open-source, offline daily Bible verse notification app for Android | — | 42 | GPL-3.0 | `Mob` |
-| [**Wikisource Reader**](https://github.com/cis-india/Wikisource-Reader) | Access public domain and freely licensed works from the Wikisource project. | — | 41 | Apache-2.0 | `Mob` |
+| [**Lyrics Grabbr**](https://github.com/illusionman1212/lyrics-grabbr) | Lyrics grabbr provides lyrics for the currently playing song | — | 39 | GPL-3.0 | `Mob` |
 | [**Stoic Reading**](https://github.com/zikalify/StoicReading) | Consolidation of Stoic texts | — | 39 | GPL-3.0 | `Mob` |
-| [**Lyrics Grabbr**](https://github.com/illusionman1212/lyrics-grabbr) | Lyrics grabbr provides lyrics for the currently playing song | — | 38 | GPL-3.0 | `Mob` |
 | [**PReVo**](https://github.com/bpeel/prevo) | Esperanto dictionary | — | 38 | GPL-2.0 | `Mob` |
 | [**VoicePlus – Audiobook Player**](https://github.com/M1sterMo/VoicePlus) | Play local audiobooks with a smart sleep timer and listening stats. | — | 38 | GPL-3.0 | `Mob` |
 | [**Anecdote**](https://github.com/HugoGresse/Anecdote) | Read your latest quote and feed in a lite app | — | 37 | Apache-2.0 | `Mob` |
 | [**OpenBooksDownloader**](https://github.com/NimaKhajehpour/OpenBooksDownloader) | This is an app that uses dbooks.org api to download open published books. | — | 37 | MIT | `Mob` |
 | [**Flabr**](https://github.com/iska9der/flabr) | Client for habr.com | — | 36 | MIT | `Mob` |
+| [**Word Hunter Pocket**](https://github.com/Ironship/WordHunter) | Read texts, save vocabulary, and review words with spaced repetition | — | 36 | AGPL-3.0 | `Mob` |
 | [**Cosmic Comics**](https://github.com/Nytuo/CosmicComics) | Read Comics, Manga and Ebooks the easy way | — | 35 | GPL-3.0 | `D` |
 | [**Manglish**](https://github.com/subins2000/manglish) | Convert malayalam text to manglish | — | 35 | GPL-3.0 | `Mob` |
-| [**Quire**](https://github.com/vitofico/quinio) | Self-hosted EPUB reader for calibre-web. No telemetry, no cloud, your data. | — | 35 | Apache-2.0 | `Mob` |
+| [**Quinio**](https://github.com/vitofico/quinio) | Offline EPUB reader with OPDS catalogs and optional self-hosted sync. | — | 35 | Apache-2.0 | `Mob` |
 | [**QDict**](https://github.com/marmistrz/QDict) | A dictionary application for dictionaries in StarDict format. | — | 34 | — | `Mob` |
 | [**Scrolex**](https://github.com/molecule-man/scrolex) | Read PDFs and ebooks horizontally | — | 34 | AGPL-3.0 | `D` |
-| [**Word Hunter Pocket**](https://github.com/Ironship/WordHunter) | Read texts, save vocabulary, and review words with spaced repetition | — | 34 | AGPL-3.0 | `Mob` |
-| [**Archiv**](https://github.com/armanmaurya/archiv) | Smart document scanner with tagging and fast search. | — | 32 | GPL-3.0 | `Mob` |
+| [**Archiv**](https://github.com/armanmaurya/archiv) | Smart document scanner with tagging and fast search. | — | 33 | GPL-3.0 | `Mob` |
+| [**Shelf**](https://github.com/tn3w/Shelf) | Private book app: find, track and read books, fully offline. | — | 32 | MIT | `Mob` |
 | [**MyMangaDB**](https://github.com/FabianRolfMatthiasNoll/MyMangaDB) | Manga collection manager with automatic metadata, MyAnimeList import and detailed collection statistics. | — | 31 | GPL-3.0 | `SH` |
 | [**Toadua**](https://github.com/toaq/toadua-android) | The collaborative Toaq dictionary | — | 31 | MIT | `Mob` |
+| [**Stutter**](https://github.com/jamestomasino/stutter-android) | Speed-reading app that shows one word at a time with adjustable timing | — | 30 | GPL-3.0 | `Mob` |
 | [**Fujiten**](https://github.com/odrevet/fujiten) | Japanese dictionary made with Flutter | — | 29 | — | `Mob` |
-| [**Stutter**](https://github.com/jamestomasino/stutter-android) | Speed-reading app that shows one word at a time with adjustable timing | — | 29 | GPL-3.0 | `Mob` |
 | [**Sumatora**](https://github.com/HappyPeng2x/SumatoraDictionary) | Offline Japanese dictionary | — | 27 | GPL-3.0 | `Mob` |
-| [**Shelf**](https://github.com/tn3w/Shelf) | Private book app: find, track and read books, fully offline. | — | 26 | MIT | `Mob` |
 | [**Based Cooking**](https://github.com/Binabh/based-cooking-app) | Simple, ad free, open source recipe app. | — | 24 | CC0-1.0 | `Mob` |
 | [**Democracy Droid**](https://github.com/fenimore/DemocracyDroid) | Watch "Democracy Now The war and peace report" | — | 24 | GPL-3.0 | `Mob` |
 | [**Bookaccio Book Tracker**](https://github.com/bugsdev2/bookaccio) | Your Personal Book Tracker | — | 23 | GPL-3.0 | `Mob` |
 | [**LMd - Le Monde diplomatique DE**](https://github.com/die-tageszeitung/taz-neo) | Reader for the german version of "Le Monde diplomatique". | — | 23 | AGPL-3.0 | `Mob` |
+| [**ReadBear**](https://github.com/Tulis12/ReadBear) | A cute&chill CBZ, PDF, EPUB reader that's ridiculously configurable! | — | 23 | MIT | `Mob` |
 | [**Baby Books**](https://github.com/babydots/babybook) | Make your own picture books using images and words from Wikipedia | — | 22 | GPL-3.0 | `Mob` |
 | [**Comic Sticks**](https://github.com/rkoesters/xkcd-gtk) | Read xkcd: a webcomic of romance, sarcasm, math, and language | — | 22 | GPL-3.0 | `D` |
-| [**ReadBear**](https://github.com/Tulis12/ReadBear) | A cute&chill CBZ, PDF, EPUB reader that's ridiculously configurable! | — | 22 | MIT | `Mob` |
-| [**Lector**](https://github.com/QuantEmber/lector) | Text to speech (TTS) reader for TXT, PDF & EPUB: free, private, offline | — | 20 | GPL-3.0 | `Mob` |
+| [**Lector**](https://github.com/QuantEmber/lector) | Text to speech (TTS) reader for TXT, PDF & EPUB: free, private, offline | — | 22 | GPL-3.0 | `Mob` |
 | [**Tagdrop**](https://github.com/mofosyne/tagdrop) | Decode data URIs in QR codes | — | 20 | GPL-3.0 | `Mob` |
-| [**Egyptian Writer**](https://github.com/ThothDroid/Egyptian_Writer) | View, write and export ancient Egyptian texts. | — | 18 | GPL-3.0 | `Mob` |
+| [**Egyptian Writer**](https://github.com/ThothDroid/Egyptian_Writer) | View, write and export ancient Egyptian texts. | — | 19 | GPL-3.0 | `Mob` |
 | [**RZR**](https://github.com/bilalsul/rzr) | Beautifully made mobile code and markdown reader. | — | 18 | GPL-3.0 | `Mob` |
+| [**Jotdown**](https://github.com/walterfr/jotdown-android) | Offline PDF reader with OCR and academic annotations. | — | 17 | GPL-3.0 | `Mob` |
 | [**WikiAnime**](https://github.com/NimaKhajehpour/WikiAnime) | Wiki Anime is an application that gives you details about your favorite anime. | — | 17 | MIT | `Mob` |
 | [**DPC**](https://github.com/jakubslaby09/dpc) | Digital pedigree and chronicle | — | 16 | GPL-3.0 | `Mob` |
 | [**FreeView**](https://github.com/roufsyed/FreeView) | Read Medium articles for free through your choice of reader service | — | 16 | MIT | `Mob` |
-| [**Jotdown**](https://github.com/walterfr/jotdown-android) | Offline PDF reader with OCR and academic annotations. | — | 16 | GPL-3.0 | `Mob` |
 | [**JQuarks viewer**](https://github.com/iotY/android_packages_apps_Jelly) | LineageOS Jelly browser +adsBlocker +random_UserAgent +offline_.mht +... | — | 16 | Apache-2.0 | `Mob` |
-| [**Karasu**](https://github.com/Suzora/Karasu) | Anime and manga tracker for AniList | — | 15 | AGPL-3.0 | `Mob` |
+| [**Karasu**](https://github.com/Suzora/Karasu) | Anime and manga tracker for AniList | — | 16 | AGPL-3.0 | `Mob` |
 | [**Offline Cook Book**](https://github.com/benarmstead/OfflineCookBook) | Cooking app with simple minimalist recipes which does not require an internet co | — | 15 | GPL-3.0 | `Mob` |
 | [**Bibleside**](https://github.com/bibleside/bibleside) | Offline Bible app featuring the OET (Open English Translation) | — | 14 | GPL-3.0 | `Mob` |
 | [**Java OOP Quiz**](https://github.com/AliAkrem/oopquiz) | Tests Your knowledge of Java Object-Oriented Programming. | — | 12 | GPL-3.0 | `Mob` |
 | [**Bible Verse App**](https://github.com/joshuabeny1999/BibleVerseApp) | Daily Bible verses from YouVersion with verse images, widgets & notifications | — | 11 | GPL-3.0 | `Mob` |
 | [**Clio Audiobook Player**](https://github.com/mryx007/clio-audiobook-player) | Clean, modern audiobook player for Android focused on privacy and simplicity. | — | 11 | GPL-3.0 | `Mob` |
 | [**JMdict droid**](https://github.com/benoitryder/jmdict-droid) | A Japanese to English dictionary, based on JMdict. | — | 10 | GPL-3.0 | `Mob` |
+| [**Praktika Vortaro**](https://github.com/djuretic/praktika-vortaro) | Offline Esperanto dictionary | — | 10 | GPL-3.0 | `Mob` |
 | [**BookStash**](https://github.com/eirthae/bookstash) | A private, offline-first reader and library for web fiction and books. | — | 9 | GPL-3.0 | `Mob` |
 | [**GitaVani - Bhagavad Gita**](https://github.com/nikhilsi/gitavani) | Ad-free Bhagavad Gita reader with Sanskrit audio, translations & commentaries | — | 9 | MIT | `Mob` |
-| [**Praktika Vortaro**](https://github.com/djuretic/praktika-vortaro) | Offline Esperanto dictionary | — | 9 | GPL-3.0 | `Mob` |
 | [**Thirukkural Daily Widget**](https://github.com/Abez-B/thirukkural-daily-widget-) | A beautiful, minimal daily Thirukkural flashcard widget. | — | 9 | MIT | `Mob` |
 | [**Bhagavad Gita**](https://github.com/niccokunzmann/bhagavad-gita-android) | Ein spirituelles Buch über die Beziehung von Mensch, Gott und der Ewigkeit | — | 8 | GPL-3.0 | `Mob` |
 | [**Bona vortaro**](https://github.com/kotchwane/bona-vortaro) | Esperanto dictionary, with the whole Reta Vortaro, offline | — | 8 | GPL-2.0 | `Mob` |
 | [**Traductor Softcatalà**](https://github.com/Softcatala/TraductorSoftcatalaAndroid) | Softcatalà's Catalan to Spanish/English/French/Portuguese translator | — | 8 | — | `Mob` |
-| [**YtReader**](https://github.com/deedeedev/YtReader) | Read YouTube subtitles with AI-powered text cleaning | — | 7 | GPL-3.0 | `Mob` |
+| [**Waqfah - Quran before apps**](https://github.com/ShrekBytes/waqfah) | Read a Quranic ayah before the apps you choose to open | — | 8 | AGPL-3.0 | `Mob` |
+| [**YtReader**](https://github.com/deedeedev/YtReader) | Read YouTube subtitles with AI-powered text cleaning | — | 8 | GPL-3.0 | `Mob` |
+| [**Aradia: LibriVox listener**](https://github.com/JaredTweed/aradia) | Find, stream, and download free public-domain audiobooks. | — | 6 | MIT | `Mob` |
 | [**Oxu**](https://github.com/Prestgg1/oxu) | Read books, documents and web pages, and translate any text you select | — | 6 | GPL-3.0 | `Mob` |
 | [**The Italian Said**](https://github.com/francescosoave/TIS_android) | Italian proverbs in English | — | 6 | GPL-3.0 | `Mob` |
 | [**Valentin's PowerTools #023 - MemorizeYourClassics**](https://github.com/v4lpt/MYC) | Memorize poems, songs, etc. with this nice poem viewer. | — | 6 | GPL-3.0 | `Mob` |
-| [**Waqfah - Quran before apps**](https://github.com/ShrekBytes/waqfah) | Read a Quranic ayah before the apps you choose to open | — | 6 | AGPL-3.0 | `Mob` |
-| [**Aradia: LibriVox listener**](https://github.com/JaredTweed/aradia) | Find, stream, and download free public-domain audiobooks. | — | 5 | MIT | `Mob` |
 | [**Bibledit**](https://github.com/bibledit/android) | Enables translation teams to edit Scripture on any device | — | 4 | — | `Mob` |
 | [**EVB Folder Player**](https://github.com/evb0110/evb-folder-player) | Offline audiobooks from your folders, with saved progress and large controls | — | 4 | MIT | `Mob` |
 | [**Marxist Reader**](https://github.com/dhilipmpms/MarxistReader) | Offline-first Android reader for Marxist articles, publications, and e-books. | — | 4 | Other | `Mob` |
@@ -210,6 +211,7 @@
 | [**SubRead**](https://github.com/equwal/subread-android) | Line an audiobook up with its ebook: subtitles and video, made on your device. | — | 2 | AGPL-3.0 | `Mob` |
 | [**StudyBible**](https://github.com/20genesis14-sys/StudyBible) | Bible study with cross-references and Strong's — fully offline | — | 1 | Apache-2.0 | `Mob` |
 | [**Arianna**](https://invent.kde.org/graphics/arianna) | EBook reader | — | — | — | `D` |
+| [**Arkitekturo – Viollet-le-Duc**](https://github.com/kotchwane/Arkitekturo) | Medieval architecture with Viollet-le-Duc: his words and drawings, offline | — | 0 | GPL-3.0 | `Mob` |
 | [**Audav**](https://codeberg.org/mm-dev/audav) | A cross-platform player for audiobooks stored on NextCloud/WebDAV. | — | — | — | `Mob` |
 | [**Bibel-Kapitel-Losung**](https://gitlab.com/y1273/bibelkapitellosung) | Draws randomly a bible chapter by touching a button | — | — | — | `Mob` |
 | [**Boky Fivavahana Anglikana**](https://github.com/ulightm111/boky-fivavahana-ion) | Madagascar's Anglican common prayer book app | — | 0 | GPL-3.0 | `Mob` |
@@ -242,7 +244,7 @@
 | [**RaagaDB**](https://gitlab.com/psuresh/raagadb) | RaagaDB app is meant to be comprehensive database for Carnatic Raagas | — | — | — | `Mob` |
 | [**Senreta Vortaro**](https://codeberg.org/boxedtoast/vortaro) | Simple, offline English-Esperanto dictionary | — | — | — | `Mob` |
 | [**Shosetsu**](https://gitlab.com/shosetsuorg/shosetsu) | The extendable novel reader for Android. | — | — | — | `Mob` |
-| [**Sobuu**](https://gitlab.com/sobuu/sobuu) | Track books reading and organise your readings | — | — | — | `Mob` |
+| [**Sobuu**](https://gitlab.com/sobuu/sobuu) | Open-source book tracker: reading statistics, shelves and progress | — | — | — | `Mob` |
 | [**The Life**](https://gitlab.com/hotlittlewhitedog/BibleTheLife) | Bible multi languages, free, offline, no advertising. | — | — | — | `Mob` |
 | [**The Light**](https://gitlab.com/hotlittlewhitedog/BibleMultiTheLight) | Bible multi languages, free, offline, no advertising. | — | — | — | `Mob` |
 | [**TKCompanionApp**](https://codeberg.org/marcoXbresciani/TKCompanionApp) | A short and small helper for Toyota Kata practitioners | — | — | — | `Mob` |

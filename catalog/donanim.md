@@ -6,8 +6,8 @@
 
 | Name | What it does | Instead of | Stars | License | Type |
 |---|---|---|--:|---|---|
-| [**LibrePods**](https://github.com/librepods-org/librepods) ★ | AirPods noise control, ear detection and battery on Android and Linux. | AirPods (Apple-only features) | 31.2k | GPL-3.0 | `Mob` `D` `RE` |
-| [**G-Helper**](https://github.com/seerge/g-helper) ★ | Lightweight control for ASUS laptops: power modes, fans, GPU, RGB (Windows). | ASUS Armoury Crate | 16.4k | GPL-3.0 | `D` `RE` |
+| [**LibrePods**](https://github.com/librepods-org/librepods) ★ | AirPods noise control, ear detection and battery on Android and Linux. | AirPods (Apple-only features) | 31.3k | GPL-3.0 | `Mob` `D` `RE` |
+| [**G-Helper**](https://github.com/seerge/g-helper) ★ | Lightweight control for ASUS laptops: power modes, fans, GPU, RGB (Windows). | ASUS Armoury Crate | 16.5k | GPL-3.0 | `D` `RE` |
 | [**mac-precision-touchpad**](https://github.com/imbushuo/mac-precision-touchpad) ★ | Windows Precision Touchpad driver for Apple trackpads. | Apple Magic Trackpad (Boot Camp driver) | 10.5k | Other | `D` `RE` |
 | [**Valetudo**](https://github.com/Hypfer/Valetudo) ★ | Cloud-free local control for robot vacuums. | Xiaomi Home, Roborock, Dreame cloud apps | 10.1k | Apache-2.0 | `SH` `W` `RE` |
 | [**Solaar**](https://github.com/pwr-Solaar/Solaar) ★ | Pairing, battery and settings for Logitech Unifying/Bolt devices. | Logitech G Hub, Logitech Options+ | 9.6k | GPL-2.0 | `D` `RE` |
@@ -26,7 +26,7 @@
 | [**diyHue**](https://github.com/diyhue/diyHue) ★ | Emulates a Hue Bridge to control lights from many brands locally. | Philips Hue Bridge | 1.8k | Other | `SH` `RE` |
 | [**Polychromatic**](https://github.com/polychromatic/polychromatic) ★ | Graphical front end for OpenRazer: lighting and effects. | Razer Synapse | 1.3k | GPL-3.0 | `D` `RE` |
 | [**StreamController**](https://github.com/StreamController/StreamController) ★ | Stream Deck app for Linux with plugins. | Elgato Stream Deck software | 1.2k | GPL-3.0 | `D` `RE` |
-| [**msi-ec**](https://github.com/MControlSuite/msi-ec) ★ | Kernel module exposing MSI laptop fan, battery and shift modes. | MSI Center, Dragon Center | 517 | GPL-2.0 | `CLI` `RE` |
+| [**msi-ec**](https://github.com/MControlSuite/msi-ec) ★ | Kernel module exposing MSI laptop fan, battery and shift modes. | MSI Center, Dragon Center | 519 | GPL-2.0 | `CLI` `RE` |
 | [**asusctl**](https://gitlab.com/asus-linux/asusctl) ★ | Fan curves, power profiles, keyboard lighting for ASUS laptops on Linux. | ASUS Armoury Crate (Linux) | — | — | `D` `CLI` `RE` |
 | [**Gadgetbridge**](https://codeberg.org/Freeyourgadget/Gadgetbridge) ★ | Use smartwatches and fitness bands without the vendor cloud app. | Mi Fitness, Zepp, Huawei Health, Garmin Connect | — | — | `Mob` `RE` |
 | [**Mesa (NVK, Nouveau)**](https://gitlab.freedesktop.org/mesa/mesa) ★ | Open Vulkan and OpenGL drivers, including NVK for NVIDIA GPUs. | NVIDIA proprietary driver (Linux) | — | — | `D` `RE` |
