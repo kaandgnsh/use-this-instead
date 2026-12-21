@@ -2,7 +2,7 @@
 
 [← Full catalog](README.md) · [README](../README.md) · [Searchable site](https://kaandgnsh.github.io/use-this-instead/?k=yerel)
 
-52 entries, sorted by GitHub stars.
+53 entries, sorted by GitHub stars.
 
 | Name | What it does | Instead of | Stars | License | Type |
 |---|---|---|--:|---|---|
@@ -14,21 +14,21 @@
 | [**Poedit**](https://github.com/vslavik/poedit) | Simple translation editor | — | 2.1k | MIT | `D` |
 | [**Translate You**](https://github.com/you-apps/TranslateYou) | Privacy focused translator app built with MD3 | — | 1.6k | GPL-3.0 | `Mob` |
 | [**fanyi**](https://github.com/afc163/fanyi) | Chinese and English translate tool in your command-line | — | 1.6k | MIT | `CLI` |
-| [**sse2neon**](https://github.com/DLTcollab/sse2neon) | Translator from Intel SSE intrinsics to Arm/Aarch64 NEON implementation | — | 1.5k | MIT | `CLI` |
+| [**sse2neon**](https://github.com/DLTcollab/sse2neon) | Translator from Intel SSE intrinsics to Arm/Aarch64 NEON implementation | — | 1.6k | MIT | `CLI` |
 | [**Accent**](https://github.com/mirego/accent) | Developer-oriented translation tool. | — | 1.5k | BSD-3-Clause | `SH` |
 | [**bartycrouch**](https://github.com/FlineDev/BartyCrouch) | Incrementally update/translate your Strings files | — | 1.4k | MIT | `CLI` |
-| [**butane**](https://github.com/coreos/ignition) | Translates human-readable Butane Configs into machine-readable Ignition Configs | — | 997 | Apache-2.0 | `CLI` |
+| [**butane**](https://github.com/coreos/ignition) | Translates human-readable Butane Configs into machine-readable Ignition Configs | — | 1k | Apache-2.0 | `CLI` |
 | [**Dialect**](https://github.com/dialect-app/dialect) | Translate between languages | — | 684 | GPL-3.0 | `D` |
 | [**define**](https://github.com/Rican7/define) | Command-line dictionary (thesaurus) app, with access to multiple sources | — | 384 | MIT | `CLI` |
 | [**babelfish**](https://github.com/bouk/babelfish) | Translate bash scripts to fish | — | 262 | MIT | `CLI` |
 | [**Kakugo**](https://github.com/blastrock/kakugo) | Learn Japanese with Kakugo | — | 210 | GPL-3.0 | `Mob` |
 | [**po4a**](https://github.com/mquinson/po4a) | Documentation translation maintenance tool | — | 152 | GPL-2.0 | `CLI` |
-| [**Jiten Japanese Dictionary**](https://github.com/obfusk/jiten) | Japanese dictionary based on jmdict/kanjidic (offline version) | — | 136 | AGPL-3.0 | `Mob` |
+| [**Jiten Japanese Dictionary**](https://github.com/obfusk/jiten) | Japanese dictionary based on jmdict/kanjidic (offline version) | — | 137 | AGPL-3.0 | `Mob` |
 | [**Poet Assistant**](https://github.com/caarmen/poet-assistant) | Dictionary and TTS tools for editing poems | — | 110 | Other | `Mob` |
 | [**Localess**](https://github.com/Lessify/localess) | Powerful translation management and content management system. Manage and translate your website or app content into multiple languages, using AI to translate faster. | — | 75 | MIT | `SH` |
+| [**WuDict: Offline MDX Dictionary**](https://github.com/wuweidict/wudict) | Offline dictionaries: MDict, StarDict, DSL, ZIM, Slob. Works in e-book readers | — | 69 | GPL-3.0 | `Mob` |
 | [**Words.hk 粵典**](https://github.com/AlienKevin/wordshk_app) | A Cantonese Dictionary for Everyone | — | 65 | MIT | `Mob` |
-| [**WuDict: Offline MDX Dictionary**](https://github.com/wuweidict/wudict) | Offline dictionaries: MDict, StarDict, DSL, ZIM, Slob. Works in e-book readers | — | 58 | GPL-3.0 | `Mob` |
-| [**Cantonese Keyboard - Jyutping**](https://github.com/yuetyam/jyutping-android) | Easy-to-use Cantonese input method with pronunciation lookup and dictionary. | — | 50 | CC0-1.0 | `Mob` |
+| [**Cantonese Keyboard - Jyutping**](https://github.com/yuetyam/jyutping-android) | Easy-to-use Cantonese input method with pronunciation lookup and dictionary. | — | 51 | CC0-1.0 | `Mob` |
 | [**DeepQt**](https://github.com/VoxelCubes/DeepQt) | Harness the power of the DeepL API with this friendly user interface | — | 49 | GPL-3.0 | `D` |
 | [**skktools**](https://github.com/skk-dev/skktools) | SKK dictionary maintenance tools | — | 49 | GPL-2.0 | `CLI` |
 | [**Fun With Kanji**](https://github.com/krille-chan/fun-with-kanji) | Simple app to learn Hiragana, Katakana and Kanji. | — | 48 | MPL-2.0 | `Mob` |
@@ -47,6 +47,7 @@
 | [**Glosdalen**](https://github.com/daniel-freiermuth/glosdalen) | Vocabulary lookup with direct Anki card creation | — | 8 | GPL-3.0 | `Mob` |
 | [**Diconfinement**](https://github.com/Flinou/Dico) | French dictionary. | — | 7 | GPL-3.0 | `Mob` |
 | [**Kords**](https://github.com/vipe1375/Kords) | A ukulele chords dictionary and songbook. | — | 7 | GPL-3.0 | `Mob` |
+| [**OmniMorse**](https://github.com/RogerioDoCarmo/morse_app) | Encode. Decode. Learn. Morse by sound, light, screen or vibration. | — | 7 | MIT | `Mob` |
 | [**Nheengaré**](https://github.com/simbiose/nheengare) | A dictionary of nheengatu | — | 5 | GPL-3.0 | `Mob` |
 | [**Galnet Dictionary**](https://github.com/xavier-gz/digalnet) | Multilingual dictionary with translations and synonyms for 10 languages | — | 4 | GPL-3.0 | `Mob` |
 | [**Jiten Japanese Dictionary [Online]**](https://github.com/obfusk/jiten-webview) | Japanese dictionary based on jmdict/kanjidic (online version) | — | 3 | GPL-3.0 | `Mob` |

@@ -2,26 +2,26 @@
 
 [← Full catalog](README.md) · [README](../README.md) · [Searchable site](https://kaandgnsh.github.io/use-this-instead/?k=oyun)
 
-186 entries, sorted by GitHub stars.
+188 entries, sorted by GitHub stars.
 
 | Name | What it does | Instead of | Stars | License | Type |
 |---|---|---|--:|---|---|
-| [**Godot**](https://github.com/godotengine/godot) ★ | 2D and 3D game engine; MIT, no royalties. | Unity, Unreal Engine | 122.1k | MIT | `D` |
-| [**Bevy**](https://github.com/bevyengine/bevy) ★ | Data-driven (ECS) game engine in Rust. | Unity | 50.4k | Apache-2.0 | `CLI` |
-| [**GDevelop**](https://github.com/4ian/GDevelop) ★ | No-code, event-based game development. | GameMaker, Construct | 30k | Other | `D` `W` |
-| [**RPCS3**](https://github.com/RPCS3/rpcs3) ★ | PlayStation 3 emulator. | PlayStation 3 hardware | 20.6k | GPL-2.0 | `D` `RE` |
+| [**Godot**](https://github.com/godotengine/godot) ★ | 2D and 3D game engine; MIT, no royalties. | Unity, Unreal Engine | 122.6k | MIT | `D` |
+| [**Bevy**](https://github.com/bevyengine/bevy) ★ | Data-driven (ECS) game engine in Rust. | Unity | 50.7k | Apache-2.0 | `CLI` |
+| [**GDevelop**](https://github.com/4ian/GDevelop) ★ | No-code, event-based game development. | GameMaker, Construct | 30.3k | Other | `D` `W` |
+| [**RPCS3**](https://github.com/RPCS3/rpcs3) ★ | PlayStation 3 emulator. | PlayStation 3 hardware | 20.7k | GPL-2.0 | `D` `RE` |
 | [**Ruffle**](https://github.com/ruffle-rs/ruffle) | Play Flash games & movies | — | 19.1k | Other | `D` |
 | [**OpenRA**](https://github.com/OpenRA/OpenRA) ★ | Modernized reimplementation of classic Westwood RTS games. | Command & Conquer, Red Alert, Dune 2000 | 18k | GPL-3.0 | `D` `RE` |
 | [**OpenRCT2**](https://github.com/OpenRCT2/OpenRCT2) ★ | Reimplementation with multiplayer and modern resolutions; needs the original data. | RollerCoaster Tycoon 2 (original engine) | 16.7k | GPL-3.0 | `D` `RE` |
 | [**PCSX2**](https://github.com/PCSX2/pcsx2) ★ | PlayStation 2 emulator. | PlayStation 2 hardware | 16.3k | GPL-3.0 | `D` `RE` |
 | [**Dolphin**](https://github.com/dolphin-emu/dolphin) ★ | GameCube and Wii emulator with HD rendering. | Nintendo GameCube / Wii hardware | 16k | Other | `D` `Mob` `RE` |
 | [**PPSSPP**](https://github.com/hrydgard/ppsspp) ★ | PSP emulator for desktop and mobile. | PSP hardware | 15.3k | Other | `D` `Mob` `RE` |
-| [**RetroArch**](https://github.com/libretro/RetroArch) ★ | Core-based multi-system emulator frontend. | LaunchBox Premium | 14.8k | GPL-3.0 | `D` `Mob` |
-| [**Playnite**](https://github.com/JosefNemec/Playnite) ★ | All your stores in one library. | GOG Galaxy (Windows) | 14.7k | MIT | `D` |
+| [**RetroArch**](https://github.com/libretro/RetroArch) ★ | Core-based multi-system emulator frontend. | LaunchBox Premium | 14.9k | GPL-3.0 | `D` `Mob` |
+| [**Playnite**](https://github.com/JosefNemec/Playnite) ★ | All your stores in one library. | GOG Galaxy (Windows) | 14.8k | MIT | `D` |
 | [**archi-steam-farm**](https://github.com/JustArchiNET/ArchiSteamFarm) | Application for idling Steam cards from multiple accounts simultaneously | — | 13.9k | Apache-2.0 | `CLI` |
-| [**Tiled**](https://github.com/mapeditor/tiled) ★ | Tile map editor. | Ogmo Pro, Pro Motion | 13.1k | Other | `D` |
-| [**Heroic Games Launcher**](https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher) ★ | Launcher for Epic, GOG and Amazon games. | Epic Games Launcher, GOG Galaxy | 12.9k | GPL-3.0 | `D` |
-| [**Pixelorama**](https://github.com/Orama-Interactive/Pixelorama) ★ | Pixel art editor built with Godot. | Aseprite | 11.4k | MIT | `D` `W` |
+| [**Tiled**](https://github.com/mapeditor/tiled) ★ | Tile map editor. | Ogmo Pro, Pro Motion | 13.2k | Other | `D` |
+| [**Heroic Games Launcher**](https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher) ★ | Launcher for Epic, GOG and Amazon games. | Epic Games Launcher, GOG Galaxy | 13k | GPL-3.0 | `D` |
+| [**Pixelorama**](https://github.com/Orama-Interactive/Pixelorama) ★ | Pixel art editor built with Godot. | Aseprite | 11.5k | MIT | `D` `W` |
 | [**DuckStation**](https://github.com/stenzek/duckstation) | PlayStation Emulator | — | 11.2k | Other | `D` |
 | [**MAME**](https://github.com/mamedev/mame) | MAME is a multi-purpose emulation framework. | — | 10.8k | Other | `CLI` `D` |
 | [**Lutris**](https://github.com/lutris/lutris) ★ | Unified game library for Linux. | GOG Galaxy | 10.5k | GPL-3.0 | `D` |
@@ -33,7 +33,7 @@
 | [**Azahar**](https://github.com/azahar-emu/azahar) | Open-source 3DS emulator project based on Citra. | — | 9k | GPL-3.0 | `D` |
 | [**OpenTTD**](https://github.com/OpenTTD/OpenTTD) ★ | Expanded reimplementation; plays standalone with free graphics sets. | Transport Tycoon Deluxe | 8.6k | Other | `D` `RE` |
 | [**Stride**](https://github.com/stride3d/stride) ★ | 3D game engine and editor in C#. | Unity | 8k | MIT | `D` |
-| [**Moonlight Game Streaming**](https://github.com/moonlight-stream/moonlight-android) | Play games from your PC on Android | — | 7.8k | GPL-3.0 | `Mob` |
+| [**Moonlight Game Streaming**](https://github.com/moonlight-stream/moonlight-android) | Play games from your PC on Android | — | 7.9k | GPL-3.0 | `Mob` |
 | [**MGBA**](https://github.com/mgba-emu/mgba) | Nintendo Game Boy Advance Emulator | — | 7.7k | MPL-2.0 | `D` |
 | [**blink**](https://github.com/jart/blink) | Tiniest x86-64-linux emulator | — | 7.6k | ISC | `CLI` |
 | [**Defold**](https://github.com/defold/defold) ★ | Lightweight, mobile-friendly 2D/3D engine. | Unity (2D), GameMaker | 6.5k | Other | `D` |
@@ -50,7 +50,7 @@
 | [**J2ME Loader**](https://github.com/nikita36078/J2ME-Loader) | A J2ME emulator for Android. | — | 2.8k | Apache-2.0 | `Mob` |
 | [**Flycast**](https://github.com/flyinghead/flycast) | Sega Dreamcast, Naomi and Atomiswave emulator | — | 2.7k | GPL-2.0 | `D` |
 | [**Bsnes**](https://github.com/bsnes-emu/bsnes) | Super Nintendo emulator | — | 2k | Other | `D` |
-| [**BoilR**](https://github.com/PhilipK/BoilR) | Add non-steam games to your steam library | — | 1.9k | Apache-2.0 | `D` |
+| [**BoilR**](https://github.com/PhilipK/BoilR) | Add non-steam games to your steam library | — | 2k | Apache-2.0 | `D` |
 | [**Iaito**](https://github.com/radareorg/iaito) | GUI for radare2 | — | 1.8k | GPL-3.0 | `D` |
 | [**RARS**](https://github.com/TheThirdOne/rars) | RISC-V Assembler and Runtime Simulator | — | 1.7k | Other | `D` |
 | [**fceux**](https://github.com/TASEmulators/fceux) | All-in-one NES/Famicom Emulator | — | 1.6k | GPL-2.0 | `CLI` |
@@ -60,49 +60,50 @@
 | [**RetroDECK**](https://github.com/RetroDECK/RetroDECK) | All-in-one Retro Gaming Platform | — | 1.3k | GPL-3.0 | `D` |
 | [**Rosalie's Mupen GUI**](https://github.com/Rosalie241/RMG) | Play Nintendo 64 games easily | — | 1.2k | GPL-3.0 | `D` |
 | [**bigquery-emulator**](https://github.com/goccy/bigquery-emulator) | Emulate a GCP BigQuery server on your local machine | — | 1.2k | MIT | `CLI` |
-| [**Ymir**](https://github.com/ymir-emu/Ymir) | Sega Saturn Emulator | — | 1.1k | GPL-3.0 | `D` |
+| [**Ymir**](https://github.com/ymir-emu/Ymir) | Sega Saturn Emulator | — | 1.2k | GPL-3.0 | `D` |
 | [**Amiberry**](https://github.com/BlitterStudio/amiberry) | Run classic Amiga software | — | 1k | GPL-3.0 | `D` |
-| [**Nestopia**](https://github.com/0ldsk00l/nestopia) | Nintendo Entertainment System emulator | — | 959 | GPL-2.0 | `D` |
-| [**Smart Card Emulator**](https://github.com/frankmorgner/vsmartcard) | Use your phone as contact-less smart card | — | 899 | — | `Mob` |
-| [**swtpm**](https://github.com/stefanberger/swtpm) | Software TPM Emulator based on libtpms | — | 848 | Other | `CLI` |
+| [**Nestopia**](https://github.com/0ldsk00l/nestopia) | Nintendo Entertainment System emulator | — | 961 | GPL-2.0 | `D` |
+| [**Smart Card Emulator**](https://github.com/frankmorgner/vsmartcard) | Use your phone as contact-less smart card | — | 900 | — | `Mob` |
+| [**swtpm**](https://github.com/stefanberger/swtpm) | Software TPM Emulator based on libtpms | — | 852 | Other | `CLI` |
 | [**PuNES**](https://github.com/punesemu/puNES) | Nintendo Entertaiment System emulator | — | 826 | GPL-2.0 | `D` |
-| [**fakecloud**](https://github.com/faiscadev/fakecloud) | Free, open-source local AWS cloud emulator for integration testing | — | 806 | AGPL-3.0 | `CLI` |
-| [**Stella**](https://github.com/stella-emu/stella) | Multi-platform Atari 2600 VCS emulator | — | 776 | GPL-2.0 | `CLI` `D` |
-| [**Chaldea**](https://github.com/chaldea-center/chaldea) | Material Planner for Fate/GO | — | 719 | AGPL-3.0 | `Mob` |
-| [**supermodel**](https://github.com/trzy/Supermodel) | Sega Model 3 arcade emulator | — | 713 | — | `CLI` |
-| [**RISC-V CPU simulator**](https://github.com/cvut/qtrvsim) | RISC-V CPU simulator for education purposes | — | 653 | GPL-3.0 | `D` |
-| [**PrimeHack**](https://github.com/shiiion/dolphin) | Dolphin Emu fork for various Metroid Prime mods | — | 637 | Other | `D` |
-| [**Ruffle**](https://github.com/ruffle-rs/ruffle-android) | An Android application for ruffle.rs | — | 607 | Other | `Mob` |
-| [**GB Enhanced+**](https://github.com/shonumi/gbe-plus) | Game Boy family emulator | — | 605 | GPL-2.0 | `D` |
-| [**openmsx**](https://github.com/openMSX/openMSX) | MSX emulator | — | 577 | — | `CLI` |
-| [**fs-uae**](https://github.com/FrodeSolheim/fs-uae) | Amiga emulator | — | 571 | GPL-2.0 | `CLI` |
-| [**Mednaffe**](https://github.com/AmatCoder/mednaffe) | A front-end (GUI) for mednafen emulator (included) | — | 541 | GPL-3.0 | `D` |
-| [**Mupen64Plus AE**](https://github.com/mupen64plus-ae/mupen64plus-ae) | Front end for Mupen64 Plus | — | 513 | GPL-3.0 | `Mob` |
-| [**jsfxr**](https://github.com/chr15m/jsfxr) ★ | Retro game sound effect generator. | FMOD, Wwise (sound effects) | 490 | Unlicense | `W` |
+| [**fakecloud**](https://github.com/faiscadev/fakecloud) | Free, open-source local AWS cloud emulator for integration testing | — | 813 | AGPL-3.0 | `CLI` |
+| [**Stella**](https://github.com/stella-emu/stella) | Multi-platform Atari 2600 VCS emulator | — | 778 | GPL-2.0 | `CLI` `D` |
+| [**Chaldea**](https://github.com/chaldea-center/chaldea) | Material Planner for Fate/GO | — | 722 | AGPL-3.0 | `Mob` |
+| [**supermodel**](https://github.com/trzy/Supermodel) | Sega Model 3 arcade emulator | — | 715 | — | `CLI` |
+| [**RISC-V CPU simulator**](https://github.com/cvut/qtrvsim) | RISC-V CPU simulator for education purposes | — | 655 | GPL-3.0 | `D` |
+| [**PrimeHack**](https://github.com/shiiion/dolphin) | Dolphin Emu fork for various Metroid Prime mods | — | 638 | Other | `D` |
+| [**Ruffle**](https://github.com/ruffle-rs/ruffle-android) | An Android application for ruffle.rs | — | 611 | Other | `Mob` |
+| [**GB Enhanced+**](https://github.com/shonumi/gbe-plus) | Game Boy family emulator | — | 604 | GPL-2.0 | `D` |
+| [**openmsx**](https://github.com/openMSX/openMSX) | MSX emulator | — | 579 | — | `CLI` |
+| [**fs-uae**](https://github.com/FrodeSolheim/fs-uae) | Amiga emulator | — | 573 | GPL-2.0 | `CLI` |
+| [**Mednaffe**](https://github.com/AmatCoder/mednaffe) | A front-end (GUI) for mednafen emulator (included) | — | 543 | GPL-3.0 | `D` |
+| [**jsfxr**](https://github.com/chr15m/jsfxr) ★ | Retro game sound effect generator. | FMOD, Wwise (sound effects) | 526 | Unlicense | `W` |
+| [**Mupen64Plus AE**](https://github.com/mupen64plus-ae/mupen64plus-ae) | Front end for Mupen64 Plus | — | 514 | GPL-3.0 | `Mob` |
 | [**Atoms**](https://github.com/AtomsDevs/Atoms) | Open persistent Linux environments in a terminal | — | 451 | GPL-3.0 | `D` |
-| [**atari800**](https://github.com/atari800/atari800) | Atari 8-bit machine emulator | — | 434 | GPL-2.0 | `CLI` |
+| [**atari800**](https://github.com/atari800/atari800) | Atari 8-bit machine emulator | — | 436 | GPL-2.0 | `CLI` |
 | [**dynamips**](https://github.com/GNS3/dynamips) | Cisco 7200/3600/3725/3745/2600/1700 Router Emulator | — | 413 | GPL-2.0 | `CLI` |
-| [**hercules**](https://github.com/SDL-Hercules-390/hyperion) | System/370, ESA/390 and z/Architecture Emulator | — | 364 | Other | `CLI` |
+| [**hercules**](https://github.com/SDL-Hercules-390/hyperion) | System/370, ESA/390 and z/Architecture Emulator | — | 366 | Other | `CLI` |
 | [**IITC-CE Mobile**](https://github.com/IITC-CE/ingress-intel-total-conversion) | IITC-CE map for Ingress Prime game | — | 345 | ISC | `Mob` |
-| [**UniPatcher**](https://github.com/btimofeev/UniPatcher) | Utility to apply patches to ROMs | — | 322 | GPL-3.0 | `Mob` |
+| [**UniPatcher**](https://github.com/btimofeev/UniPatcher) | Utility to apply patches to ROMs | — | 323 | GPL-3.0 | `Mob` |
 | [**MTG Familiar**](https://github.com/AEFeinstein/mtg-familiar) | MTG Familiar is a collection of utilities for playing "Magic: The Gathering" | — | 312 | Other | `Mob` |
 | [**ZSNES**](https://github.com/xyproto/zsnes) | Super Nintendo emulator | — | 283 | GPL-2.0 | `D` |
-| [**Pocket Foundry**](https://github.com/JulioFerrero/pocket-foundry) | Play your own copy of Factorio on Android, on the phone's GPU | — | 258 | GPL-3.0 | `Mob` |
-| [**Bluke**](https://github.com/arnav-kr/Bluke) | Use your phone as a Bluetooth keyboard, gamepad, trackpad, and media remote | — | 226 | AGPL-3.0 | `Mob` |
-| [**game-music-emu**](https://github.com/libgme/game-music-emu) | Videogame music file emulator collection | — | 213 | LGPL-2.1 | `CLI` |
-| [**VRChat Android Assistant**](https://github.com/Nyabsi/VRCAA) | VRChat Friend Management Application for Android devices. | — | 163 | Apache-2.0 | `Mob` |
+| [**Pocket Foundry**](https://github.com/JulioFerrero/pocket-foundry) | Play your own copy of Factorio on Android, on the phone's GPU | — | 263 | GPL-3.0 | `Mob` |
+| [**Bluke**](https://github.com/arnav-kr/Bluke) | Use your phone as a Bluetooth keyboard, gamepad, trackpad, and media remote | — | 243 | AGPL-3.0 | `Mob` |
+| [**game-music-emu**](https://github.com/libgme/game-music-emu) | Videogame music file emulator collection | — | 214 | LGPL-2.1 | `CLI` |
+| [**Armbat**](https://github.com/dima-xd/armbat) | Run 32-bit ARM apps on 64-bit only Android | — | 194 | GPL-3.0 | `Mob` |
+| [**VRChat Android Assistant**](https://github.com/Nyabsi/VRCAA) | VRChat Friend Management Application for Android devices. | — | 167 | Apache-2.0 | `Mob` |
 | [**WineZGUI**](https://github.com/fastrizwaan/WineZGUI) | Wine GUI using Zenity | — | 138 | GPL-3.0 | `D` |
-| [**MHGU Database**](https://github.com/gatheringhallstudios/MHGenDatabase) | An extensive, all in one, Monster Hunter Generations reference | — | 113 | MIT | `Mob` |
-| [**Ashy Terminal**](https://github.com/big-comm/ashyterm) | Manage terminals, SSH sessions and files | — | 89 | MIT | `D` |
-| [**Pw3270**](https://github.com/PerryWerneck/pw3270) | Access TN3270 hosts | — | 88 | LGPL-3.0 | `D` |
-| [**FPS Meter**](https://github.com/rdevz-ph/FPS-Meter-Android) | Lightweight real-time FPS overlay and game performance monitor | — | 79 | MIT | `Mob` |
-| [**Chess Clock**](https://github.com/ChessCom/android-chessclock) | Adjust your favorite timer to play chess online with friends! | — | 77 | MPL-2.0 | `Mob` |
+| [**MHGU Database**](https://github.com/gatheringhallstudios/MHGenDatabase) | An extensive, all in one, Monster Hunter Generations reference | — | 112 | MIT | `Mob` |
+| [**Ashy Terminal**](https://github.com/big-comm/ashyterm) | Manage terminals, SSH sessions and files | — | 92 | MIT | `D` |
+| [**Pw3270**](https://github.com/PerryWerneck/pw3270) | Access TN3270 hosts | — | 89 | LGPL-3.0 | `D` |
+| [**FPS Meter**](https://github.com/rdevz-ph/FPS-Meter-Android) | Lightweight real-time FPS overlay and game performance monitor | — | 86 | MIT | `Mob` |
+| [**Chess Clock**](https://github.com/ChessCom/android-chessclock) | Adjust your favorite timer to play chess online with friends! | — | 78 | MPL-2.0 | `Mob` |
 | [**ModLoader64**](https://github.com/hylian-modding/ModLoader64) | ModLoader64 is a network capable mod loading system for Nintendo 64 games | — | 71 | GPL-3.0 | `D` |
 | [**MHWorld Database**](https://github.com/gatheringhallstudios/MHWorldDatabase) | Gathering Hall Studios is back with an all-new app for Monster Hunter World! | — | 63 | MIT | `Mob` |
 | [**pc6001vx**](https://github.com/eighttails/PC6001VX) | PC-6001 emulator | — | 54 | LGPL-2.1 | `CLI` |
 | [**NerdSteam**](https://github.com/khanshoaib3/nerd-steam) | Discover trending games, player and price statistics, and detailed from Steam | — | 51 | GPL-3.0 | `Mob` |
 | [**AlexGames**](https://github.com/alexbarry/AlexGames) | Play simple Lua games, host web games server | — | 47 | Other | `Mob` |
-| [**Boxi**](https://github.com/allisonkarlitskaya/boxi) | Terminal emulator for Toolbox | — | 41 | GPL-3.0 | `D` |
+| [**Boxi**](https://github.com/allisonkarlitskaya/boxi) | Terminal emulator for Toolbox | — | 42 | GPL-3.0 | `D` |
 | [**Tabletop Tools**](https://github.com/mueller-ma/TabletopTools) | Handy tool collection for tabletop games | — | 41 | Apache-2.0 | `Mob` |
 | [**Blitz: Fischer Chess Clock**](https://github.com/ldeso/blitz) | A minimalist Fischer chess clock for Android. | — | 32 | Apache-2.0 | `Mob` |
 | [**WineCharm**](https://github.com/fastrizwaan/WineCharm) | A Charming Wine GUI | — | 32 | GPL-3.0 | `D` |
@@ -113,7 +114,7 @@
 | [**ELM327 Emulator**](https://github.com/autodiag2/ELM327SimAndroid) | OBD-II ELM327 adapter emulator for testing diagnostic apps | — | 28 | GPL-3.0 | `Mob` |
 | [**Pokéverse**](https://github.com/Dev-Aditya-More/PokeVerse) | Explore, collect, and manage your Pokémon universe in one app! | — | 28 | MIT | `Mob` |
 | [**OpenArcade**](https://github.com/kys0ff/OpenArcade) | OpenArcade is an open-source game arcade for Android. | — | 27 | MIT | `Mob` |
-| [**OneTwo**](https://github.com/ndleyton/OneTwo) | Provides you with dices, counter and timers | — | 24 | MIT | `Mob` |
+| [**OneTwo**](https://github.com/ndleyton/OneTwo) | Provides you with dices, counter and timers | — | 25 | MIT | `Mob` |
 | [**WordleSolver**](https://github.com/billthefarmer/wordlesolver) | Solve Wordle and Gurgle puzzles | — | 24 | Apache-2.0 | `Mob` |
 | [**RPG NPC Generator**](https://github.com/LeoColman/rpg-npc-generator) | Generate random D&D-style NPCs for your tabletop RPG sessions. | — | 23 | AGPL-3.0 | `Mob` |
 | [**Scoreboard**](https://github.com/vatbub/Scoreboard) | A simple app to keep track of player scores during any card game (or similar). | — | 23 | Apache-2.0 | `Mob` |
@@ -129,6 +130,7 @@
 | [**Titan Companion**](https://github.com/joaomneto/TitanCompanion) | Stat sheet and rules engine for all Fighting Fantasy gamebooks | — | 15 | LGPL-3.0 | `Mob` |
 | [**Jass board**](https://github.com/simonste/jasstafel) | Very flexible Jass board to write points at the Schieber, Coiffeur, Molotov. | — | 13 | GPL-3.0 | `Mob` |
 | [**Scid on the go**](https://github.com/gkalab/scidonthego) | View chess games | — | 12 | Other | `Mob` |
+| [**2ksbox**](https://github.com/Roboport-Tecnologia/2ksbox) | Run Windows 98, XP and DOS machines | — | 11 | GPL-2.0 | `D` |
 | [**Missingno**](https://github.com/ajoneil/missingno) | Multi-system emulator and debugger | — | 11 | MIT | `D` |
 | [**Poker Payout**](https://github.com/HunterColes/PokerPayout) | Poker timer and blind clock for Texas Hold'em home games: payouts, buy-ins, bank | — | 11 | MIT | `Mob` |
 | [**Pokébase**](https://github.com/luizfilho00/pokedex) | Browse Pokémon and TCG cards with search, filtering, and offline caching. | — | 11 | MIT | `Mob` |
@@ -155,12 +157,12 @@
 | [**VitoshaPokerOdds**](https://github.com/VelbazhdSoftwareLLC/Vitosha-Poker-Odds) | Monte Carlo based Texas Holdem calculator | — | 3 | GPL-3.0 | `Mob` |
 | [**Deep Rock Galactic Assistant**](https://github.com/vladrip/drgassistant) | Assistant for Deep Rock Galactic - game about dwarves in space. Rock and Stone! | — | 2 | Apache-2.0 | `Mob` |
 | [**Elpe Efpe**](https://github.com/m0ppers/ElpeEfpeAndroid) | Manage health and focuspoints of your Splittermond characters | — | 2 | Unlicense | `Mob` |
+| [**MasterClock**](https://github.com/UsernameAlreadyTakenSHT/MasterClock) | A chess clock for chess, wargames, and tabletop games. | — | 2 | MIT | `Mob` |
 | [**OpenBanners Overlay**](https://github.com/Gamer1120/OpenBanners-overlay) | Route map overlay and mission tracker for Ingress mission banners. | — | 2 | MIT | `Mob` |
 | [**QR Jukebox**](https://github.com/lexygo/QRJukebox) | Offline audio player for QR-linked music. Ideal for music trivia board games. | — | 2 | MIT | `Mob` |
 | [**Social Deduction Game**](https://github.com/Jens-3/SocialDeductionGame) | Offline game-master assistant for Werewolf, Mafia and social deduction games | — | 2 | AGPL-3.0 | `Mob` |
 | [**Yucata Envoy**](https://github.com/ka-ba/yucata.envoy) | Display how many games on Yucata are waiting for user to make a move | — | 2 | AGPL-3.0 | `Mob` |
 | [**L5RCM Companion**](https://github.com/OpenNingia/l5rcm-player-app) | Play-at-the-table sheet viewer for L5R 4E characters | — | 1 | GPL-3.0 | `Mob` |
-| [**MasterClock**](https://github.com/UsernameAlreadyTakenSHT/MasterClock) | A chess clock for chess, wargames, and tabletop games. | — | 1 | MIT | `Mob` |
 | [**RealmScore**](https://github.com/BastianSetter/realmscore) | Score keeper for the Fantasy Realms card game | — | 1 | GPL-3.0 | `Mob` |
 | [**WR Battle Sim**](https://github.com/terminator-ger/wrsim) | Battle Simulator for WAR ROOM® | — | 1 | AGPL-3.0 | `Mob` |
 | [**YiGame Tabletop Companion**](https://github.com/WingSword/YiGameCopilotX) | Party game guides, private role cards, random tools and virtual scorekeeping | — | 1 | — | `Mob` |
