@@ -1816,6 +1816,18 @@
 ]
 },
 {
+"use": "Felrax",
+"repo": "Somepub/felrax",
+"desc": "Field mapping and team coordination",
+"tags": [
+"desktop"
+],
+"cat": "ag",
+"src": [
+"flathub"
+]
+},
+{
 "use": "fence",
 "repo": "fencesandbox/fence",
 "desc": "Lightweight sandbox for commands with network and filesystem restrictions",
@@ -1861,6 +1873,18 @@
 "cat": "ag",
 "src": [
 "homebrew"
+]
+},
+{
+"use": "Focus Fence",
+"repo": "flyboy-byte/focusfence",
+"desc": "Block porn. Stay accountable. Filter, on-device checks, trusted partners.",
+"tags": [
+"mobile"
+],
+"cat": "ag",
+"src": [
+"f-droid"
 ]
 },
 {
@@ -2456,6 +2480,18 @@
 "src": [
 "awesome-selfhosted",
 "homebrew"
+]
+},
+{
+"use": "Imprint",
+"repo": "marcomsousa/imprint",
+"desc": "Driverless network printing",
+"tags": [
+"desktop"
+],
+"cat": "ag",
+"src": [
+"flathub"
 ]
 },
 {
@@ -6346,6 +6382,18 @@
 ]
 },
 {
+"use": "anicraft-cli",
+"repo": "storytold/anicraft",
+"desc": "Headless AniCraft CLI and MCP server to inspect, render and export animations",
+"tags": [
+"cli"
+],
+"cat": "ai",
+"src": [
+"homebrew"
+]
+},
+{
 "use": "Anti-Vocale",
 "repo": "RisorseArtificiali/anti-vocale",
 "desc": "Transcribe voice notes and calls on-device",
@@ -6613,9 +6661,9 @@
 ]
 },
 {
-"use": "container-use",
-"repo": "dagger/container-use",
-"desc": "Dev envs for coding agents. Run multiple agents safely with your stack",
+"use": "craft-anything-cli",
+"repo": "storytold/craft-anything",
+"desc": "Headless Craft Anything CLI and MCP server for reverse engineering apps",
 "tags": [
 "cli"
 ],
@@ -6634,6 +6682,18 @@
 "cat": "ai",
 "src": [
 "flathub"
+]
+},
+{
+"use": "darnit",
+"repo": "darnitdevorg/darnit",
+"desc": "MCP server and CLI for declarative compliance auditing of software projects",
+"tags": [
+"cli"
+],
+"cat": "ai",
+"src": [
+"homebrew"
 ]
 },
 {
@@ -6748,6 +6808,18 @@
 ]
 },
 {
+"use": "FeatherTranskript",
+"repo": "Wennington123/FeatherTranskript",
+"desc": "Private on-device audio transcription with Whisper",
+"tags": [
+"mobile"
+],
+"cat": "ai",
+"src": [
+"f-droid"
+]
+},
+{
 "use": "figcraft-cli",
 "repo": "storytold/figcraft",
 "desc": "Headless FigCraft design tool to inspect, export and script files, with MCP",
@@ -6775,6 +6847,18 @@
 "use": "forgecode",
 "repo": "tailcallhq/forgecode",
 "desc": "AI-enhanced terminal development environment",
+"tags": [
+"cli"
+],
+"cat": "ai",
+"src": [
+"homebrew"
+]
+},
+{
+"use": "fud-ai",
+"repo": "apoorvdarshan/fud-ai",
+"desc": "Calorie tracker for your browser and terminal, with your own AI",
 "tags": [
 "cli"
 ],
@@ -8478,6 +8562,18 @@
 "cat": "ai",
 "src": [
 "homebrew"
+]
+},
+{
+"use": "VibeSuperTonic",
+"repo": "Hananel-Hazan/VibeSuperTonic",
+"desc": "Offline text to speech (TTS)",
+"tags": [
+"desktop"
+],
+"cat": "ai",
+"src": [
+"flathub"
 ]
 },
 {
@@ -10687,18 +10783,6 @@
 ]
 },
 {
-"use": "schema-evolution-manager",
-"repo": "mbryzek/schema-evolution-manager",
-"desc": "Manage postgresql database schema migrations",
-"tags": [
-"cli"
-],
-"cat": "backend",
-"src": [
-"homebrew"
-]
-},
-{
 "use": "Sequeler",
 "repo": "ellie-commons/sequeler",
 "desc": "Friendly SQL Client",
@@ -11362,6 +11446,18 @@
 ]
 },
 {
+"use": "A*Untis",
+"repo": "Ub1Catcrush/a_untis",
+"desc": "WebUntis client for students and parents: timetable, homework, messages",
+"tags": [
+"mobile"
+],
+"cat": "bilim",
+"src": [
+"f-droid"
+]
+},
+{
 "use": "A-rithist",
 "repo": "sourzo/arithist",
 "desc": "Learn Scottish Gaelic through repetition!",
@@ -11717,18 +11813,6 @@
 "flathub"
 ],
 "desc_tr": "Bluetooth kullanarak LED tabelalarda metin ve simgeler oluşturun"
-},
-{
-"use": "Balance",
-"url": "https://codeberg.org/PrivacyBlog/Balance",
-"desc": "This app shows buddhistic wise sayings each day.",
-"tags": [
-"mobile"
-],
-"cat": "bilim",
-"src": [
-"f-droid"
-]
 },
 {
 "use": "Basic Numerical Methods",
@@ -12364,6 +12448,18 @@
 ]
 },
 {
+"use": "CoreBus",
+"repo": "AndreyAbdulkayumov/CoreBus",
+"desc": "Modbus (TCP/RTU/ASCII) GUI terminal",
+"tags": [
+"desktop"
+],
+"cat": "bilim",
+"src": [
+"flathub"
+]
+},
+{
 "use": "Corese Command",
 "repo": "corese-stack/corese-command",
 "desc": "Handling the semantic web",
@@ -12841,18 +12937,6 @@
 "use": "ELektron",
 "repo": "stasolejnik/elektron",
 "desc": "Timetable, substitutions and news for ZSE Bydgoszcz - no login, works offline.",
-"tags": [
-"mobile"
-],
-"cat": "bilim",
-"src": [
-"f-droid"
-]
-},
-{
-"use": "ELiquid Calculator",
-"url": "https://codeberg.org/PrivacyBlog/Liquidrechner",
-"desc": "This app will help you to calculate recipes for your e-cigarette.",
 "tags": [
 "mobile"
 ],
@@ -14314,7 +14398,7 @@
 {
 "use": "MA Astronomy",
 "repo": "vayun-mathur/Modern-Apps",
-"desc": "An AR night sky viewer",
+"desc": "An AR night sky viewer for planets, stars, and constellations",
 "tags": [
 "mobile"
 ],
@@ -15710,7 +15794,7 @@
 {
 "use": "SasView",
 "repo": "SasView/sasview",
-"desc": "SasView is a Small Angle Scattering Analysis Software Package",
+"desc": "Small Angle Scattering Analysis",
 "tags": [
 "desktop"
 ],
@@ -15768,9 +15852,9 @@
 ]
 },
 {
-"use": "SeniorPath",
+"use": "SeniorPath: System Design",
 "repo": "ukpratik/seniorengineerpath",
-"desc": "From mid-level to senior: system design, real outages, AI at work. Offline.",
+"desc": "System design and senior engineering skills, taught from real outages. Offline.",
 "tags": [
 "mobile"
 ],
@@ -17082,6 +17166,18 @@
 "use": "Adventure List",
 "repo": "Merrit/adventure_list",
 "desc": "Todo list that syncs",
+"tags": [
+"desktop"
+],
+"cat": "bulut",
+"src": [
+"flathub"
+]
+},
+{
+"use": "Alto",
+"repo": "hwittenborn/alto",
+"desc": "Sync all of your cloud storage",
 "tags": [
 "desktop"
 ],
@@ -19516,7 +19612,7 @@
 {
 "use": "Torrent Player",
 "repo": "karmugilen/torrent-player",
-"desc": "Stream and download torrents directly on Android with external media players.",
+"desc": "Stream and download torrents. Watch while it downloads. No tracking.",
 "tags": [
 "mobile"
 ],
@@ -20181,6 +20277,18 @@
 "use": "ain",
 "repo": "jonaslu/ain",
 "desc": "HTTP API client for the terminal",
+"tags": [
+"cli"
+],
+"cat": "cli",
+"src": [
+"homebrew"
+]
+},
+{
+"use": "aircrack-ng",
+"repo": "aircrack-ng/aircrack-ng",
+"desc": "Next-generation aircrack with lots of new features",
 "tags": [
 "cli"
 ],
@@ -24190,6 +24298,18 @@
 "use": "colortail",
 "repo": "joakim666/colortail",
 "desc": "Like tail(1), but with various colors for specified output",
+"tags": [
+"cli"
+],
+"cat": "cli",
+"src": [
+"homebrew"
+]
+},
+{
+"use": "comby",
+"repo": "comby-tools/comby",
+"desc": "Tool for changing code across many languages",
 "tags": [
 "cli"
 ],
@@ -28472,18 +28592,6 @@
 ]
 },
 {
-"use": "goresym",
-"repo": "mandiant/GoReSym",
-"desc": "Go symbol recovery tool",
-"tags": [
-"cli"
-],
-"cat": "cli",
-"src": [
-"homebrew"
-]
-},
-{
 "use": "goshs",
 "repo": "goshs-labs/goshs",
 "desc": "Simple, yet feature-rich web server written in Go",
@@ -29180,6 +29288,18 @@
 ]
 },
 {
+"use": "hisat2",
+"repo": "DaehwanKimLab/hisat2",
+"desc": "Graph-based alignment to a population of genomes",
+"tags": [
+"cli"
+],
+"cat": "cli",
+"src": [
+"homebrew"
+]
+},
+{
 "use": "hof",
 "repo": "hofstadter-io/hof",
 "desc": "Flexible data modeling & code generation system",
@@ -29819,18 +29939,6 @@
 "use": "iqtree3",
 "repo": "iqtree/iqtree3",
 "desc": "Phylogenetics by maximum likelihood",
-"tags": [
-"cli"
-],
-"cat": "cli",
-"src": [
-"homebrew"
-]
-},
-{
-"use": "irrtoolset",
-"repo": "irrtoolset/irrtoolset",
-"desc": "Tools to work with Internet routing policies",
 "tags": [
 "cli"
 ],
@@ -34280,18 +34388,6 @@
 ]
 },
 {
-"use": "orcania",
-"repo": "babelouest/orcania",
-"desc": "Potluck with different functions for different purposes in C",
-"tags": [
-"cli"
-],
-"cat": "cli",
-"src": [
-"homebrew"
-]
-},
-{
 "use": "ory-hydra",
 "repo": "ory/hydra",
 "desc": "OpenID Certified OAuth 2.0 Server and OpenID Connect Provider",
@@ -37004,18 +37100,6 @@
 ]
 },
 {
-"use": "rggen",
-"repo": "rggen/rggen",
-"desc": "Code generation tool for control and status registers",
-"tags": [
-"cli"
-],
-"cat": "cli",
-"src": [
-"homebrew"
-]
-},
-{
 "use": "rhit",
 "repo": "Canop/rhit",
 "desc": "Nginx log explorer",
@@ -37523,18 +37607,6 @@
 "use": "rust-parallel",
 "repo": "aaronriekenberg/rust-parallel",
 "desc": "Run commands in parallel with Rust's Tokio framework",
-"tags": [
-"cli"
-],
-"cat": "cli",
-"src": [
-"homebrew"
-]
-},
-{
-"use": "rustc-completion",
-"repo": "roshan/rust-bash-completion",
-"desc": "Bash completion for rustc",
 "tags": [
 "cli"
 ],
@@ -38648,18 +38720,6 @@
 ]
 },
 {
-"use": "slsa-verifier",
-"repo": "slsa-framework/slsa-verifier",
-"desc": "Verify provenance from SLSA compliant builders",
-"tags": [
-"cli"
-],
-"cat": "cli",
-"src": [
-"homebrew"
-]
-},
-{
 "use": "slumber",
 "repo": "LucasPickering/slumber",
 "desc": "Terminal-based HTTP/REST client",
@@ -39500,6 +39560,18 @@
 ]
 },
 {
+"use": "svt-av2",
+"repo": "AOMediaCodec/SVT-AV2",
+"desc": "AV2 encoder",
+"tags": [
+"cli"
+],
+"cat": "cli",
+"src": [
+"homebrew"
+]
+},
+{
 "use": "svu",
 "repo": "caarlos0/svu",
 "desc": "Semantic version utility",
@@ -39585,7 +39657,7 @@
 },
 {
 "use": "swiftformat",
-"repo": "nicklockwood/SwiftFormat",
+"repo": "swiftformat/SwiftFormat",
 "desc": "Formatting tool for reformatting Swift code",
 "tags": [
 "cli"
@@ -40530,7 +40602,7 @@
 {
 "use": "tldx",
 "repo": "brandonyoungdev/tldx",
-"desc": "Domain Availability Research Tool",
+"desc": "Generate domain names from keywords and check their availability",
 "tags": [
 "cli"
 ],
@@ -48181,7 +48253,7 @@
 {
 "use": "ADB Captain",
 "repo": "eatenlamp/adbcaptain",
-"desc": "Run ADB commands on your phone. No root, no PC — via Shizuku.",
+"desc": "Run ADB commands on your phone. No root, no PC - via Shizuku.",
 "tags": [
 "mobile"
 ],
@@ -49135,6 +49207,18 @@
 "use": "Daty",
 "url": "https://gitlab.gnome.org/World/Daty",
 "desc": "Free Wikidata editor",
+"tags": [
+"desktop"
+],
+"cat": "editor",
+"src": [
+"flathub"
+]
+},
+{
+"use": "DeepSeek Harness",
+"repo": "deepseek-ai/deepseek-harness",
+"desc": "Everything is a plugin",
 "tags": [
 "desktop"
 ],
@@ -50439,9 +50523,9 @@
 ]
 },
 {
-"use": "JellyTune",
+"use": "Jellytune",
 "repo": "bacmanni/jellytune",
-"desc": "Gnome audio client for Jellyfin",
+"desc": "Simple audio client for Jellyfin",
 "tags": [
 "desktop"
 ],
@@ -52247,7 +52331,7 @@
 ]
 },
 {
-"use": "Ready2Rip",
+"use": "Ready to Rip",
 "repo": "gnostiko/ready2rip",
 "desc": "Secure CD ripper",
 "tags": [
@@ -52634,6 +52718,18 @@
 "desc_tr": "PipeWire için GTK4 ile yazılmış basit bir arayüz"
 },
 {
+"use": "SimpliPlay",
+"repo": "A-Star100/simpliplay-desktop",
+"desc": "Simple customizable media player",
+"tags": [
+"desktop"
+],
+"cat": "editor",
+"src": [
+"flathub"
+]
+},
+{
 "use": "SkEditor",
 "repo": "SkEditorTeam/SkEditor",
 "desc": "An app for editing Skript files",
@@ -52967,7 +53063,7 @@
 {
 "use": "Test Center",
 "url": "https://gitlab.gnome.org/verdre/test-center",
-"desc": "Install and manage experiments",
+"desc": "Install and manage Studies and Experiments",
 "tags": [
 "desktop"
 ],
@@ -53380,8 +53476,8 @@
 },
 {
 "use": "VirtAudio",
-"repo": "sigmasd/virtaudio",
-"desc": "Create virtual microphones from browser audio",
+"repo": "sigmaSd/virtAudio",
+"desc": "Use your phone as a microphone",
 "tags": [
 "desktop"
 ],
@@ -54097,7 +54193,7 @@
 {
 "use": "Calendula: Calendar",
 "url": "https://codeberg.org/jlmakiola/calendula",
-"desc": "A Material 3 Expressive calendar for Android with no network access.",
+"desc": "A Material 3 Expressive calendar for Android. No tracking, no ads.",
 "tags": [
 "mobile"
 ],
@@ -56273,6 +56369,18 @@
 "use": "Ubuntu Countdown Widget",
 "repo": "leinardi/UbuntuCountdownWidget",
 "desc": "Keep an eye on the days remaining before the new release of Ubuntu!",
+"tags": [
+"mobile"
+],
+"cat": "eposta",
+"src": [
+"f-droid"
+]
+},
+{
+"use": "UntisPlus",
+"repo": "UntisPlus/UntisPlus-Android",
+"desc": "An alternative open-source mobile client for the Untis timetable system",
 "tags": [
 "mobile"
 ],
@@ -58633,6 +58741,18 @@
 ]
 },
 {
+"use": "Album Jigsaw Puzzle",
+"repo": "daniel-freiermuth/photo-jigsaw-puzzle",
+"desc": "Jigsaw puzzles from your own photos, on your phone or on Immich",
+"tags": [
+"mobile"
+],
+"cat": "games",
+"src": [
+"f-droid"
+]
+},
+{
 "use": "Alex vs Bus: The Race",
 "repo": "M374LX/alexvsbus",
 "desc": "A platform runner game in which Alex needs to catch the bus on time",
@@ -59570,6 +59690,18 @@
 ]
 },
 {
+"use": "Brixy: Block Jam Puzzle",
+"repo": "sidhant947/Brixy",
+"desc": "Slide, match, and clear colorful blocks in this relaxing puzzle!",
+"tags": [
+"mobile"
+],
+"cat": "games",
+"src": [
+"f-droid"
+]
+},
+{
 "use": "Brogue CE",
 "repo": "BrogueCE/BrogueCE",
 "desc": "Brogue: Community Edition - a community-lead fork of the much-loved minimalist roguelike game",
@@ -59744,7 +59876,7 @@
 {
 "use": "Cards With Cats",
 "repo": "dozingcat/CardsWithCats",
-"desc": "Play Hearts, Spades, and duplicate bridge with cat opponents and partners",
+"desc": "Play Hearts, Spades, duplicate bridge, and other games with cat opponents and pa",
 "tags": [
 "mobile"
 ],
@@ -59917,6 +60049,18 @@
 "use": "Checkers (Privacy Friendly)",
 "repo": "SecUSo/privacy-friendly-dame",
 "desc": "(SECUSO) Strategy board game for 2 players. Play against an AI or each other!",
+"tags": [
+"mobile"
+],
+"cat": "games",
+"src": [
+"f-droid"
+]
+},
+{
+"use": "Chequeen: Chess Logic Puzzle",
+"repo": "sidhant947/Chequeen",
+"desc": "Chess meets Sudoku & Queens : place one piece per color so none can attack",
 "tags": [
 "mobile"
 ],
@@ -60294,7 +60438,7 @@
 {
 "use": "Coronet",
 "url": "https://codeberg.org/petsoi/coronet",
-"desc": "Place crowns in a logic puzzle",
+"desc": "Place chess pieces in a logic puzzle",
 "tags": [
 "desktop"
 ],
@@ -60574,6 +60718,18 @@
 "use": "Daily Crossword",
 "repo": "sidhant947/DailyCrossword",
 "desc": "Solve classic crossword puzzles anytime! Daily challenges & offline mode",
+"tags": [
+"mobile"
+],
+"cat": "games",
+"src": [
+"f-droid"
+]
+},
+{
+"use": "Daily Word",
+"repo": "sidhant947/DailyWord",
+"desc": "Guess the 5-letter word! Play daily challenges or unlimited offline puzzles",
 "tags": [
 "mobile"
 ],
@@ -63017,6 +63173,18 @@
 ]
 },
 {
+"use": "Irori",
+"repo": "irori-app/irori",
+"desc": "All your PC stores and emulators in one launcher",
+"tags": [
+"desktop"
+],
+"cat": "games",
+"src": [
+"flathub"
+]
+},
+{
 "use": "Itch",
 "repo": "itchio/itch",
 "desc": "Install, update and play indie games",
@@ -63466,9 +63634,9 @@
 ]
 },
 {
-"use": "Lantern Sudoku",
+"use": "Lantern Sudoku: Learn & Unwind",
 "repo": "ukpratik/lantern-sudoku",
-"desc": "Calm, readable sudoku with hints that teach. No ads, no game over, offline.",
+"desc": "Offline sudoku with hints that teach. Daily puzzle. No ads, no game over.",
 "tags": [
 "mobile"
 ],
@@ -64157,7 +64325,7 @@
 {
 "use": "Meganimus",
 "repo": "Kyuyrii/Meganimus",
-"desc": "A game shortcut creator.",
+"desc": "A game shortcut creator",
 "tags": [
 "desktop"
 ],
@@ -64218,18 +64386,6 @@
 {
 "use": "MeshMC",
 "url": "https://gitlab.gnome.org/msduman/MeshMC",
-"desc": "Manage and play Minecraft instances",
-"tags": [
-"desktop"
-],
-"cat": "games",
-"src": [
-"flathub"
-]
-},
-{
-"use": "MeshMC Qt",
-"repo": "Project-Tick/MeshMC",
 "desc": "Manage and play Minecraft instances",
 "tags": [
 "desktop"
@@ -64511,6 +64667,18 @@
 "cat": "games",
 "src": [
 "flathub"
+]
+},
+{
+"use": "Monohop: Calm Slingshot Jump",
+"repo": "sidhant947/Monohop",
+"desc": "Minimalist 2D slingshot jumping game with calm visuals",
+"tags": [
+"mobile"
+],
+"cat": "games",
+"src": [
+"f-droid"
 ]
 },
 {
@@ -67077,6 +67245,18 @@
 ]
 },
 {
+"use": "Shovey",
+"repo": "waozixyz/shovey",
+"desc": "Push, solve and find a path home in a colorful puzzle adventure",
+"tags": [
+"mobile"
+],
+"cat": "games",
+"src": [
+"f-droid"
+]
+},
+{
 "use": "Shuusou Gyoku (Engine)",
 "repo": "nmlgc/ssg",
 "desc": "ReC98 source port of the first Seihou Project game",
@@ -67521,6 +67701,18 @@
 "cat": "games",
 "src": [
 "f-droid"
+]
+},
+{
+"use": "StardropForked",
+"repo": "Adda0/Stardrop",
+"desc": "Unofficial fork of Stardrop",
+"tags": [
+"desktop"
+],
+"cat": "games",
+"src": [
+"flathub"
 ]
 },
 {
@@ -68976,7 +69168,7 @@
 ]
 },
 {
-"use": "VCMI",
+"use": "VCMI - Open Heroes 3",
 "repo": "vcmi/vcmi",
 "desc": "Open-source game engine for Heroes of Might and Magic III",
 "tags": [
@@ -70298,18 +70490,6 @@
 "use": "git-annex-remote-rclone",
 "repo": "git-annex-remote-rclone/git-annex-remote-rclone",
 "desc": "Use rclone supported cloud storage with git-annex",
-"tags": [
-"cli"
-],
-"cat": "git-ci",
-"src": [
-"homebrew"
-]
-},
-{
-"use": "git-appraise",
-"repo": "google/git-appraise",
-"desc": "Distributed code review system for Git repos",
 "tags": [
 "cli"
 ],
@@ -71778,7 +71958,7 @@
 },
 {
 "use": "phantom",
-"repo": "yoiailabs/rabi",
+"repo": "yoiailabs/phantom",
 "desc": "CLI tool for seamless parallel development with Git worktrees",
 "tags": [
 "cli"
@@ -71960,18 +72140,6 @@
 "use": "smimesign",
 "repo": "github/smimesign",
 "desc": "S/MIME signing utility for use with Git",
-"tags": [
-"cli"
-],
-"cat": "git-ci",
-"src": [
-"homebrew"
-]
-},
-{
-"use": "soft-serve",
-"repo": "charmbracelet/soft-serve",
-"desc": "Mighty, self-hostable Git server for the command-line",
 "tags": [
 "cli"
 ],
@@ -73802,6 +73970,18 @@
 "cat": "grafik",
 "src": [
 "flathub"
+]
+},
+{
+"use": "Klipino",
+"repo": "saroo98/klipino",
+"desc": "Offline clipboard history for text and images, with Shizuku for recording",
+"tags": [
+"mobile"
+],
+"cat": "grafik",
+"src": [
+"f-droid"
 ]
 },
 {
@@ -76267,6 +76447,18 @@
 ]
 },
 {
+"use": "BombVault",
+"repo": "junkerderprovinz/bombvault",
+"desc": "Backs up your phone, encrypted, to a place you choose. No server needed.",
+"tags": [
+"mobile"
+],
+"cat": "guvenlik",
+"src": [
+"f-droid"
+]
+},
+{
 "use": "bounceback",
 "repo": "D00Movenok/BounceBack",
 "desc": "Stealth redirector for red team operation security",
@@ -77450,18 +77642,6 @@
 "cat": "guvenlik",
 "src": [
 "f-droid"
-]
-},
-{
-"use": "intercept",
-"repo": "xfhg/intercept",
-"desc": "Static Application Security Testing (SAST) tool",
-"tags": [
-"cli"
-],
-"cat": "guvenlik",
-"src": [
-"homebrew"
 ]
 },
 {
@@ -78663,6 +78843,18 @@
 ]
 },
 {
+"use": "S File Encryptor",
+"repo": "LukeSsnake/S-File-Encryptor",
+"desc": "Encrypt and decrypt files locally with a password",
+"tags": [
+"mobile"
+],
+"cat": "guvenlik",
+"src": [
+"f-droid"
+]
+},
+{
 "use": "Safe Notes - Encrypted Notepad",
 "repo": "keshav-space/safenotes",
 "desc": "Encrypted, Private note manager",
@@ -79451,6 +79643,18 @@
 "cat": "guvenlik",
 "src": [
 "homebrew"
+]
+},
+{
+"use": "Txtshr",
+"repo": "aren55555/txtshr",
+"desc": "Encrypt text on your phone and share it as a link only the passphrase can open",
+"tags": [
+"mobile"
+],
+"cat": "guvenlik",
+"src": [
+"f-droid"
 ]
 },
 {
@@ -80453,7 +80657,7 @@
 },
 {
 "use": "Endurain",
-"url": "https://codeberg.org/endurain-project/endurain",
+"repo": "endurain-project/endurain",
 "desc": "Fitness tracking service designed to give users full control over their data and hosting environment.",
 "tags": [
 "self-host"
@@ -81406,6 +81610,18 @@
 "use": "MacroBandit",
 "repo": "CrashBandit82/macrobandit",
 "desc": "Macro and calorie tracker – offline, no account, ad-free",
+"tags": [
+"mobile"
+],
+"cat": "health",
+"src": [
+"f-droid"
+]
+},
+{
+"use": "Mahlzeit",
+"repo": "MadEyez/mensaplan-android",
+"desc": "Browse meinIBS menus and set permissions for children across multiple accounts",
 "tags": [
 "mobile"
 ],
@@ -82718,6 +82934,18 @@
 ]
 },
 {
+"use": "Stool Sentry",
+"repo": "squishey123/Stool-Sentry",
+"desc": "A private bowel log. No account, no ads, and no internet.",
+"tags": [
+"mobile"
+],
+"cat": "health",
+"src": [
+"f-droid"
+]
+},
+{
 "use": "Subsurface",
 "repo": "subsurface/subsurface",
 "desc": "Dive logbook application",
@@ -82745,6 +82973,18 @@
 "use": "Tabata Xtreme",
 "repo": "shorttw/TabataXtreme",
 "desc": "Tabata-style workout timer with a sneaky little twist - a variable time base!",
+"tags": [
+"mobile"
+],
+"cat": "health",
+"src": [
+"f-droid"
+]
+},
+{
+"use": "TEA Kids",
+"repo": "alunoadsnoite/tea-mvp-childs",
+"desc": "Visual routines, emotion check-ins and calming activities",
 "tags": [
 "mobile"
 ],
@@ -83133,7 +83373,7 @@
 {
 "use": "Air",
 "repo": "phnx-im/air",
-"desc": "Secure messaging for everyone",
+"desc": "Private messaging for everyone",
 "tags": [
 "desktop"
 ],
@@ -83467,6 +83707,18 @@
 "use": "Chitchatter",
 "repo": "jeremyckahn/chitchatter",
 "desc": "Peer-to-peer chat app that is serverless, decentralized, and ephemeral.",
+"tags": [
+"self-host"
+],
+"cat": "iletisim",
+"src": [
+"awesome-selfhosted"
+]
+},
+{
+"use": "Cinny",
+"repo": "cinnyapp/cinny",
+"desc": "Matrix client focusing primarily on simple, elegant and secure interface.",
 "tags": [
 "self-host"
 ],
@@ -84244,7 +84496,7 @@
 {
 "use": "Horus",
 "repo": "scarif-labs/horus",
-"desc": "Run Claude Code, Codex, and OpenCode in a real Linux terminal on your phone",
+"desc": "A pocket Linux desktop for Claude Code, Codex, and OpenCode",
 "tags": [
 "mobile"
 ],
@@ -85438,9 +85690,9 @@
 ]
 },
 {
-"use": "PsstPsst",
+"use": "PsstPsst: Encrypted Messaging",
 "repo": "codytseng/psstpsst",
-"desc": "Decentralized, end-to-end encrypted messaging",
+"desc": "Decentralized messenger with end-to-end encryption.",
 "tags": [
 "mobile"
 ],
@@ -86408,6 +86660,18 @@
 ]
 },
 {
+"use": "WizardChat",
+"url": "https://gitlab.com/wizardchat/wizardchat",
+"desc": "Simple, Secure, Magical Matrix client",
+"tags": [
+"desktop"
+],
+"cat": "iletisim",
+"src": [
+"flathub"
+]
+},
+{
 "use": "XMPP Admin",
 "url": "https://gitlab.com/jugendhacker/xmpp-admin/tree/HEAD",
 "desc": "The mobile helper for XMPP server admins",
@@ -86484,6 +86748,18 @@
 "use": "ZNC",
 "repo": "znc/znc",
 "desc": "Advanced IRC bouncer.",
+"tags": [
+"self-host"
+],
+"cat": "iletisim",
+"src": [
+"awesome-selfhosted"
+]
+},
+{
+"use": "Znuny",
+"repo": "znuny/Znuny",
+"desc": "Web-based ticketing system for customer service, help desk and IT service management (fork of OTRS).",
 "tags": [
 "self-host"
 ],
@@ -87973,18 +88249,6 @@
 ]
 },
 {
-"use": "slimerjs",
-"repo": "laurentj/slimerjs",
-"desc": "Scriptable browser for Web developers",
-"tags": [
-"cli"
-],
-"cat": "internet",
-"src": [
-"homebrew"
-]
-},
-{
 "use": "SlimSocial for Facebook",
 "repo": "rignaneseleo/SlimSocial-for-Facebook",
 "desc": "Browse Facebook",
@@ -88023,7 +88287,7 @@
 },
 {
 "use": "Solipsism Browser",
-"repo": "Kenneth-Cho-InfoSec/Solipsism",
+"repo": "Kenneth-Cho-InfoSec/Arcturus-Browser",
 "desc": "Rail-first browser with privacy tools and one-handed controls",
 "tags": [
 "mobile"
@@ -88055,6 +88319,18 @@
 "cat": "internet",
 "src": [
 "flathub"
+]
+},
+{
+"use": "Spotify Playlist Downloader",
+"repo": "supersu-man/spotify-playlist-downloader",
+"desc": "Download Spotify playlists and save tagged audio tracks locally.",
+"tags": [
+"mobile"
+],
+"cat": "internet",
+"src": [
+"f-droid"
 ]
 },
 {
@@ -88513,6 +88789,18 @@
 ]
 },
 {
+"use": "4 My Travels",
+"repo": "4mytravels/4mytravels-app",
+"desc": "Travel expense tracker: encrypted, offline, no account, no ads",
+"tags": [
+"mobile"
+],
+"cat": "is",
+"src": [
+"f-droid"
+]
+},
+{
 "use": "ABCore",
 "repo": "greenaddress/abcore",
 "desc": "Bitcoin Core wrapper",
@@ -88735,7 +89023,7 @@
 {
 "use": "Beanbook",
 "repo": "pintofi/beanbook",
-"desc": "Plain-text accounting for Beancount, on your phone, with no account.",
+"desc": "Beancount's plain-text double-entry accounting, on your device.",
 "tags": [
 "mobile"
 ],
@@ -91233,6 +91521,18 @@
 ]
 },
 {
+"use": "Pasteque",
+"url": "https://gitlab.com/masterit-pasteque/pasteque-client",
+"desc": "Cash register for a Pasteque server: sell, take payments, print and sync tickets",
+"tags": [
+"mobile"
+],
+"cat": "is",
+"src": [
+"f-droid"
+]
+},
+{
 "use": "PDF Docket",
 "repo": "D3SOX/pdf-docket",
 "desc": "Keep PDF tickets and passes at hand and show their barcodes in fullscreen",
@@ -91417,7 +91717,7 @@
 {
 "use": "PriceGrab",
 "repo": "mablanco/pricegrab",
-"desc": "Compare two supermarket prices and find the cheaper one per unit.",
+"desc": "Compare up to six supermarket offers and find the cheapest one per unit.",
 "tags": [
 "mobile"
 ],
@@ -93088,18 +93388,6 @@
 ]
 },
 {
-"use": "GtkStressTesting",
-"url": "https://gitlab.com/leinardi/gst",
-"desc": "System utility designed to stress and monitor various hardware components",
-"tags": [
-"desktop"
-],
-"cat": "izleme",
-"src": [
-"flathub"
-]
-},
-{
 "use": "gtop",
 "repo": "aksakalli/gtop",
 "desc": "System monitoring dashboard for terminal",
@@ -93782,7 +94070,7 @@
 {
 "use": "Ping Monitor",
 "repo": "sigmaSd/pingmonitor",
-"desc": "Monitor your ping",
+"desc": "Live ping to any host, charted",
 "tags": [
 "desktop"
 ],
@@ -94611,7 +94899,7 @@
 {
 "use": "ArcaneChat Private Messenger",
 "repo": "ArcaneChat/android",
-"desc": "Keeping your chats secret • Anonymous, encrypted, decentralized messenger",
+"desc": "Keeping your chats secret",
 "tags": [
 "mobile"
 ],
@@ -94830,18 +95118,6 @@
 "f-droid"
 ],
 "desc_tr": "Kendi sunucunuz üzerinden görüntülü görüşme ve sohbet yapın."
-},
-{
-"use": "Quicall",
-"repo": "TempTalkOrg/TempTalk-Android",
-"desc": "Secure messaging with chat, voice and video calls.",
-"tags": [
-"mobile"
-],
-"cat": "konferans",
-"src": [
-"f-droid"
-]
 },
 {
 "use": "Sipdroid",
@@ -95402,18 +95678,6 @@
 "use": "cake",
 "repo": "cake-build/cake",
 "desc": "Cross platform build automation system with a C# DSL",
-"tags": [
-"cli"
-],
-"cat": "lang",
-"src": [
-"homebrew"
-]
-},
-{
-"use": "cargo-component",
-"repo": "bytecodealliance/cargo-component",
-"desc": "Create WebAssembly components based on the component model proposal",
 "tags": [
 "cli"
 ],
@@ -101284,6 +101548,18 @@
 ]
 },
 {
+"use": "Navi",
+"repo": "Supermagnum/Navi",
+"desc": "Offline-first navigation with terrain-aware eco routing",
+"tags": [
+"mobile"
+],
+"cat": "maps",
+"src": [
+"f-droid"
+]
+},
+{
 "use": "Navit",
 "repo": "navit-gps/navit",
 "desc": "Car navigation system",
@@ -102235,6 +102511,18 @@
 "use": "SCEE",
 "repo": "Helium314/SCEE",
 "desc": "OpenStreetMap surveyor app for experienced OSM contributors",
+"tags": [
+"mobile"
+],
+"cat": "maps",
+"src": [
+"f-droid"
+]
+},
+{
+"use": "Scottish Tides",
+"repo": "RobertPlant/scottish-tides",
+"desc": "Offline tide predictions for Scottish ports",
 "tags": [
 "mobile"
 ],
@@ -103594,18 +103882,6 @@
 ]
 },
 {
-"use": "Contour",
-"repo": "Chronosauros/contour",
-"desc": "The easiest way to manage your dongle. Pick a profile, hold to send. Done.",
-"tags": [
-"mobile"
-],
-"cat": "medya",
-"src": [
-"f-droid"
-]
-},
-{
 "use": "Cool Mic",
 "repo": "CoolMicApp/CoolMicApp-Android",
 "desc": "Icecast source client",
@@ -104023,6 +104299,18 @@
 ]
 },
 {
+"use": "GeoTag Camera",
+"repo": "konkomaji/geotagcamera",
+"desc": "Ad-free, open-source GPS camera: stamp location, address and time on photos",
+"tags": [
+"mobile"
+],
+"cat": "medya",
+"src": [
+"f-droid"
+]
+},
+{
 "use": "Geotag video camera",
 "repo": "mlm-games/geotag-video-camera",
 "desc": "Camera with a map and coordinates overlay.",
@@ -104150,6 +104438,18 @@
 "use": "Husk",
 "repo": "hf1985/husk",
 "desc": "Turn a spare Android phone into a remote camera and control rig",
+"tags": [
+"mobile"
+],
+"cat": "medya",
+"src": [
+"f-droid"
+]
+},
+{
+"use": "ImgEdt",
+"repo": "k1monfared/imgedt",
+"desc": "Photo editor and gallery with full undo history. No ads, no tracking.",
 "tags": [
 "mobile"
 ],
@@ -104597,6 +104897,18 @@
 ]
 },
 {
+"use": "MJ Gallery",
+"repo": "mudlej/mj_gallery",
+"desc": "A fast, private gallery and editor for your photos and videos",
+"tags": [
+"mobile"
+],
+"cat": "medya",
+"src": [
+"f-droid"
+]
+},
+{
 "use": "MPC-QT",
 "repo": "mpc-qt/mpc-qt",
 "desc": "Media Player Classic reimplemented with Qt and libmpv",
@@ -104927,14 +105239,15 @@
 {
 "use": "PlainApp: Phone Web Portal",
 "repo": "plainhub/plain-app",
-"desc": "Manage your phone on the web! Access files, contacts, videos, music & more.",
+"desc": "Manage Android files, photos and more from your browser",
 "tags": [
 "mobile"
 ],
 "cat": "medya",
 "src": [
 "f-droid"
-]
+],
+"desc_tr": "Android dosyalarını, fotoğrafları ve daha fazlasını tarayıcıdan yönet"
 },
 {
 "use": "PlayOnDlna",
@@ -105364,18 +105677,6 @@
 "cat": "medya",
 "src": [
 "f-droid"
-]
-},
-{
-"use": "SimpliPlay",
-"repo": "A-Star100/simpliplay-desktop",
-"desc": "Simple FOSS media player",
-"tags": [
-"desktop"
-],
-"cat": "medya",
-"src": [
-"flathub"
 ]
 },
 {
@@ -105948,6 +106249,18 @@
 "use": "Yumi Co. Radio",
 "repo": "Pixwell85/YumiCoRadio-Android",
 "desc": "24/7 Future Funk and City Pop radio with live chat. No ads, no tracking.",
+"tags": [
+"mobile"
+],
+"cat": "medya",
+"src": [
+"f-droid"
+]
+},
+{
+"use": "Zangbundel",
+"repo": "pe1mew/Zangbundel",
+"desc": "Sing together at the campfire. Lyrics over Bluetooth, no internet needed.",
 "tags": [
 "mobile"
 ],
@@ -107609,9 +107922,9 @@
 ]
 },
 {
-"use": "Flux News",
+"use": "FluxNews",
 "repo": "KevinCFechtel/FluxNews",
-"desc": "Newsreader for miniflux backend",
+"desc": "Privacy-first news reader and podcast player for Miniflux",
 "tags": [
 "mobile"
 ],
@@ -107842,7 +108155,7 @@
 },
 {
 "use": "Harp",
-"url": "https://git.sr.ht/~lepisma/harp-kmp",
+"url": "https://gitlab.com/lepisma/harp-kmp",
 "desc": "Private on-device Personal Health Record Application",
 "tags": [
 "mobile"
@@ -108206,18 +108519,6 @@
 "flathub"
 ],
 "desc_tr": "Lifeograph girişlerden veri-binası inşa eden çok-platformlu bir not tutma programıdır"
-},
-{
-"use": "Liferea",
-"repo": "lwindolf/liferea",
-"desc": "Keep up with your feeds",
-"tags": [
-"desktop"
-],
-"cat": "notlar",
-"src": [
-"flathub"
-]
 },
 {
 "use": "Lift",
@@ -108857,6 +109158,18 @@
 "cat": "notlar",
 "src": [
 "homebrew"
+]
+},
+{
+"use": "Nook",
+"repo": "prit-007/nook",
+"desc": "Private, local-first notes, encrypted on your device. No account. No cloud.",
+"tags": [
+"mobile"
+],
+"cat": "notlar",
+"src": [
+"f-droid"
 ]
 },
 {
@@ -109515,7 +109828,7 @@
 },
 {
 "use": "Raven",
-"repo": "ksh-b/raven",
+"repo": "eravenhub/raven",
 "desc": "This app uses APIs and web scraping to fetch news articles.",
 "tags": [
 "mobile"
@@ -109785,6 +110098,18 @@
 "use": "Schussel",
 "repo": "fmayer/schussel",
 "desc": "Bluetooth-triggered checklists that remind you of what you forgot.",
+"tags": [
+"mobile"
+],
+"cat": "notlar",
+"src": [
+"f-droid"
+]
+},
+{
+"use": "Scripta",
+"repo": "rizzonicola/Scripta",
+"desc": "Local-first Markdown notes with optional self-hosted sync",
 "tags": [
 "mobile"
 ],
@@ -110813,18 +111138,6 @@
 "cat": "ofis",
 "src": [
 "awesome-selfhosted"
-]
-},
-{
-"use": "Brailliac: Braille Keyboard",
-"repo": "Brailliac/BrailleKeyboard",
-"desc": "System keyboard based on a Braille cell!",
-"tags": [
-"mobile"
-],
-"cat": "ofis",
-"src": [
-"f-droid"
 ]
 },
 {
@@ -114063,6 +114376,18 @@
 ]
 },
 {
+"use": "Thenfold",
+"repo": "Mcpasi/Thenfold",
+"desc": "Offline journal with photos, version history and reflections",
+"tags": [
+"mobile"
+],
+"cat": "ofis",
+"src": [
+"f-droid"
+]
+},
+{
 "use": "ThiefMD",
 "repo": "kmwallio/thiefmd",
 "desc": "The markdown editor worth stealing",
@@ -115501,18 +115826,6 @@
 "use": "MelonDS",
 "repo": "melonDS-emu/melonDS",
 "desc": "Nintendo DS and DSi emulator",
-"tags": [
-"desktop"
-],
-"cat": "oyun",
-"src": [
-"flathub"
-]
-},
-{
-"use": "MGBA",
-"repo": "mgba-emu/mgba",
-"desc": "Nintendo Game Boy Advance Emulator",
 "tags": [
 "desktop"
 ],
@@ -118533,7 +118846,8 @@
 "cat": "phone",
 "src": [
 "flathub"
-]
+],
+"desc_tr": "Linux için Android Yansıtma Aracı"
 },
 {
 "use": "AutoDND",
@@ -118772,14 +119086,15 @@
 {
 "use": "Blocker",
 "repo": "lihenggui/blocker",
-"desc": "A component controller for Android applications",
+"desc": "Control Android app components, SDK trackers, and background wakeups.",
 "tags": [
 "mobile"
 ],
 "cat": "phone",
 "src": [
 "f-droid"
-]
+],
+"desc_tr": "Android uygulama bileşenlerini, SDK izleyicileri ve uyanmaları kontrol edin."
 },
 {
 "use": "Blue Line Console",
@@ -118797,6 +119112,18 @@
 "use": "BoshiamyIME (IgG Input Method)",
 "repo": "Solo-man-IGG/IgG-BoshiamyIME",
 "desc": "Fully offline open-source Boshiamy IME",
+"tags": [
+"mobile"
+],
+"cat": "phone",
+"src": [
+"f-droid"
+]
+},
+{
+"use": "Brailliac: Braille Keyboard",
+"repo": "Brailliac/BrailleKeyboard",
+"desc": "System keyboard based on a Braille cell!",
 "tags": [
 "mobile"
 ],
@@ -119040,6 +119367,18 @@
 "use": "Chairlock",
 "url": "https://bitbucket.org/oF2pks/chairlock/src/HEAD",
 "desc": "Complete onboard _permissions explorer & summary.",
+"tags": [
+"mobile"
+],
+"cat": "phone",
+"src": [
+"f-droid"
+]
+},
+{
+"use": "ChargeWatt",
+"repo": "gininaba/ChargeWatt",
+"desc": "Real-time charging wattage meter, session logger, and charger comparator",
 "tags": [
 "mobile"
 ],
@@ -120703,14 +121042,15 @@
 {
 "use": "KeepADB",
 "repo": "m00sfett/KeepADB",
-"desc": "Keep Wifi-ADB active and toggle it from a tile or widget",
+"desc": "Toggle Wifi-ADB from a tile or widget and keep it on across restarts",
 "tags": [
 "mobile"
 ],
 "cat": "phone",
 "src": [
 "f-droid"
-]
+],
+"desc_tr": "Kablosuz hata ayıklamayı kutucuk veya widget ile açıp kapatın"
 },
 {
 "use": "KeliBoard",
@@ -121406,6 +121746,18 @@
 "use": "Mondstern Acrylic Icons",
 "url": "https://codeberg.org/mondstern/AndroidAcrylicIconPack",
 "desc": "Mondstern's acrylic art as an Android icon pack",
+"tags": [
+"mobile"
+],
+"cat": "phone",
+"src": [
+"f-droid"
+]
+},
+{
+"use": "MPx Player",
+"repo": "mohammedbakri123/MPx-player",
+"desc": "Free, open-source local & network media player for Android, powered by mpv.",
 "tags": [
 "mobile"
 ],
@@ -122305,6 +122657,18 @@
 ]
 },
 {
+"use": "Plektra",
+"repo": "pkb-rocks/plektra",
+"desc": "Open-source Android keyboard for devices with physical keys.",
+"tags": [
+"mobile"
+],
+"cat": "phone",
+"src": [
+"f-droid"
+]
+},
+{
 "use": "Plus Plus Battery",
 "repo": "dijia1124/plusplusbattery",
 "desc": "Real-time battery stats & health estimator for OnePlus/Oppo/Realme phones",
@@ -122929,6 +123293,18 @@
 "desc_tr": "Metin iletileri göndererek aygıtınızı kontrol edin"
 },
 {
+"use": "Simple YMD",
+"repo": "eylenburg/simpleymd",
+"desc": "Homescreen widget: label and years, months, days since or until a date",
+"tags": [
+"mobile"
+],
+"cat": "phone",
+"src": [
+"f-droid"
+]
+},
+{
 "use": "skip",
 "repo": "skiptools/skip",
 "desc": "Tool for building Swift apps for Android",
@@ -123330,20 +123706,7 @@
 ]
 },
 {
-"use": "SuperFreezZ: App stopper",
-"url": "https://gitlab.com/SuperFreezZ/SuperFreezZ",
-"desc": "Entirely freeze all background activities of apps.",
-"tags": [
-"mobile"
-],
-"cat": "phone",
-"src": [
-"f-droid"
-],
-"desc_tr": "Uygulamaların tüm arka plan etkinliklerini tamamen dondurun."
-},
-{
-"use": "Supernova Launcher",
+"use": "Super Launcher",
 "repo": "tanujnotes/Supernova",
 "desc": "A deeply customizable home screen with gestures, folders, widgets and a feed.",
 "tags": [
@@ -123355,16 +123718,17 @@
 ]
 },
 {
-"use": "SynSound",
-"repo": "Neurosyn-Dev/SYNSOUND",
-"desc": "Android WebView client for SynSound's hosted acoustic-analysis service",
+"use": "SuperFreezZ: App stopper",
+"url": "https://gitlab.com/SuperFreezZ/SuperFreezZ",
+"desc": "Entirely freeze all background activities of apps.",
 "tags": [
 "mobile"
 ],
 "cat": "phone",
 "src": [
 "f-droid"
-]
+],
+"desc_tr": "Uygulamaların tüm arka plan etkinliklerini tamamen dondurun."
 },
 {
 "use": "SysReadout Launcher",
@@ -123443,6 +123807,18 @@
 "use": "Text Torch",
 "repo": "mileskrell/text-torch",
 "desc": "Shine a light on your texting behavior",
+"tags": [
+"mobile"
+],
+"cat": "phone",
+"src": [
+"f-droid"
+]
+},
+{
+"use": "Texto",
+"repo": "Addymore/Texto",
+"desc": "SMS and MMS with personal themes, private conversations and spam rules",
 "tags": [
 "mobile"
 ],
@@ -123638,14 +124014,15 @@
 {
 "use": "TV Remote",
 "repo": "erenseymen/android-tv-remote",
-"desc": "Control an Android TV over the network via ADB",
+"desc": "Control an Android TV over the network",
 "tags": [
 "desktop"
 ],
 "cat": "phone",
 "src": [
 "flathub"
-]
+],
+"desc_tr": "Android TV'yi ağ üzerinden kontrol edin"
 },
 {
 "use": "Universal Installer",
@@ -124621,6 +124998,18 @@
 ]
 },
 {
+"use": "Concentré",
+"repo": "vjousse/concentre",
+"desc": "Pomodoro style focus timer",
+"tags": [
+"desktop"
+],
+"cat": "proje",
+"src": [
+"flathub"
+]
+},
+{
 "use": "Constanza - Good habits",
 "repo": "jorgejiro/constanza-android",
 "desc": "Habit reminders you answer without opening the app. No cloud, no ads.",
@@ -124654,6 +125043,18 @@
 "cat": "proje",
 "src": [
 "flathub"
+]
+},
+{
+"use": "Countersink",
+"repo": "SuperDaveOrg/Countersink",
+"desc": "A tally counter that keeps count of anything. No ads, no account, no internet.",
+"tags": [
+"mobile"
+],
+"cat": "proje",
+"src": [
+"f-droid"
 ]
 },
 {
@@ -124757,6 +125158,18 @@
 "use": "Drink Water!",
 "repo": "jorgejiro/bebe-agua-android",
 "desc": "Track water intake and get timely reminders. No accounts or ads.",
+"tags": [
+"mobile"
+],
+"cat": "proje",
+"src": [
+"f-droid"
+]
+},
+{
+"use": "DriveTime - Driving Log for young drivers",
+"repo": "baghaii/DriveTime",
+"desc": "Keep a log of driving excursions to acquire the hours needed for your license.",
 "tags": [
 "mobile"
 ],
@@ -125996,7 +126409,7 @@
 {
 "use": "Rowtine",
 "repo": "alxia0/rowtine",
-"desc": "Knitting and crochet app: patterns, stash, counters. Offline and free.",
+"desc": "Patterns, yarn, counters. Offline, no account",
 "tags": [
 "mobile"
 ],
@@ -126083,18 +126496,6 @@
 "use": "Self Attendance Tracker",
 "repo": "rahul-gill/Self-Attendance-Tracker",
 "desc": "Attendance Tracker for students with focus on UI and usability",
-"tags": [
-"mobile"
-],
-"cat": "proje",
-"src": [
-"f-droid"
-]
-},
-{
-"use": "Setwork",
-"repo": "itsfaraz/Setwork",
-"desc": "AI-powered notes, smart task scheduling, and learning cards in one place",
 "tags": [
 "mobile"
 ],
@@ -126340,18 +126741,6 @@
 "use": "TEA Autonomia",
 "repo": "alunoadsnoite/tea-mvp",
 "desc": "Offline routines, crisis communication and regulation tools for autistic adults",
-"tags": [
-"mobile"
-],
-"cat": "proje",
-"src": [
-"f-droid"
-]
-},
-{
-"use": "TEA Kids",
-"repo": "alunoadsnoite/tea-mvp-childs",
-"desc": "Visual routines, emotion check-ins and calming activities",
 "tags": [
 "mobile"
 ],
@@ -126658,7 +127047,7 @@
 {
 "use": "Trayzero: GTD Task Manager",
 "repo": "roman10/trayzero",
-"desc": "GTD inbox and task manager. Capture, clarify and review offline. No account.",
+"desc": "GTD inbox and weekly review. Work offline and sync tasks without an account.",
 "tags": [
 "mobile"
 ],
@@ -126778,7 +127167,7 @@
 {
 "use": "Visual Routines",
 "repo": "oikumene-works/visual-routines",
-"desc": "Create and follow calm visual routines one step at a time",
+"desc": "Follow everyday routines one step at a time and pick up where you left off",
 "tags": [
 "mobile"
 ],
@@ -127084,7 +127473,7 @@
 {
 "use": "AndBible: Bible Study",
 "repo": "AndBible/and-bible",
-"desc": "Powerful Bible study toolkit: commentaries, bookmarks, notes, AI tools",
+"desc": "Offline Bible study: parallel Bibles, Strong's, commentaries, notes and sync",
 "tags": [
 "mobile"
 ],
@@ -127092,7 +127481,7 @@
 "src": [
 "f-droid"
 ],
-"desc_tr": "Güçlü Kutsal Kitap çalışma seti: yorumlar, yer imleri, notlar, YZ"
+"desc_tr": "Çevrimdışı Kutsal Kitap çalışması: paralel çeviriler, Strong, yorumlar, notlar"
 },
 {
 "use": "Anecdote",
@@ -127252,6 +127641,18 @@
 "cat": "reading",
 "src": [
 "f-droid"
+]
+},
+{
+"use": "Audiobookshelf",
+"repo": "audiobookshelf/audiobookshelf",
+"desc": "Audiobook and podcast server. It streams all audio formats, keeps and syncs progress across devices. Comes with apps for Android and iOS.",
+"tags": [
+"self-host"
+],
+"cat": "reading",
+"src": [
+"awesome-selfhosted"
 ]
 },
 {
@@ -127531,9 +127932,9 @@
 ]
 },
 {
-"use": "Calibre-Web-Companion",
+"use": "Calibre Web Companion",
 "repo": "doen1el/calibre-web-companion",
-"desc": "Unofficial companion app for calibre web (automated)",
+"desc": "Unofficial app for Calibre-Web, Calibre-Web Automated, calibre and OPDS",
 "tags": [
 "mobile"
 ],
@@ -127897,7 +128298,7 @@
 "desc_tr": "E-kitapları şık biçimde okuyun"
 },
 {
-"use": "Fossify Documents Beta",
+"use": "Fossify Documents",
 "repo": "FossifyOrg/Documents",
 "desc": "Read PDF, DOCX, text, Markdown, CSV and HTML files privately and offline.",
 "tags": [
@@ -128457,7 +128858,7 @@
 {
 "use": "Linux Command Library",
 "repo": "SimonSchubert/LinuxCommandLibrary",
-"desc": "9408 manual pages, 30 basic categories and a bunch of general terminal tips.",
+"desc": "9608 manual pages, 30 basic categories and a bunch of general terminal tips.",
 "tags": [
 "mobile"
 ],
@@ -129689,7 +130090,7 @@
 {
 "use": "Thirukkural Daily Widget",
 "repo": "Abez-B/thirukkural-daily-widget-",
-"desc": "A beautiful, minimal daily Thirukkural flashcard widget.",
+"desc": "Daily Thirukkural widget. Offline. Open source. Beautiful.",
 "tags": [
 "mobile"
 ],
@@ -130252,7 +130653,7 @@
 {
 "use": "Ausha",
 "repo": "aaxis-em/ausha",
-"desc": "Listen to your computer's audio on your phone over Wi-Fi",
+"desc": "Phone as headset for Linux: two-way audio over Wi-Fi",
 "tags": [
 "mobile"
 ],
@@ -130470,7 +130871,7 @@
 },
 {
 "use": "Byte",
-"repo": "ellie-commons/byte",
+"repo": "alainm23/byte",
 "desc": "Rediscover your music",
 "tags": [
 "desktop"
@@ -131216,7 +131617,7 @@
 {
 "use": "Felicity Music Player (Trial)",
 "repo": "Hamza417/Felicity",
-"desc": "Lossless FLAC & MP3 audio with Parametric EQ, Milkdrop visuals, and lyrics.",
+"desc": "USB DAC, Lossless Audio with Parametric EQ, Milkdrop, and Lyrics.",
 "tags": [
 "mobile"
 ],
@@ -131387,7 +131788,7 @@
 {
 "use": "Fracture",
 "repo": "parker-bryce-andrew/fracture",
-"desc": "Fracture windows then resize, modify, and use shaders with the fractured selection.",
+"desc": "Picture in picture for any application. Fracture windows then resize, modify, and use shaders with the fragments.",
 "tags": [
 "desktop"
 ],
@@ -131872,7 +132273,7 @@
 {
 "use": "Leggio",
 "repo": "MrGilfy/leggio",
-"desc": "Your digital music stand",
+"desc": "Read your sheet music",
 "tags": [
 "desktop"
 ],
@@ -133610,6 +134011,18 @@
 ]
 },
 {
+"use": "Reprise",
+"repo": "marvinbaudach/reprise",
+"desc": "Play and browse your own music library. No ads, no tracking, no account.",
+"tags": [
+"mobile"
+],
+"cat": "ses",
+"src": [
+"f-droid"
+]
+},
+{
 "use": "Resonance",
 "repo": "nate-xyz/resonance",
 "desc": "Harmonize your listening experience",
@@ -134380,6 +134793,18 @@
 ]
 },
 {
+"use": "Stringlings",
+"repo": "jameshowison/violin_practice_companion",
+"desc": "Practice help for beginner violin: fingerings, playback, recordings and a tuner",
+"tags": [
+"mobile"
+],
+"cat": "ses",
+"src": [
+"f-droid"
+]
+},
+{
 "use": "Sublaky",
 "repo": "pelikano3491/sublaky",
 "desc": "Local music player with a cassette design and audio spectrum",
@@ -134503,6 +134928,18 @@
 "use": "SyncRecord",
 "repo": "PadraicMCE/SyncRecord_fdroid",
 "desc": "Create synchronised ad-hoc microphone arrays using multiple smartphones.",
+"tags": [
+"mobile"
+],
+"cat": "ses",
+"src": [
+"f-droid"
+]
+},
+{
+"use": "SynSound",
+"repo": "Neurosyn-Dev/SYNSOUND",
+"desc": "Record, monitor, analyze and enhance audio with advanced sound tools.",
 "tags": [
 "mobile"
 ],
@@ -135603,6 +136040,19 @@
 ]
 },
 {
+"use": "Bazaar",
+"url": "https://gitlab.gnome.org/World/bazaar",
+"desc": "Discover and install apps",
+"tags": [
+"desktop"
+],
+"cat": "sistem",
+"src": [
+"flathub"
+],
+"desc_tr": "Uygulamaları keşfet ve kur"
+},
+{
 "use": "bcftools",
 "repo": "samtools/bcftools",
 "desc": "Tools for BCF/VCF files and variant calling from samtools",
@@ -135831,6 +136281,18 @@
 "cat": "sistem",
 "src": [
 "homebrew"
+]
+},
+{
+"use": "Cautes",
+"repo": "leinardi/cautes",
+"desc": "Stress-test processor and memory",
+"tags": [
+"desktop"
+],
+"cat": "sistem",
+"src": [
+"flathub"
 ]
 },
 {
@@ -136111,6 +136573,18 @@
 "cat": "sistem",
 "src": [
 "homebrew"
+]
+},
+{
+"use": "Contour",
+"repo": "Chronosauros/contour",
+"desc": "Parametric EQ for your USB DAC. Pick a profile, hold to send.",
+"tags": [
+"mobile"
+],
+"cat": "sistem",
+"src": [
+"f-droid"
 ]
 },
 {
@@ -140761,19 +141235,6 @@
 ]
 },
 {
-"use": "TalkBack",
-"repo": "google/talkback",
-"desc": "Accessibility improvements",
-"tags": [
-"mobile"
-],
-"cat": "sistem",
-"src": [
-"f-droid"
-],
-"desc_tr": "Erişilebilirlik iyileştirmeleri"
-},
-{
 "use": "Tap 'n' Turn",
 "repo": "gabm/TapAndTurn",
 "desc": "Confirm before the screen orientation gets applied",
@@ -141212,7 +141673,7 @@
 {
 "use": "vcfexpress",
 "repo": "brentp/vcfexpress",
-"desc": "Filter and format VCF/BCF files with Lua expressions",
+"desc": "Filter and format VCF/BCF files with JavaScript expressions",
 "tags": [
 "cli"
 ],
@@ -143232,8 +143693,8 @@
 },
 {
 "use": "ColorSmith",
-"repo": "keshavbhatt/colorsmith",
-"desc": "Professional color picker, gradient maker, and palette manager",
+"repo": "keshavbhatt/ColorSmith",
+"desc": "Color picker and palette maker",
 "tags": [
 "desktop"
 ],
@@ -144073,7 +144534,7 @@
 {
 "use": "Barakah",
 "repo": "ismo-lab/barakah",
-"desc": "Prayer times, Qibla, Quran, duas, Hijri calendar - offline",
+"desc": "Prayer times, Qibla, Quran, duas and more - offline",
 "tags": [
 "mobile"
 ],
@@ -144143,19 +144604,6 @@
 "src": [
 "flathub"
 ]
-},
-{
-"use": "Bazaar",
-"url": "https://gitlab.gnome.org/World/bazaar",
-"desc": "Discover and install apps",
-"tags": [
-"desktop"
-],
-"cat": "utility",
-"src": [
-"flathub"
-],
-"desc_tr": "Uygulamaları keşfet ve kur"
 },
 {
 "use": "Bazecor",
@@ -144496,7 +144944,7 @@
 {
 "use": "Cofi - Brew Timer",
 "repo": "rozPierog/Cofi",
-"desc": "Open-source coffee timer. Easy-to-use interface. Perfect cup every time!",
+"desc": "Open-source coffee timer. Built to make your mornings easier!",
 "tags": [
 "mobile"
 ],
@@ -144528,18 +144976,6 @@
 "cat": "utility",
 "src": [
 "f-droid"
-]
-},
-{
-"use": "Concentré",
-"repo": "vjousse/concentre",
-"desc": "Focus timer with rounds and breaks",
-"tags": [
-"desktop"
-],
-"cat": "utility",
-"src": [
-"flathub"
 ]
 },
 {
@@ -144631,7 +145067,7 @@
 {
 "use": "Cyclic Alarms",
 "repo": "pramodbeema/cyclic-alarms",
-"desc": "Alarm app for shift schedules — repeats every N days, not just weekly",
+"desc": "Cyclic & shift alarms with groups, skip dates, timers, stopwatch & reminders.",
 "tags": [
 "mobile"
 ],
@@ -145454,13 +145890,11 @@
 "repo": "claration/Impactor",
 "desc": "Easily sideload apps",
 "tags": [
-"cli",
 "desktop"
 ],
 "cat": "utility",
 "src": [
-"flathub",
-"homebrew"
+"flathub"
 ]
 },
 {
@@ -145972,6 +146406,18 @@
 "use": "MotionLock",
 "url": "https://gitlab.com/divested-mobile/motionlock",
 "desc": "Keeps your device locked",
+"tags": [
+"mobile"
+],
+"cat": "utility",
+"src": [
+"f-droid"
+]
+},
+{
+"use": "Muajjin",
+"repo": "MuslimTechnician/muajjin",
+"desc": "Open source, privacy-focused, offline-first Salat & Saum times companion.",
 "tags": [
 "mobile"
 ],
@@ -146958,18 +147404,6 @@
 "desc_tr": "GTK ile hazırlanmış hızlı okuma yazılımı: Koşar gibi okuyun!"
 },
 {
-"use": "StardropForked",
-"repo": "Adda0/Stardrop",
-"desc": "Unofficial fork of Stardrop",
-"tags": [
-"desktop"
-],
-"cat": "utility",
-"src": [
-"flathub"
-]
-},
-{
 "use": "Starting Line — 5K & 10K Runs",
 "repo": "AnalogGhost/c2k",
 "desc": "Offline beginner running coach for 5K and 10K, with hands-free voice cues.",
@@ -147105,6 +147539,19 @@
 "src": [
 "flathub"
 ]
+},
+{
+"use": "TalkBack",
+"repo": "google/talkback",
+"desc": "Accessibility improvements",
+"tags": [
+"mobile"
+],
+"cat": "utility",
+"src": [
+"f-droid"
+],
+"desc_tr": "Erişilebilirlik iyileştirmeleri"
 },
 {
 "use": "Tauno Serial Plotter",
@@ -149028,7 +149475,7 @@
 {
 "use": "PipePipe",
 "repo": "InfinityLoop1308/PipePipe",
-"desc": "A FLOSS Android app to let you browse YouTube, NicoNico and BiliBili freely.",
+"desc": "A customizable streaming client for YouTube, BiliBili, NicoNico and more",
 "tags": [
 "mobile"
 ],
@@ -149937,18 +150384,6 @@
 "desc_tr": "Kurulu Uygulamaları Yedekleyin Ve Geri Yükleyin"
 },
 {
-"use": "BombVault",
-"repo": "junkerderprovinz/bombvault",
-"desc": "Watch and open the BombVault backup servers you run yourself.",
-"tags": [
-"mobile"
-],
-"cat": "yedek",
-"src": [
-"f-droid"
-]
-},
-{
 "use": "bup",
 "repo": "bup/bup",
 "desc": "Backup tool",
@@ -150056,6 +150491,19 @@
 "src": [
 "homebrew"
 ]
+},
+{
+"use": "Fwbackups",
+"repo": "stewartadam/fwbackups",
+"desc": "A feature-rich, user-friendly backup program",
+"tags": [
+"desktop"
+],
+"cat": "yedek",
+"src": [
+"flathub"
+],
+"desc_tr": "Özellik dolu, kullanıcı dostu bir yedekleme programı"
 },
 {
 "use": "gickup",

@@ -6,27 +6,27 @@
 
 | Name | What it does | Instead of | Stars | License | Type |
 |---|---|---|--:|---|---|
-| [**Stirling PDF**](https://github.com/Stirling-Tools/Stirling-PDF) ★ | Merge, split, OCR, sign, compress: 50+ PDF operations. | Adobe Acrobat Pro | 99.4k | Other | `W` `SH` |
-| [**Tesseract**](https://github.com/tesseract-ocr/tesseract) ★ | OCR engine for 100+ languages. | ABBYY FineReader | 78k | Apache-2.0 | `CLI` |
+| [**Stirling PDF**](https://github.com/Stirling-Tools/Stirling-PDF) ★ | Merge, split, OCR, sign, compress: 50+ PDF operations. | Adobe Acrobat Pro | 100.1k | Other | `W` `SH` |
+| [**Tesseract**](https://github.com/tesseract-ocr/tesseract) ★ | OCR engine for 100+ languages. | ABBYY FineReader | 78.1k | Apache-2.0 | `CLI` |
 | [**reveal.js**](https://github.com/hakimel/reveal.js) ★ | HTML presentation framework with transitions and speaker notes. | PowerPoint, Prezi | 72.8k | MIT | `W` |
-| [**Slidev**](https://github.com/slidevjs/slidev) ★ | Developer-friendly presentations in Markdown. | PowerPoint, Keynote | 49.9k | MIT | `CLI` `W` |
+| [**Slidev**](https://github.com/slidevjs/slidev) ★ | Developer-friendly presentations in Markdown. | PowerPoint, Keynote | 50k | MIT | `CLI` `W` |
 | [**OCRmyPDF**](https://github.com/ocrmypdf/OCRmyPDF) ★ | Adds a searchable text layer to scanned PDFs. | Acrobat OCR, ABBYY FineReader | 35.6k | MPL-2.0 | `CLI` |
-| [**officecli**](https://github.com/iOfficeAI/OfficeCLI) | Read, edit, and automate Office documents (.docx, .xlsx, .pptx) | — | 34.2k | Apache-2.0 | `CLI` |
+| [**officecli**](https://github.com/iOfficeAI/OfficeCLI) | Read, edit, and automate Office documents (.docx, .xlsx, .pptx) | — | 34.4k | Apache-2.0 | `CLI` |
 | [**glow**](https://github.com/charmbracelet/glow) | Render markdown on the CLI | — | 28.5k | MIT | `CLI` |
 | [**mdbook**](https://github.com/rust-lang/mdBook) | Create modern online books from Markdown files | — | 22.4k | MPL-2.0 | `CLI` |
 | [**DocuSeal**](https://github.com/docusealco/docuseal) ★ | Form filling and e-signatures. | DocuSign | 19.4k | AGPL-3.0 | `W` `SH` |
 | [**Etherpad**](https://github.com/ether/etherpad) ★ | Real-time collaborative text editing. | Google Docs (shared notes) | 18.7k | Apache-2.0 | `W` `SH` |
-| [**SumatraPDF**](https://github.com/sumatrapdfreader/sumatrapdf) ★ | Very lightweight PDF/EPUB reader (Windows). | Adobe Acrobat Reader | 18.3k | GPL-3.0 | `D` |
-| [**BentoPDF**](https://github.com/alam00000/bentopdf) | Powerful, privacy-first, client-side PDF toolkit that allows you to manipulate, edit, merge, and process PDF files directly in your browser. | — | 16.8k | AGPL-3.0 | `SH` |
+| [**SumatraPDF**](https://github.com/sumatrapdfreader/sumatrapdf) ★ | Very lightweight PDF/EPUB reader (Windows). | Adobe Acrobat Reader | 18.4k | GPL-3.0 | `D` |
+| [**BentoPDF**](https://github.com/alam00000/bentopdf) | Powerful, privacy-first, client-side PDF toolkit that allows you to manipulate, edit, merge, and process PDF files directly in your browser. | — | 16.9k | AGPL-3.0 | `SH` |
 | [**yq**](https://github.com/mikefarah/yq) | Process YAML, JSON, XML, CSV and properties documents from the CLI | — | 16.5k | MIT | `CLI` |
 | [**Documenso**](https://github.com/documenso/documenso) ★ | Electronic signature platform. | DocuSign, Adobe Sign | 16.2k | AGPL-3.0 | `W` `SH` |
-| [**Gotenberg**](https://github.com/gotenberg/gotenberg) | Developer-friendly API to interact with powerful tools like Chromium and LibreOffice for converting numerous document formats (HTML, Markdown, Word, Excel, etc.) into PDF files, and more. | — | 13.8k | MIT | `SH` |
+| [**Gotenberg**](https://github.com/gotenberg/gotenberg) | Developer-friendly API to interact with powerful tools like Chromium and LibreOffice for converting numerous document formats (HTML, Markdown, Word, Excel, etc.) into PDF files, and more. | — | 13.9k | MIT | `SH` |
 | [**Zeal**](https://github.com/zealdocs/zeal) | Your offline reference library | — | 12.9k | GPL-3.0 | `D` |
-| [**Grist**](https://github.com/gristlabs/grist-core) ★ | Spreadsheet with formulas meets relational database. | Excel (data analysis) | 12.2k | Apache-2.0 | `W` `SH` |
+| [**Grist**](https://github.com/gristlabs/grist-core) ★ | Spreadsheet with formulas meets relational database. | Excel (data analysis) | 12.3k | Apache-2.0 | `W` `SH` |
 | [**slides**](https://github.com/maaslalani/slides) | Terminal based presentation tool | — | 11.7k | MIT | `CLI` |
 | [**Sioyek**](https://github.com/ahrm/sioyek) | PDF viewer designed for reading research papers and technical books | — | 10.1k | GPL-3.0 | `D` |
 | [**miller**](https://github.com/johnkerl/miller) | Like sed, awk, cut, join & sort for name-indexed data such as CSV | — | 10.1k | Other | `CLI` |
-| [**pdfcpu**](https://github.com/pdfcpu/pdfcpu) | PDF processor written in Go | — | 8.9k | Apache-2.0 | `CLI` |
+| [**pdfcpu**](https://github.com/pdfcpu/pdfcpu) | PDF processor written in Go | — | 9k | Apache-2.0 | `CLI` |
 | [**dasel**](https://github.com/TomWright/dasel) | JSON, YAML, TOML, XML, and CSV query and modification tool | — | 8.2k | MIT | `CLI` |
 | [**CryptPad**](https://github.com/cryptpad/cryptpad) | Collaboration suite built to enable collaboration, synchronizing changes to documents in real time. | — | 8.2k | AGPL-3.0 | `SH` |
 | [**HedgeDoc**](https://github.com/hedgedoc/hedgedoc) ★ | Collaborative Markdown notes and slides. | Google Docs (Markdown) | 7.6k | AGPL-3.0 | `W` `SH` |
@@ -41,7 +41,7 @@
 | [**mdp**](https://github.com/visit1985/mdp) | Command-line based markdown presentation tool | — | 5.3k | GPL-3.0 | `CLI` |
 | [**NAPS2**](https://github.com/cyanfish/naps2) | Scan documents to PDF and more | — | 5k | Other | `D` |
 | [**Trime**](https://github.com/osfans/trime) | Chinese IME with Rime Input Method Engine | — | 4.9k | GPL-3.0 | `Mob` |
-| [**LibreOffice**](https://github.com/LibreOffice/core) ★ | Writer, Calc, Impress, Draw; OOXML-compatible, ODF-native. | Microsoft Office | 4.8k | GPL-3.0 | `D` |
+| [**LibreOffice**](https://github.com/LibreOffice/core) ★ | Writer, Calc, Impress, Draw; OOXML-compatible, ODF-native. | Microsoft Office | 4.9k | GPL-3.0 | `D` |
 | [**xan**](https://github.com/medialab/xan) | CSV CLI magician written in Rust | — | 4.6k | Unlicense | `CLI` |
 | [**diff-pdf**](https://github.com/vslavik/diff-pdf) | Visually compare two PDF files | — | 4.4k | GPL-2.0 | `CLI` |
 | [**csvlens**](https://github.com/YS-L/csvlens) | Command-line csv viewer | — | 4.1k | MIT | `CLI` |
@@ -50,18 +50,18 @@
 | [**doxx**](https://github.com/bgreenwell/doxx) | Terminal document viewer for .docx files | — | 3.8k | MIT | `CLI` |
 | [**TeXstudio**](https://github.com/texstudio-org/texstudio) | Craft beautiful LaTeX documents | — | 3.8k | GPL-3.0 | `D` |
 | [**Helio**](https://github.com/helio-fm/helio-sequencer) | Music sequencer, designed to be used on all major platforms | — | 3.6k | GPL-3.0 | `Mob` |
-| [**Zathura**](https://github.com/pwmt/zathura) | Minimalistic document viewer | — | 3.4k | Zlib | `D` |
-| [**Collabora Online**](https://github.com/CollaboraOnline/online) ★ | LibreOffice-based web office, integrates with Nextcloud. | Microsoft 365 | 3.4k | Other | `W` `SH` |
+| [**Zathura**](https://github.com/pwmt/zathura) | Minimalistic document viewer | — | 3.5k | Zlib | `D` |
 | [**Unexpected Keyboard**](https://github.com/Julow/Unexpected-Keyboard) | Lightweight and privacy-conscious virtual keyboard for Android. | — | 3.4k | GPL-3.0 | `Mob` |
+| [**Collabora Online**](https://github.com/CollaboraOnline/online) ★ | LibreOffice-based web office, integrates with Nextcloud. | Microsoft 365 | 3.4k | Other | `W` `SH` |
 | [**TreeSheets**](https://github.com/aardappel/treesheets) | Free Form Data Organizer | — | 3.2k | Zlib | `D` |
 | [**tabiew**](https://github.com/shshemi/tabiew) | TUI to view and query tabular files (CSV,TSV, Parquet, etc.) | — | 3.2k | MIT | `CLI` |
 | [**SnapOtter**](https://github.com/snapotter-hq/SnapOtter) | Suite of 200+ web tools for converting and editing images, videos, audio and PDFs, including a layer-based image editor, OCR, transcription, background removal and batch processing pipelines. | SmallPDF, iLovePDF, CloudConvert | 3.1k | AGPL-3.0 | `SH` |
 | [**NormCap**](https://github.com/dynobo/normcap) | Capture text from any screen area | — | 2.8k | Other | `D` |
 | [**patat**](https://github.com/jaspervdj/patat) | Terminal-based presentations using Pandoc | — | 2.8k | GPL-2.0 | `CLI` |
-| [**leaf-markdown-viewer**](https://github.com/RivoLink/leaf) | Terminal Markdown previewer with a GUI-like experience | — | 2.6k | MIT | `CLI` |
 | [**OpenDeck**](https://github.com/nekename/OpenDeck) | Use stream controllers | — | 2.6k | GPL-3.0 | `D` |
-| [**Manuskript**](https://github.com/olivierkes/manuskript) | Write your masterpiece | — | 2.5k | GPL-3.0 | `D` |
+| [**leaf-markdown-viewer**](https://github.com/RivoLink/leaf) | Terminal Markdown previewer with a GUI-like experience | — | 2.6k | MIT | `CLI` |
 | [**Xed-Editor**](https://github.com/Xed-Editor/Xed-Editor) | Advanced Text Editor for Android | — | 2.5k | GPL-3.0 | `Mob` |
+| [**Manuskript**](https://github.com/olivierkes/manuskript) | Write your masterpiece | — | 2.5k | GPL-3.0 | `D` |
 | [**Docspell**](https://github.com/eikek/docspell) | Auto-tagging document organizer and archive. | — | 2.4k | AGPL-3.0 | `SH` |
 | [**sheets**](https://github.com/maaslalani/sheets) | Terminal based spreadsheet tool | — | 2.3k | MIT | `CLI` |
 | [**feishu2md**](https://github.com/Wsine/feishu2md) | Convert feishu/larksuite documents to markdown | — | 2.2k | MIT | `CLI` |
@@ -73,16 +73,16 @@
 | [**mdv**](https://github.com/axiros/terminal_markdown_viewer) | Styled terminal markdown viewer | — | 1.9k | Other | `CLI` |
 | [**sile**](https://github.com/sile-typesetter/sile) | Modern typesetting system inspired by TeX | — | 1.8k | MIT | `CLI` |
 | [**comrak**](https://github.com/kivikakk/comrak) | CommonMark + GFM compatible Markdown parser and renderer | — | 1.8k | Other | `CLI` |
-| [**markdown-toc**](https://github.com/jonschlinkert/markdown-toc) | Generate a markdown TOC (table of contents) with Remarkable | — | 1.8k | MIT | `CLI` |
 | [**mdq**](https://github.com/yshavit/mdq) | Like jq but for Markdown | — | 1.8k | Apache-2.0 | `CLI` |
+| [**markdown-toc**](https://github.com/jonschlinkert/markdown-toc) | Generate a markdown TOC (table of contents) with Remarkable | — | 1.8k | MIT | `CLI` |
 | [**Apache Solr**](https://github.com/apache/solr) | Enterprise search platform featuring full-text search, hit highlighting, faceted search, real-time indexing, dynamic clustering, and rich document (e.g., Word, PDF) handling. | — | 1.7k | Apache-2.0 | `SH` |
 | [**Protégé**](https://github.com/protegeproject/protege) | Ontology editing environment | — | 1.7k | Other | `D` |
 | [**ElectronMail**](https://github.com/vladimiry/ElectronMail) | Unofficial ProtonMail desktop app | — | 1.7k | GPL-3.0 | `D` |
-| [**Simple Keyboard**](https://github.com/rkkr/simple-keyboard) | An app for those who only need a keyboard and nothing more | — | 1.6k | Apache-2.0 | `Mob` |
 | [**mark**](https://github.com/kovetskiy/mark) | Sync your markdown files with Confluence pages | — | 1.6k | Apache-2.0 | `CLI` |
+| [**Simple Keyboard**](https://github.com/rkkr/simple-keyboard) | An app for those who only need a keyboard and nothing more | — | 1.6k | Apache-2.0 | `Mob` |
 | [**mask**](https://github.com/jacobdeichert/mask) | CLI task runner defined by a simple markdown file | — | 1.6k | MIT | `CLI` |
 | [**Okular**](https://github.com/KDE/okular) ★ | PDF, EPUB and DjVu viewing, annotation and signing. | Adobe Acrobat Reader, Foxit | 1.6k | — | `D` |
-| [**Xime IME**](https://github.com/ximeiorg/Xime) | A Rime-based Chinese IME for Wubi and Pinyin input | — | 1.5k | GPL-3.0 | `Mob` |
+| [**Xime IME**](https://github.com/ximeiorg/Xime) | A Rime-based Chinese IME for Wubi and Pinyin input | — | 1.6k | GPL-3.0 | `Mob` |
 | [**md4c**](https://github.com/mity/md4c) | C Markdown parser. Fast. SAX-like interface | — | 1.5k | MIT | `CLI` |
 | [**xc**](https://github.com/joerdav/xc) | Markdown defined task runner | — | 1.4k | MIT | `CLI` |
 | [**inlyne**](https://github.com/Inlyne-Project/inlyne) | GPU powered yet browserless tool to help you quickly view markdown files | — | 1.4k | MIT | `CLI` |
@@ -95,7 +95,7 @@
 | [**deck**](https://github.com/k1LoW/deck) | Creates slide deck using Markdown and Google Slides | — | 1.3k | MIT | `CLI` |
 | [**Minder**](https://github.com/phase1geo/minder) | Create, develop and visualize your ideas | — | 1.2k | GPL-3.0 | `D` |
 | [**csvtk**](https://github.com/shenwei356/csvtk) | Cross-platform, efficient and practical CSV/TSV toolkit in Golang | — | 1.2k | MIT | `CLI` |
-| [**Euro-Office**](https://github.com/Euro-Office/DesktopEditors) | Edit documents, spreadsheets, presentations and PDFs | — | 1.1k | AGPL-3.0 | `D` |
+| [**Euro-Office**](https://github.com/Euro-Office/DesktopEditors) | Edit documents, spreadsheets, presentations and PDFs | — | 1.2k | AGPL-3.0 | `D` |
 | [**DSpace**](https://github.com/DSpace/DSpace) | Turnkey repository application providing durable access to digital resources. | — | 1.1k | BSD-3-Clause | `SH` |
 | [**evernote2md**](https://github.com/wormi4ok/evernote2md) | Convert Evernote .enex file to Markdown | — | 1.1k | MIT | `CLI` |
 | [**markdownlint-cli**](https://github.com/igorshubovych/markdownlint-cli) | CLI for Node.js style checker and lint tool for Markdown files | — | 1.1k | MIT | `CLI` |
@@ -107,167 +107,167 @@
 | [**markdownlint-cli2**](https://github.com/DavidAnson/markdownlint-cli2) | Fast, flexible, config-based cli for linting Markdown/CommonMark files | — | 1k | MIT | `CLI` |
 | [**hoedown**](https://github.com/hoedown/hoedown) | Secure Markdown processing (a revived fork of Sundown) | — | 995 | ISC | `CLI` |
 | [**mdless**](https://github.com/ttscoff/mdless) | Provides a formatted and highlighted view of Markdown files in Terminal | — | 983 | MIT | `CLI` |
-| [**OpenTasks**](https://github.com/dmfs/opentasks) | Keep track of your list of goals | — | 961 | Apache-2.0 | `Mob` |
-| [**unoserver**](https://github.com/unoconv/unoserver) | Server for file conversions with Libre Office | — | 948 | MIT | `CLI` |
+| [**OpenTasks**](https://github.com/dmfs/opentasks) | Keep track of your list of goals | — | 960 | Apache-2.0 | `Mob` |
+| [**unoserver**](https://github.com/unoconv/unoserver) | Server for file conversions with Libre Office | — | 947 | MIT | `CLI` |
 | [**tennis**](https://github.com/gurgeous/tennis) | Print stylish CSV tables in your terminal | — | 943 | MIT | `CLI` |
-| [**yorkie**](https://github.com/yorkie-team/yorkie) | Document store for collaborative applications | — | 933 | Apache-2.0 | `CLI` |
-| [**marmite**](https://github.com/rochacbruno/marmite) | Static Site Generator for Blogs using Markdown | — | 900 | AGPL-3.0 | `CLI` |
+| [**yorkie**](https://github.com/yorkie-team/yorkie) | Document store for collaborative applications | — | 934 | Apache-2.0 | `CLI` |
+| [**marmite**](https://github.com/rochacbruno/marmite) | Static Site Generator for Blogs using Markdown | — | 901 | AGPL-3.0 | `CLI` |
 | [**Marker**](https://github.com/fabiocolacio/Marker) | Powerful markdown editor for the GNOME desktop. | — | 868 | GPL-3.0 | `D` |
 | [**pdf-diff**](https://github.com/serhack/pdf-diff) | Tool for visualizing differences between two pdf files | — | 866 | MIT | `CLI` |
 | [**Colemak Mod-DH Keyboard**](https://github.com/ColemakMods/mod-dh) | The Colemak Mod-DH layout for physical keyboards connected via USB | — | 864 | CC0-1.0 | `Mob` |
-| [**pytr**](https://github.com/pytr-org/pytr) | Use TradeRepublic in terminal and mass download all documents | — | 841 | MIT | `CLI` |
-| [**Signature PDF**](https://github.com/24eme/signaturepdf) | Sign and manipulate PDFs with collaboration, organization, compression and metadata editing. | — | 841 | AGPL-3.0 | `SH` |
-| [**Hammer**](https://github.com/Darkrock-Studios/hammer-editor) | A simple tool for building stories. | — | 835 | MIT | `Mob` |
-| [**CircleToSearch App**](https://github.com/AKS-Labs/CircleToSearch) | CircleToSearch with multi search engine support for all android | — | 826 | GPL-3.0 | `Mob` |
+| [**pytr**](https://github.com/pytr-org/pytr) | Use TradeRepublic in terminal and mass download all documents | — | 844 | MIT | `CLI` |
+| [**Signature PDF**](https://github.com/24eme/signaturepdf) | Sign and manipulate PDFs with collaboration, organization, compression and metadata editing. | — | 840 | AGPL-3.0 | `SH` |
+| [**Hammer**](https://github.com/Darkrock-Studios/hammer-editor) | A simple tool for building stories. | — | 838 | MIT | `Mob` |
+| [**CircleToSearch App**](https://github.com/AKS-Labs/CircleToSearch) | CircleToSearch with multi search engine support for all android | — | 834 | GPL-3.0 | `Mob` |
 | [**Gummi**](https://github.com/alexandervdm/gummi) | The simple LaTeX editor | — | 802 | MIT | `D` |
-| [**treemd**](https://github.com/epistates/treemd) | TUI and CLI dual pane markdown viewer | — | 759 | MIT | `CLI` |
-| [**Fossify Keyboard Beta**](https://github.com/FossifyOrg/Keyboard) | Simple and open-source offline keyboard with emojis | — | 723 | GPL-3.0 | `Mob` |
-| [**SwiftSlate**](https://github.com/Musheer360/SwiftSlate) | System-wide AI text assistant — type a trigger, get instant text transformation | — | 720 | MIT | `Mob` |
-| [**csview**](https://github.com/wfxr/csview) | High performance csv viewer for cli | — | 702 | Apache-2.0 | `CLI` |
-| [**latexdiff**](https://github.com/ftilmann/latexdiff) | Compare and mark up LaTeX file differences | — | 685 | GPL-3.0 | `CLI` |
+| [**treemd**](https://github.com/epistates/treemd) | TUI and CLI dual pane markdown viewer | — | 764 | MIT | `CLI` |
+| [**Fossify Keyboard Beta**](https://github.com/FossifyOrg/Keyboard) | Simple and open-source offline keyboard with emojis | — | 722 | GPL-3.0 | `Mob` |
+| [**SwiftSlate**](https://github.com/Musheer360/SwiftSlate) | System-wide AI text assistant — type a trigger, get instant text transformation | — | 719 | MIT | `Mob` |
+| [**csview**](https://github.com/wfxr/csview) | High performance csv viewer for cli | — | 703 | Apache-2.0 | `CLI` |
+| [**latexdiff**](https://github.com/ftilmann/latexdiff) | Compare and mark up LaTeX file differences | — | 686 | GPL-3.0 | `CLI` |
 | [**multimarkdown**](https://github.com/fletcher/MultiMarkdown-6) | Turn marked-up plain text into well-formatted documents | — | 683 | Other | `CLI` |
-| [**MakeACopy**](https://github.com/egdels/makeacopy) | Privacy-focused document scanner with OCR and PDF export | — | 665 | Apache-2.0 | `Mob` |
-| [**TimeTracker**](https://github.com/drytrix/TimeTracker) | Track time across projects and clients, with timers, kanban tasks, CRM, expense tracking, multi-currency invoicing (PDF, Peppol/ZugFerd e-invoicing), reports, OIDC/SSO, and a REST API. | — | 659 | GPL-3.0 | `SH` |
-| [**OCR**](https://github.com/SubhamTyagi/android-ocr) | OCR based on Tesseract 5 | — | 633 | Apache-2.0 | `Mob` |
-| [**Typemill**](https://github.com/typemill/typemill) | Author-friendly flat-file-cms with a visual markdown editor based on vue.js. | — | 631 | MIT | `SH` |
+| [**MakeACopy**](https://github.com/egdels/makeacopy) | Privacy-focused document scanner with OCR and PDF export | — | 675 | Apache-2.0 | `Mob` |
+| [**TimeTracker**](https://github.com/drytrix/TimeTracker) | Track time across projects and clients, with timers, kanban tasks, CRM, expense tracking, multi-currency invoicing (PDF, Peppol/ZugFerd e-invoicing), reports, OIDC/SSO, and a REST API. | — | 661 | GPL-3.0 | `SH` |
+| [**OCR**](https://github.com/SubhamTyagi/android-ocr) | OCR based on Tesseract 5 | — | 637 | Apache-2.0 | `Mob` |
+| [**Typemill**](https://github.com/typemill/typemill) | Author-friendly flat-file-cms with a visual markdown editor based on vue.js. | — | 632 | MIT | `SH` |
+| [**Xnotes**](https://github.com/shardulvs/xnotes-android) | Handwriting notes and sketching app with stylus support | — | 614 | MIT | `Mob` |
 | [**confluence-markdown-exporter**](https://github.com/Spenhouet/confluence-markdown-exporter) | Export Atlassian Confluence pages as Markdown files | — | 612 | MIT | `CLI` |
 | [**Spice-Up**](https://github.com/Philip-Scott/Spice-up) | Create simple and beautiful presentations | — | 607 | GPL-3.0 | `D` |
-| [**Koha**](https://github.com/Koha-Community/Koha) | Enterprise-class ILS with modules for acquisitions, circulation, cataloging, label printing, offline circulation for when Internet access is not available, and much more. | — | 602 | GPL-3.0 | `SH` |
-| [**Editor**](https://github.com/billthefarmer/editor) | Simple generic text editor | — | 586 | GPL-3.0 | `Mob` |
-| [**Xnotes**](https://github.com/shardulvs/xnotes-android) | Handwriting notes and sketching app with stylus support | — | 581 | MIT | `Mob` |
+| [**Koha**](https://github.com/Koha-Community/Koha) | Enterprise-class ILS with modules for acquisitions, circulation, cataloging, label printing, offline circulation for when Internet access is not available, and much more. | — | 604 | GPL-3.0 | `SH` |
+| [**Editor**](https://github.com/billthefarmer/editor) | Simple generic text editor | — | 587 | GPL-3.0 | `Mob` |
 | [**md-tui**](https://github.com/henriklovhaug/md-tui) | Markdown renderer in the terminal written in rust | — | 577 | AGPL-3.0 | `CLI` |
-| [**mdfried**](https://github.com/benjajaja/mdfried) | Terminal markdown viewer | — | 565 | GPL-3.0 | `CLI` |
+| [**mdfried**](https://github.com/benjajaja/mdfried) | Terminal markdown viewer | — | 567 | GPL-3.0 | `CLI` |
 | [**Papermerge**](https://github.com/papermerge/papermerge-core) | Document management system focused on scanned documents (electronic archives). Features file browsing in similar way to dropbox/google drive. OCR, full text search, text overlay/selection. | — | 561 | Apache-2.0 | `SH` |
-| [**NiimPrintX**](https://github.com/labbots/NiimPrintX) | Create and print labels on Niimbot printers | — | 544 | GPL-3.0 | `D` |
+| [**NiimPrintX**](https://github.com/labbots/NiimPrintX) | Create and print labels on Niimbot printers | — | 547 | GPL-3.0 | `D` |
 | [**mmark**](https://github.com/mmarkdown/mmark) | Powerful markdown processor in Go geared towards the IETF | — | 515 | Other | `CLI` |
-| [**UnicodePad**](https://github.com/Ryosuke839/UnicodePad) | Input every character in Unicode | — | 505 | Apache-2.0 | `Mob` |
+| [**UnicodePad**](https://github.com/Ryosuke839/UnicodePad) | Input every character in Unicode | — | 507 | Apache-2.0 | `Mob` |
 | [**JSignPdf**](https://github.com/intoolswetrust/jsignpdf) | Add digital signatures to PDF documents | — | 497 | Other | `D` |
 | [**bulletty**](https://github.com/CrociDB/bulletty) | Pretty feed reader (ATOM/RSS) that stores articles in Markdown files | — | 458 | MIT | `CLI` |
-| [**EveryDocs**](https://github.com/jonashellmann/everydocs-core) | Simple Document Management System for private use with basic functionality to organize your documents digitally. | — | 453 | GPL-3.0 | `SH` |
-| [**Lockbook**](https://github.com/lockbook/lockbook) | Write, sketch, and share privately | — | 453 | Unlicense | `D` |
+| [**EveryDocs**](https://github.com/jonashellmann/everydocs-core) | Simple Document Management System for private use with basic functionality to organize your documents digitally. | — | 457 | GPL-3.0 | `SH` |
+| [**Lockbook**](https://github.com/lockbook/lockbook) | Write, sketch, and share privately | — | 457 | Unlicense | `D` |
 | [**sourcedocs**](https://github.com/SourceDocs/SourceDocs) | Generate Markdown files from inline source code documentation | — | 422 | MIT | `CLI` |
 | [**pdfalyzer**](https://github.com/michelcrypt4d4mus/pdfalyzer) | PDF analysis toolkit | — | 396 | GPL-3.0 | `CLI` |
 | [**pdftilecut**](https://github.com/oxplot/pdftilecut) | Sub-divide a PDF page(s) into smaller pages so you can print them | — | 370 | BSD-3-Clause | `CLI` |
 | [**gtree**](https://github.com/ddddddO/gtree) | Generate directory trees and directories using Markdown or programmatically | — | 365 | BSD-2-Clause | `CLI` |
-| [**tsuzuri**](https://github.com/jaisuriya-11/tsuzuri) | Block-based Markdown notebook for the terminal | — | 363 | Other | `CLI` |
-| [**I, Librarian**](https://github.com/mkucej/i-librarian-free) | Organize PDF papers and office documents. It provides a lot of extra features for students and research groups both in industry and academia. | — | 359 | GPL-3.0 | `SH` |
+| [**tsuzuri**](https://github.com/jaisuriya-11/tsuzuri) | Block-based Markdown notebook for the terminal | — | 365 | Other | `CLI` |
+| [**I, Librarian**](https://github.com/mkucej/i-librarian-free) | Organize PDF papers and office documents. It provides a lot of extra features for students and research groups both in industry and academia. | — | 361 | GPL-3.0 | `SH` |
 | [**jtbl**](https://github.com/kellyjonbrazil/jtbl) | Convert JSON and JSON Lines to terminal, CSV, HTTP, and markdown tables | — | 347 | MIT | `CLI` |
-| [**upmd**](https://github.com/rezigned/upmd) | Run tasks and dependency-aware workflows from Markdown | — | 331 | MIT | `CLI` |
-| [**pdf2json**](https://github.com/flexpaper/pdf2json) | PDF to JSON and XML converter | — | 322 | — | `CLI` |
+| [**upmd**](https://github.com/rezigned/upmd) | Run tasks and dependency-aware workflows from Markdown | — | 333 | MIT | `CLI` |
+| [**pdf2json**](https://github.com/flexpaper/pdf2json) | PDF to JSON and XML converter | — | 321 | — | `CLI` |
 | [**latex2html**](https://github.com/latex2html/latex2html) | LaTeX-to-HTML translator | — | 312 | GPL-2.0 | `CLI` |
 | [**mandown**](https://github.com/Titor8115/mandown) | Man-page inspired Markdown viewer | — | 309 | GPL-3.0 | `CLI` |
 | [**Tiddloid**](https://github.com/donmor/Tiddloid) | Tiddloid is an app to work with locally stored TiddlyWikis | — | 286 | GPL-2.0 | `Mob` |
 | [**cpdf**](https://github.com/johnwhitington/cpdf-source) | PDF Command-line Tools | — | 281 | AGPL-3.0 | `CLI` |
 | [**go-md2man**](https://github.com/cpuguy83/go-md2man) | Converts markdown into roff (man pages) | — | 275 | MIT | `CLI` |
-| [**Nuspell**](https://github.com/nuspell/nuspell) | Spelling checker | — | 273 | LGPL-3.0 | `D` |
-| [**Weylus Community Edition**](https://github.com/electronstudio/WeylusCommunityEdition) | Use your tablet as graphic tablet/touch screen on your computer | — | 265 | Other | `D` |
-| [**Fast Shopping**](https://github.com/Albert221/FastShopping) | Simple app for easy shopping list making, developed with simplicity in mind. | — | 260 | Apache-2.0 | `Mob` |
-| [**Fedora Commons Repository**](https://github.com/fcrepo/fcrepo) | Robust and modular repository system for the management and dissemination of digital content especially suited for digital libraries and archives, both for access and preservation. | — | 256 | Apache-2.0 | `SH` |
+| [**Nuspell**](https://github.com/nuspell/nuspell) | Spelling checker | — | 274 | LGPL-3.0 | `D` |
+| [**Weylus Community Edition**](https://github.com/electronstudio/WeylusCommunityEdition) | Use your tablet as graphic tablet/touch screen on your computer | — | 266 | Other | `D` |
+| [**Fast Shopping**](https://github.com/Albert221/FastShopping) | Simple app for easy shopping list making, developed with simplicity in mind. | — | 259 | Apache-2.0 | `Mob` |
+| [**Fedora Commons Repository**](https://github.com/fcrepo/fcrepo) | Robust and modular repository system for the management and dissemination of digital content especially suited for digital libraries and archives, both for access and preservation. | — | 255 | Apache-2.0 | `SH` |
 | [**opendetex**](https://github.com/pkubowicz/opendetex) | Tool to strip TeX or LaTeX commands from documents | — | 253 | Other | `CLI` |
 | [**htmldoc**](https://github.com/michaelrsweet/htmldoc) | Convert HTML to PDF or PostScript | — | 252 | GPL-2.0 | `CLI` |
-| [**HexViewer**](https://github.com/Keidan/HexViewer) | Hexadecimal viewer for Android | — | 246 | GPL-3.0 | `Mob` |
-| [**md2pdf**](https://github.com/solworktech/md2pdf) | CLI utility that generates PDF from Markdown | — | 246 | MIT | `CLI` |
-| [**smu**](https://github.com/Gottox/smu) | Simple markup with markdown-like syntax | — | 246 | MIT | `CLI` |
+| [**HexViewer**](https://github.com/Keidan/HexViewer) | Hexadecimal viewer for Android | — | 248 | GPL-3.0 | `Mob` |
+| [**md2pdf**](https://github.com/solworktech/md2pdf) | CLI utility that generates PDF from Markdown | — | 247 | MIT | `CLI` |
+| [**smu**](https://github.com/Gottox/smu) | Simple markup with markdown-like syntax | — | 247 | MIT | `CLI` |
 | [**Kaku**](https://github.com/0xbad1d3a5/Kaku) | Japanese OCR Dictionary | — | 242 | BSD-3-Clause | `Mob` |
-| [**Pdf Metadata Editor**](https://github.com/zaro/pdf-metadata-editor) | Edit PDF metadata | — | 234 | GPL-3.0 | `D` |
-| [**Ntodotxt**](https://github.com/tmaegel/ntodotxt) | Manage your todos in a todo.txt file | — | 229 | MIT | `Mob` |
-| [**mdcat**](https://github.com/BIRSAx2/mdcat) | Show markdown documents on text terminals | — | 206 | MPL-2.0 | `CLI` |
-| [**Samvera Hyrax**](https://github.com/samvera/hyrax) | Front-end for the Samvera framework, which itself is a Ruby on Rails application for browsing and managing Fedora-based digital repositories. | — | 202 | Apache-2.0 | `SH` |
-| [**InvenioRDM**](https://github.com/inveniosoftware/invenio-app-rdm) | Highly scalable turn-key research data management platform with a beautiful user experience. | — | 198 | MIT | `SH` |
-| [**Word-sys PDF Editor**](https://github.com/word-sys/word-sys-pdf-editor) | Edit text content in PDF files | — | 195 | GPL-3.0 | `D` |
+| [**Pdf Metadata Editor**](https://github.com/zaro/pdf-metadata-editor) | Edit PDF metadata | — | 235 | GPL-3.0 | `D` |
+| [**Ntodotxt**](https://github.com/tmaegel/ntodotxt) | Manage your todos in a todo.txt file | — | 228 | MIT | `Mob` |
+| [**mdcat**](https://github.com/BIRSAx2/mdcat) | Show markdown documents on text terminals | — | 210 | MPL-2.0 | `CLI` |
+| [**Samvera Hyrax**](https://github.com/samvera/hyrax) | Front-end for the Samvera framework, which itself is a Ruby on Rails application for browsing and managing Fedora-based digital repositories. | — | 203 | Apache-2.0 | `SH` |
+| [**InvenioRDM**](https://github.com/inveniosoftware/invenio-app-rdm) | Highly scalable turn-key research data management platform with a beautiful user experience. | — | 199 | MIT | `SH` |
+| [**Word-sys PDF Editor**](https://github.com/word-sys/word-sys-pdf-editor) | Edit text content in PDF files | — | 196 | GPL-3.0 | `D` |
 | [**cbfmt**](https://github.com/lukas-reineke/cbfmt) | Format codeblocks inside markdown and org documents | — | 188 | MIT | `CLI` |
 | [**psql2csv**](https://github.com/fphilipe/psql2csv) | Run a query in psql and output the result as CSV | — | 186 | MIT | `CLI` |
 | [**ThiefMD**](https://github.com/kmwallio/thiefmd) | The markdown editor worth stealing | — | 186 | GPL-3.0 | `D` |
 | [**mdsh**](https://github.com/zimbatm/mdsh) | Markdown shell pre-processor | — | 178 | MIT | `CLI` |
-| [**Irregular Expressions**](https://github.com/MobileFirstLLC/irregular-expressions) | Virtual keyboard for writing expressive messages in various text styles | — | 171 | MIT | `Mob` |
-| [**SimpleDMS**](https://github.com/simpledms/simpledms) | Easy-to-use, metadata-driven, document management system (DMS) for small businesses that sorts documents almost by itself. | — | 171 | AGPL-3.0 | `SH` |
-| [**Skribisto**](https://github.com/jacquetc/skribisto) | Plan, write, manage your novels | — | 171 | GPL-3.0 | `D` |
+| [**Skribisto**](https://github.com/jacquetc/skribisto) | Plan, write, manage your novels | — | 173 | GPL-3.0 | `D` |
+| [**SimpleDMS**](https://github.com/simpledms/simpledms) | Easy-to-use, metadata-driven, document management system (DMS) for small businesses that sorts documents almost by itself. | — | 172 | AGPL-3.0 | `SH` |
+| [**Irregular Expressions**](https://github.com/MobileFirstLLC/irregular-expressions) | Virtual keyboard for writing expressive messages in various text styles | — | 170 | MIT | `Mob` |
 | [**COMPASS**](https://github.com/DSPaul/COMPASS) | Digital library for TTRPGs | — | 169 | AGPL-3.0 | `D` |
-| [**Paperless NGX Uploader**](https://github.com/gmag11/Paperless_ngx_uploader) | Upload documents to a Paperless-NGX server using the native share intent | — | 166 | GPL-3.0 | `Mob` |
+| [**Paperless NGX Uploader**](https://github.com/gmag11/Paperless_ngx_uploader) | Upload documents to a Paperless-NGX server using the native share intent | — | 168 | GPL-3.0 | `Mob` |
 | [**ly**](https://github.com/frescobaldi/python-ly) | Parse, manipulate or create documents in LilyPond format | — | 164 | — | `CLI` |
 | [**TeX Match**](https://github.com/zoeyfyi/TeX-Match) | Find LaTeX symbols by sketching | — | 160 | MIT | `D` |
 | [**Islandora**](https://github.com/Islandora/islandora) | Drupal module for browsing and managing Fedora-based digital repositories. | — | 159 | GPL-2.0 | `SH` |
-| [**Evergreen**](https://github.com/evergreen-library-system/Evergreen) | Highly-scalable software for libraries that helps library patrons find library materials, and helps libraries manage, catalog, and circulate those materials. | — | 157 | GPL-2.0 | `SH` |
-| [**pdftoipe**](https://github.com/otfried/ipe-tools) | Reads arbitrary PDF files and generates an XML file readable by Ipe | — | 156 | — | `CLI` |
+| [**Evergreen**](https://github.com/evergreen-library-system/Evergreen) | Highly-scalable software for libraries that helps library patrons find library materials, and helps libraries manage, catalog, and circulate those materials. | — | 158 | GPL-2.0 | `SH` |
+| [**pdftoipe**](https://github.com/otfried/ipe-tools) | Reads arbitrary PDF files and generates an XML file readable by Ipe | — | 157 | — | `CLI` |
 | [**DigiDoc4 Client**](https://github.com/open-eid/DigiDoc4-Client) | Estonian ID-card desktop application | — | 148 | LGPL-2.1 | `D` |
 | [**mdt**](https://github.com/basilioss/mdt) | Command-line markdown todo list manager | — | 145 | GPL-3.0 | `CLI` |
 | [**Guileless Bopomofo Keyboard**](https://github.com/hiroshiyui/GuilelessBopomofo) | A simple Bopomofo software keyboard (input method editor) for typing Hanyu | — | 141 | GPL-3.0 | `Mob` |
 | [**Flowtime**](https://github.com/Diego-Ivan/Flowtime) | Spend your time wisely | — | 138 | GPL-3.0 | `D` |
-| [**Counter**](https://github.com/gentlecat/counter) | Tally counter that makes counting easier. | — | 133 | Apache-2.0 | `Mob` |
-| [**jotter**](https://github.com/samox73/jotter) | Jupyter notebook TUI with Vim keys, inline plots and rendered LaTeX | — | 129 | Apache-2.0 | `CLI` |
+| [**Counter**](https://github.com/gentlecat/counter) | Tally counter that makes counting easier. | — | 134 | Apache-2.0 | `Mob` |
+| [**jotter**](https://github.com/samox73/jotter) | Jupyter notebook TUI with Vim keys, inline plots and rendered LaTeX | — | 130 | Apache-2.0 | `CLI` |
 | [**PDF Tricks**](https://github.com/muriloventuroso/pdftricks) | Tricks for PDF Files | — | 129 | — | `D` |
 | [**Cohesion**](https://github.com/brunofin/cohesion) | Unofficial Notion Desktop client | — | 124 | MIT | `D` |
 | [**Todo List (PFA)**](https://github.com/SecUSo/privacy-friendly-todo-list) | (SECUSO) Create lists of tasks which can be individually managed. | — | 123 | GPL-3.0 | `Mob` |
 | [**verapdf**](https://github.com/veraPDF/veraPDF-apps) | Open-source industry-supported PDF/A validation | — | 123 | GPL-3.0 | `CLI` |
 | [**Stroke Input Method (筆畫輸入法)**](https://github.com/stroke-input/stroke-input-android) | A minimalist Chinese keyboard. | — | 117 | GPL-3.0 | `Mob` |
-| [**cqlkit**](https://github.com/tenmax/cqlkit) | CLI tool to export Cassandra query as CSV and JSON format | — | 110 | Apache-2.0 | `CLI` |
+| [**cqlkit**](https://github.com/tenmax/cqlkit) | CLI tool to export Cassandra query as CSV and JSON format | — | 109 | Apache-2.0 | `CLI` |
 | [**docbook-xsl**](https://github.com/docbook/xslt10-stylesheets) | XML vocabulary to create presentation-neutral documents | — | 104 | — | `CLI` |
 | [**Quick Lookup**](https://github.com/johnfactotum/quick-lookup) | Look up words quickly | — | 103 | GPL-3.0 | `D` |
 | [**ronn-ng**](https://github.com/apjanke/ronn-ng) | Build man pages from Markdown | — | 98 | MIT | `CLI` |
 | [**typdiff**](https://github.com/sou1118/typdiff) | Diff tool that generates Typst documents highlighting differences between inputs | — | 98 | Apache-2.0 | `CLI` |
 | [**Padland**](https://github.com/mikifus/padland) | Padland is a tool to manage, share, remember and read collaborative documents ba | — | 93 | Apache-2.0 | `Mob` |
+| [**Scratchmark**](https://github.com/sevonj/scratchmark) | Markdown editor for writing | — | 93 | GPL-3.0 | `D` |
 | [**Notes**](https://github.com/billthefarmer/notes) | Notebook with markdown formatting | — | 92 | GPL-3.0 | `Mob` |
-| [**Scratchmark**](https://github.com/sevonj/scratchmark) | Markdown editor for writing | — | 92 | GPL-3.0 | `D` |
 | [**OCR (Tesseract)**](https://github.com/mtotschnig/OCR) | Optical character recognition (OCR) functionality based on Tesseract via Intents | — | 87 | Apache-2.0 | `Mob` |
+| [**JekyllEx**](https://github.com/jekyllex/jekyllex-android) | The mobile IDE to create, build, edit, preview, and publish Jekyll sites. | — | 86 | MIT | `Mob` |
 | [**RERO ILS**](https://github.com/rero/rero-ils) | Large-scale ILS that can be run as a service with consortial features, intended primarily for library networks. Includes most standard modules (circulation, acquisitions, cataloging,...) and a web-based public and… | — | 86 | AGPL-3.0 | `SH` |
-| [**JekyllEx**](https://github.com/jekyllex/jekyllex-android) | The mobile IDE to create, build, edit, preview, and publish Jekyll sites. | — | 85 | MIT | `Mob` |
 | [**Rank-My-Favs**](https://github.com/dessalines/rank-my-favs) | Rank your favorite things, using simple pair-wise matchups. | — | 84 | AGPL-3.0 | `Mob` |
 | [**jbig2enc**](https://github.com/agl/jbig2enc) | JBIG2 encoder (for monochrome documents) | — | 83 | Other | `CLI` |
 | [**Emotic**](https://github.com/FuturisticGoo/emotic) | Reignite the love for emoticons and more | — | 79 | GPL-3.0 | `Mob` |
-| [**cfv**](https://github.com/cfv-project/cfv) | Test and create various files (e.g., .sfv, .csv, .crc., .torrent) | — | 75 | GPL-2.0 | `CLI` |
+| [**cfv**](https://github.com/cfv-project/cfv) | Test and create various files (e.g., .sfv, .csv, .crc., .torrent) | — | 76 | GPL-2.0 | `CLI` |
 | [**Print**](https://github.com/billthefarmer/print) | Print utility | — | 74 | GPL-3.0 | `Mob` |
+| [**Scribe**](https://github.com/gnacho/scribe) | Markdown editor with live rendering | — | 74 | AGPL-3.0 | `D` |
 | [**Shopping List**](https://github.com/woefe/ShoppingList) | Manage (grocery) lists | — | 74 | GPL-3.0 | `Mob` |
-| [**Scribe**](https://github.com/gnacho/scribe) | Markdown editor with live rendering | — | 71 | AGPL-3.0 | `D` |
 | [**Paper Clip**](https://github.com/Diego-Ivan/Paper-Clip) | Edit PDF document metadata | — | 70 | GPL-3.0 | `D` |
-| [**Outliner**](https://github.com/phase1geo/Outliner) | Organize your words | — | 66 | GPL-3.0 | `D` |
+| [**Outliner**](https://github.com/phase1geo/Outliner) | Organize your words | — | 67 | GPL-3.0 | `D` |
 | [**Shopping List (Privacy Friendly)**](https://github.com/SecUSo/privacy-friendly-shopping-list) | (SECUSO) Create shopping lists and manage them privacy friendly | — | 66 | Apache-2.0 | `Mob` |
-| [**VocaPhone**](https://github.com/VocaHQ/vocaphone) | Voice dictation keyboard that transcribes on hardware you control | — | 64 | AGPL-3.0 | `Mob` |
+| [**VocaPhone**](https://github.com/VocaHQ/vocaphone) | Voice dictation keyboard that transcribes on hardware you control | — | 65 | AGPL-3.0 | `Mob` |
 | [**Todosian**](https://github.com/todosian/todosian-app) | Manage Obsidian todo lists. Edit Markdown files directly; no account or sync | — | 62 | Apache-2.0 | `Mob` |
+| [**Brief**](https://github.com/shonebinu/Brief) | Browse command-line cheatsheets | — | 61 | GPL-3.0 | `D` |
 | [**CineLog**](https://github.com/Alcidauk/CineLog) | Rate and review movies and series you saw. Build your own review database ! | — | 61 | GPL-3.0 | `Mob` |
-| [**Brief**](https://github.com/shonebinu/Brief) | Browse command-line cheatsheets | — | 60 | GPL-3.0 | `D` |
 | [**Scans to PDF**](https://github.com/Unrud/djpdf) | Create small, searchable PDFs from scanned documents | — | 58 | GPL-3.0 | `D` |
 | [**pinfo**](https://github.com/baszoetekouw/pinfo) | User-friendly, console-based viewer for Info documents | — | 57 | GPL-2.0 | `CLI` |
 | [**psutils**](https://github.com/rrthomas/psutils) | Utilities for manipulating PostScript documents | — | 56 | GPL-3.0 | `CLI` |
 | [**OneShot**](https://github.com/ptrLx/OneShot) | Remember the happy days! | — | 52 | GPL-3.0 | `Mob` |
 | [**PDF Inspector**](https://github.com/shardulvs/pdfinspector-android) | Inspect, select, edit and delete the elements inside any PDF | — | 49 | MIT | `Mob` |
-| [**EPrints**](https://github.com/eprints/eprints3.4) | Digital document management system with a flexible metadata and workflow model primarily aimed at academic institutions. | — | 48 | LGPL-3.0 | `SH` |
-| [**TeXslate**](https://github.com/thobgg/TeXslate) | On-device LaTeX/XeTeX editor: compile & PDF preview offline, no cloud | — | 47 | GPL-3.0 | `Mob` |
+| [**TeXslate**](https://github.com/thobgg/TeXslate) | On-device LaTeX/XeTeX editor: compile & PDF preview offline, no cloud | — | 49 | GPL-3.0 | `Mob` |
+| [**EPrints**](https://github.com/eprints/eprints3.4) | Digital document management system with a flexible metadata and workflow model primarily aimed at academic institutions. | — | 47 | LGPL-3.0 | `SH` |
 | [**csvprintf**](https://github.com/archiecobbs/csvprintf) | Command-line utility for parsing CSV files | — | 44 | Apache-2.0 | `CLI` |
-| [**PdfJumbler**](https://github.com/mgropp/pdfjumbler) | Simple tool to rearrange, merge, delete and rotate pages in PDF files | — | 43 | GPL-3.0 | `D` |
-| [**是语输入法**](https://github.com/Ismantic/SimeApp) | A fast offline Chinese Pinyin input method | — | 41 | Apache-2.0 | `Mob` |
+| [**PdfJumbler**](https://github.com/mgropp/pdfjumbler) | Simple tool to rearrange, merge, delete and rotate pages in PDF files | — | 44 | GPL-3.0 | `D` |
+| [**是语输入法**](https://github.com/Ismantic/SimeApp) | A fast offline Chinese Pinyin input method | — | 42 | Apache-2.0 | `Mob` |
 | [**HappyTaxes**](https://github.com/dorumrr/happytaxes) | Private bookkeeping for freelancers, small business, or personal finances. | — | 38 | MIT | `Mob` |
 | [**LabLog**](https://github.com/jakobkreft/LabLog) | A digital lab notebook with MQTT | — | 38 | Other | `Mob` |
 | [**Improvement Roll**](https://github.com/vukani-dev/improvement-roll) | Create a list of productive things to do and improve yourself one task at a time | — | 37 | GPL-3.0 | `Mob` |
 | [**Chinese Converter**](https://github.com/fei0316/OpenCC-android-app) | Converts between Simplified and Traditional with regional variants support! | — | 36 | GPL-3.0 | `Mob` |
-| [**Fitness Calendar**](https://github.com/Inky-developer/FitnessCalendar) | A private and offline by default activity tracker. | — | 35 | GPL-2.0 | `Mob` |
+| [**Fitness Calendar**](https://github.com/Inky-developer/FitnessCalendar) | A private and offline by default activity tracker. | — | 34 | GPL-2.0 | `Mob` |
 | [**OnTime - Presentation Timer**](https://github.com/jakobkreft/OnTime) | Presentation timer for speakers at live events | — | 34 | Other | `Mob` |
 | [**Stride**](https://github.com/stride-tasks/stride) | Task management tool that synchronizes with git. | — | 34 | AGPL-3.0 | `Mob` |
 | [**Sessions**](https://github.com/pojntfx/sessions) | Focus with timed work intervals | — | 33 | AGPL-3.0 | `D` |
 | [**BeeCount Knitting Counter**](https://github.com/knirirr/BeeCount) | Knitting row counter | — | 32 | — | `Mob` |
 | [**ONLYOFFICE Desktop Editors**](https://github.com/flathub/org.onlyoffice.desktopeditors) | Office productivity suite | — | 31 | — | `D` |
+| [**Tomatillo**](https://github.com/diegopvlk/Tomatillo) | Focus better, work smarter | — | 30 | GPL-3.0 | `D` |
 | [**Dockeep: Pocket for Files**](https://github.com/mattgdot/Dockeep) | Share-to-save and keep your documents organized | — | 29 | GPL-3.0 | `Mob` |
-| [**Tomatillo**](https://github.com/diegopvlk/Tomatillo) | Focus better, work smarter | — | 29 | GPL-3.0 | `D` |
 | [**ShoppingList**](https://github.com/Abrynos/ShoppingList) | A simple shopping list application | — | 28 | GPL-2.0 | `Mob` |
 | [**Qpdf Tools**](https://github.com/silash35/qpdftools) | Manage and optimize PDF files | — | 26 | Unlicense | `D` |
 | [**WebkitWord**](https://github.com/fastrizwaan/webkitword) | Rich text editor using WebKit | — | 26 | GPL-3.0 | `D` |
 | [**Neon**](https://github.com/handewo/neon) | Scrolling text on fullscreen like boarding | — | 23 | MIT | `Mob` |
 | [**Reinschrift**](https://github.com/danst0/ReinschriftTodo) | Manage your todos in Markdown | — | 23 | GPL-3.0 | `D` |
 | [**InfiniList**](https://github.com/fredx100/InfiniList) | Nesting-List Application. | — | 21 | GPL-3.0 | `Mob` |
+| [**Daylight: Private Mood Tracker**](https://github.com/Jurgler95/daylight) | Log your mood in seconds. Offline, no account, no tracking. Open source. | — | 20 | GPL-3.0 | `Mob` |
 | [**TextShine**](https://github.com/phase1geo/TextShine) | Powerfully transform text | — | 20 | GPL-3.0 | `D` |
 | [**To Do**](https://github.com/Typraeurion/Android-ToDo) | Create checklists | — | 20 | — | `Mob` |
+| [**Folio: Doc Scanner & Photo PDF**](https://github.com/ukpratik/folio) | Scan or turn photos into PDFs under 100 KB, 1 MB or any limit. Fully offline. | — | 19 | GPL-3.0 | `Mob` |
 | [**Delist**](https://github.com/ramzan/delist) | Focus on the task at hand | — | 17 | GPL-3.0 | `Mob` |
 | [**Bottle Rocket**](https://github.com/gman-au/bottle-rocket-server) | Document scanning and management application, compatible with Rocketbook and Scribzee formats. | — | 16 | MIT | `SH` |
 | [**Cantara**](https://github.com/reckel-jm/cantara) | Song Presentation in Churches | — | 16 | GPL-3.0 | `D` |
-| [**Daylight: Private Mood Tracker**](https://github.com/Jurgler95/daylight) | Log your mood in seconds. Offline, no account, no tracking. Open source. | — | 16 | GPL-3.0 | `Mob` |
-| [**Folio: Doc Scanner & Photo PDF**](https://github.com/ukpratik/folio) | Scan or turn photos into PDFs under 100 KB, 1 MB or any limit. Fully offline. | — | 16 | GPL-3.0 | `Mob` |
 | [**Packlist**](https://github.com/nbossard/packlist) | Manage packing lists | — | 15 | Apache-2.0 | `Mob` |
 | [**Aksharam**](https://github.com/NyxTrail/aksharam) | A reference app for Indian language scripts | — | 13 | GPL-3.0 | `Mob` |
-| [**Brailliac: Braille Keyboard**](https://github.com/Brailliac/BrailleKeyboard) | System keyboard based on a Braille cell! | — | 13 | GPL-3.0 | `Mob` |
+| [**Engender: transition journal**](https://github.com/engender-app/engender) | Small entries, big picture | — | 13 | GPL-3.0 | `Mob` |
 | [**Quick PDF Join**](https://github.com/mihnea-radulescu/quickpdfjoin) | PDF merging application | — | 13 | GPL-3.0 | `D` |
 | [**Jumpdf**](https://github.com/aaeioua/jumpdf) | PDF viewer | — | 11 | MIT | `D` |
+| [**Thenfold**](https://github.com/Mcpasi/Thenfold) | Offline journal with photos, version history and reflections | — | 11 | GPL-3.0 | `Mob` |
 | [**Total Recall**](https://github.com/qq7te/TotalRecall) | Privacy-focused memory helper app. Photo, text, location. All locally stored. | — | 11 | MIT | `Mob` |
 | [**Yatoo**](https://github.com/powerpaul17/yatoo) | Yet another todo app | — | 11 | AGPL-3.0 | `Mob` |
-| [**Engender: transition journal**](https://github.com/engender-app/engender) | Small entries, big picture | — | 10 | GPL-3.0 | `Mob` |
 | [**Office Break**](https://github.com/Drumm3r/office-break) | Active break timer with exercises - reminds you to move at the office. | — | 10 | GPL-3.0 | `Mob` |
 | [**Task Manager**](https://github.com/NimaKhajehpour/TaskManager) | A regular app to track the tasks you want to do in a day. | — | 9 | MIT | `Mob` |
 | [**Midnight**](https://github.com/misterwaztaken/midnight) | A dream journal app aimed to be straightforward | — | 8 | GPL-3.0 | `Mob` |
@@ -278,12 +278,12 @@
 | [**RakuRaku IME**](https://github.com/hiroshiyui/RakuRakuIME) | Traditional Chinese keyboard for the EZ Input Method, with English predictions. | — | 7 | GPL-3.0 | `Mob` |
 | [**LARGE TEXT**](https://github.com/jan-mate/large-text) | Quickly display large text | — | 6 | GPL-3.0 | `Mob` |
 | [**Litteris**](https://github.com/raibtoffoletto/litteris) | Penpal Correspondence Organized | — | 6 | GPL-3.0 | `D` |
+| [**Paperless Native**](https://github.com/afoni95/react-native-paperless) | Mobile client for your self-hosted Paperless-ngx document server | — | 6 | GPL-3.0 | `Mob` |
+| [**Gai**](https://github.com/huanguan1978/pygai) | Generative-AI tools for beginner | — | 5 | GPL-3.0 | `D` |
 | [**vapoursynth-ocr**](https://github.com/vapoursynth/vs-ocr) | VapourSynth filters - Tesseract OCR filter | — | 5 | MIT | `CLI` |
 | [**DailyBeat**](https://github.com/sampathmannam/dailybeat) | Keep a local journal of your journeys, places and notes | — | 4 | GPL-3.0 | `Mob` |
 | [**Full colemak**](https://github.com/unacipolla/fullcolemak) | Keyboard with International Colemak layout | — | 4 | Apache-2.0 | `Mob` |
-| [**Gai**](https://github.com/huanguan1978/pygai) | Generative-AI tools for beginner | — | 4 | GPL-3.0 | `D` |
 | [**ListMaker**](https://github.com/harr1424/ListMaker-Android) | A simple and easy to use list application | — | 4 | MIT | `Mob` |
-| [**Paperless Native**](https://github.com/afoni95/react-native-paperless) | Mobile client for your self-hosted Paperless-ngx document server | — | 4 | GPL-3.0 | `Mob` |
 | [**VergissNix**](https://github.com/andipabst/vergiss-nix) | Create short and simple reminders. | — | 4 | GPL-3.0 | `Mob` |
 | [**Czech Diacritic Keyboard**](https://github.com/vitSkalicky/klavesnice) | With caron and acute keys | — | 3 | — | `Mob` |
 | [**RidgeScout**](https://github.com/team4388/RidgeScout) | A fully featured FRC scouting & data analytics tool | — | 3 | MIT | `Mob` |

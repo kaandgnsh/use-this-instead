@@ -2066,7 +2066,7 @@
     {
      "for": "Audible",
      "use": "Audiobookshelf",
-     "repo": "advplyr/audiobookshelf",
+     "repo": "audiobookshelf/audiobookshelf",
      "desc": "Audiobook and podcast server.",
      "desc_tr": "Sesli kitap ve podcast sunucusu.",
      "tags": [
@@ -2362,7 +2362,7 @@
      "for": "TeamViewer (enterprise)",
      "for_tr": "TeamViewer (kurumsal)",
      "use": "MeshCentral",
-     "repo": "Ylianst/MeshCentral",
+     "repo": "MeshCentral-org/MeshCentral",
      "desc": "Browser-based device fleet management and remote access.",
      "desc_tr": "Tarayıcıdan cihaz filosu yönetimi ve uzak erişim.",
      "tags": [

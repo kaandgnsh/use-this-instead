@@ -2,170 +2,170 @@
 
 [← Full catalog](README.md) · [README](../README.md) · [Searchable site](https://kaandgnsh.github.io/use-this-instead/?k=cli)
 
-1,972 entries, sorted by GitHub stars. Page: **1** · [2](cli-2.md)
+1,975 entries, sorted by GitHub stars. Page: **1** · [2](cli-2.md)
 
 | Name | What it does | Instead of | Stars | License | Type |
 |---|---|---|--:|---|---|
-| [**code-cli**](https://github.com/microsoft/vscode) | Command-line interface built-in Visual Studio Code | — | 194.6k | MIT | `CLI` |
-| [**specify**](https://github.com/github/spec-kit) | Toolkit to help you get started with Spec-Driven Development | — | 156.4k | MIT | `CLI` |
-| [**typescript**](https://github.com/microsoft/TypeScript) | Language for application scale JavaScript development | — | 112.1k | Apache-2.0 | `CLI` |
-| [**thefuck**](https://github.com/nvbn/thefuck) | Programmatically correct mistyped console commands | — | 98.3k | MIT | `CLI` |
-| [**nvm**](https://github.com/nvm-sh/nvm) | Manage multiple Node.js versions | — | 96.5k | MIT | `CLI` |
-| [**uv**](https://github.com/astral-sh/uv) | Extremely fast Python package installer and resolver, written in Rust | — | 93.6k | Apache-2.0 | `CLI` |
-| [**django-completion**](https://github.com/django/django) | Bash completion for Django | — | 90.3k | BSD-3-Clause | `CLI` |
-| [**fzf**](https://github.com/junegunn/fzf) | Command-line fuzzy finder written in Go | — | 85k | MIT | `CLI` |
-| [**mole**](https://github.com/tw93/Mole) | Deep clean and optimize your Mac | — | 78.7k | GPL-3.0 | `CLI` |
+| [**code-cli**](https://github.com/microsoft/vscode) | Command-line interface built-in Visual Studio Code | — | 194.8k | MIT | `CLI` |
+| [**specify**](https://github.com/github/spec-kit) | Toolkit to help you get started with Spec-Driven Development | — | 157.3k | MIT | `CLI` |
+| [**typescript**](https://github.com/microsoft/TypeScript) | Language for application scale JavaScript development | — | 112.2k | Apache-2.0 | `CLI` |
+| [**thefuck**](https://github.com/nvbn/thefuck) | Programmatically correct mistyped console commands | — | 98.4k | MIT | `CLI` |
+| [**nvm**](https://github.com/nvm-sh/nvm) | Manage multiple Node.js versions | — | 96.8k | MIT | `CLI` |
+| [**uv**](https://github.com/astral-sh/uv) | Extremely fast Python package installer and resolver, written in Rust | — | 94k | Apache-2.0 | `CLI` |
+| [**django-completion**](https://github.com/django/django) | Bash completion for Django | — | 90.4k | BSD-3-Clause | `CLI` |
+| [**fzf**](https://github.com/junegunn/fzf) | Command-line fuzzy finder written in Go | — | 85.1k | MIT | `CLI` |
+| [**mole**](https://github.com/tw93/Mole) | Deep clean and optimize your Mac | — | 79.3k | GPL-3.0 | `CLI` |
 | [**protobuf**](https://github.com/protocolbuffers/protobuf) | Protocol buffers (Google's data interchange format) | — | 72.3k | Other | `CLI` |
-| [**ripgrep**](https://github.com/BurntSushi/ripgrep) | Search tool like grep and The Silver Searcher | — | 71.2k | Unlicense | `CLI` |
-| [**Termux**](https://github.com/termux/termux-app) | Terminal emulator with packages | — | 67.6k | Other | `Mob` |
-| [**pake**](https://github.com/tw93/Pake) | Turn any webpage into a desktop app with Rust with ease | — | 64.6k | GPL-3.0 | `CLI` |
-| [**starship**](https://github.com/starship/starship) | Cross-shell prompt for astronauts | — | 61.3k | ISC | `CLI` |
-| [**cliproxyapi**](https://github.com/router-for-me/CLIProxyAPI) | Wrap Gemini CLI, Codex, Claude Code, Qwen Code as an API service | — | 61.1k | MIT | `CLI` |
+| [**ripgrep**](https://github.com/BurntSushi/ripgrep) | Search tool like grep and The Silver Searcher | — | 71.3k | Unlicense | `CLI` |
+| [**Termux**](https://github.com/termux/termux-app) | Terminal emulator with packages | — | 68.1k | Other | `Mob` |
+| [**pake**](https://github.com/tw93/Pake) | Turn any webpage into a desktop app with Rust with ease | — | 64.8k | GPL-3.0 | `CLI` |
+| [**starship**](https://github.com/starship/starship) | Cross-shell prompt for astronauts | — | 61.5k | ISC | `CLI` |
+| [**cliproxyapi**](https://github.com/router-for-me/CLIProxyAPI) | Wrap Gemini CLI, Codex, Claude Code, Qwen Code as an API service | — | 61.4k | MIT | `CLI` |
 | [**mkcert**](https://github.com/FiloSottile/mkcert) | Simple tool to make locally trusted development certificates | — | 60.1k | BSD-3-Clause | `CLI` |
-| [**powershell**](https://github.com/PowerShell/PowerShell) | Command-line shell and scripting language | — | 56.6k | MIT | `CLI` |
-| [**herdr**](https://github.com/herdrdev/herdr) | Agent multiplexer that lives in your terminal | — | 56.1k | Apache-2.0 | `CLI` |
+| [**herdr**](https://github.com/herdrdev/herdr) | Agent multiplexer that lives in your terminal | — | 56.7k | Apache-2.0 | `CLI` |
+| [**powershell**](https://github.com/PowerShell/PowerShell) | Command-line shell and scripting language | — | 56.7k | MIT | `CLI` |
 | [**powerlevel10k**](https://github.com/romkatv/powerlevel10k) | Theme for zsh | — | 55.5k | MIT | `CLI` |
-| [**etcd**](https://github.com/etcd-io/etcd) | Key value store for shared configuration and service discovery | — | 52.8k | Apache-2.0 | `CLI` |
-| [**tmux**](https://github.com/tmux/tmux) | Terminal multiplexer | — | 51k | ISC | `CLI` |
+| [**etcd**](https://github.com/etcd-io/etcd) | Key value store for shared configuration and service discovery | — | 52.9k | Apache-2.0 | `CLI` |
+| [**tmux**](https://github.com/tmux/tmux) | Terminal multiplexer | — | 51.1k | ISC | `CLI` |
 | [**acme.sh**](https://github.com/acmesh-official/acme.sh) | ACME client | — | 48.1k | GPL-3.0 | `CLI` |
-| [**pandoc**](https://github.com/jgm/pandoc) | Swiss-army knife of markup format conversion | — | 47.3k | GPL-2.0 | `CLI` |
-| [**langgraph-cli**](https://github.com/langchain-ai/langgraph) | Command-line interface for deploying apps to the LangGraph platform | — | 46.6k | MIT | `CLI` |
-| [**fd**](https://github.com/sharkdp/fd) | Simple, fast and user-friendly alternative to find | — | 45.5k | Apache-2.0 | `CLI` |
+| [**pandoc**](https://github.com/jgm/pandoc) | Swiss-army knife of markup format conversion | — | 47.4k | GPL-2.0 | `CLI` |
+| [**langgraph-cli**](https://github.com/langchain-ai/langgraph) | Command-line interface for deploying apps to the LangGraph platform | — | 46.9k | MIT | `CLI` |
+| [**fd**](https://github.com/sharkdp/fd) | Simple, fast and user-friendly alternative to find | — | 45.6k | Apache-2.0 | `CLI` |
 | [**pyenv**](https://github.com/pyenv/pyenv) | Python version management | — | 45.2k | MIT | `CLI` |
-| [**Yazi**](https://github.com/sxyazi/yazi) | Terminal file manager | — | 44.2k | MIT | `CLI` `D` |
+| [**Yazi**](https://github.com/sxyazi/yazi) | Terminal file manager | — | 44.4k | MIT | `CLI` `D` |
 | [**aria2**](https://github.com/aria2/aria2) | Download with resuming and segmented downloading | — | 43.9k | GPL-2.0 | `CLI` |
 | [**fastlane**](https://github.com/fastlane/fastlane) | Easiest way to build and release mobile apps | — | 42.7k | MIT | `CLI` |
+| [**maigret**](https://github.com/soxoj/maigret) | Collect a dossier on a person by username from thousands of sites | — | 42.3k | MIT | `CLI` |
 | [**faiss**](https://github.com/facebookresearch/faiss) | Efficient similarity search and clustering of dense vectors | — | 42.2k | MIT | `CLI` |
-| [**maigret**](https://github.com/soxoj/maigret) | Collect a dossier on a person by username from thousands of sites | — | 42.1k | MIT | `CLI` |
-| [**clang-format**](https://github.com/llvm/llvm-project) | Formatting tools for C, C++, Obj-C, Java, JavaScript, TypeScript | — | 41.9k | Other | `CLI` |
-| [**croc**](https://github.com/schollz/croc) | Securely send things from one computer to another | — | 41.2k | MIT | `CLI` |
-| [**zoxide**](https://github.com/ajeetdsouza/zoxide) | Shell extension to navigate your filesystem faster | — | 41.2k | MIT | `CLI` |
-| [**esbuild**](https://github.com/evanw/esbuild) | Extremely fast JavaScript bundler and minifier | — | 40.3k | MIT | `CLI` |
+| [**clang-format**](https://github.com/llvm/llvm-project) | Formatting tools for C, C++, Obj-C, Java, JavaScript, TypeScript | — | 42k | Other | `CLI` |
+| [**zoxide**](https://github.com/ajeetdsouza/zoxide) | Shell extension to navigate your filesystem faster | — | 41.3k | MIT | `CLI` |
+| [**croc**](https://github.com/schollz/croc) | Securely send things from one computer to another | — | 41.3k | MIT | `CLI` |
+| [**esbuild**](https://github.com/evanw/esbuild) | Extremely fast JavaScript bundler and minifier | — | 40.4k | MIT | `CLI` |
 | [**googletest**](https://github.com/google/googletest) | Google Testing and Mocking Framework | — | 39.9k | BSD-3-Clause | `CLI` |
 | [**istioctl**](https://github.com/istio/istio) | Istio configuration command-line utility | — | 38.6k | Apache-2.0 | `CLI` |
-| [**wails**](https://github.com/wailsapp/wails) | Create beautiful applications using Go | — | 37.4k | MIT | `CLI` |
+| [**wails**](https://github.com/wailsapp/wails) | Create beautiful applications using Go | — | 37.5k | MIT | `CLI` |
+| [**lume**](https://github.com/trycua/cua) | Create and manage Apple Silicon-native virtual machines | — | 37.3k | MIT | `CLI` |
 | [**just**](https://github.com/casey/just) | Handy way to save and run project-specific commands | — | 37.2k | CC0-1.0 | `CLI` |
-| [**mihomo**](https://github.com/MetaCubeX/mihomo) | Another rule-based tunnel in Go, formerly known as ClashMeta | — | 36.8k | MIT | `CLI` |
-| [**zellij**](https://github.com/zellij-org/zellij) | Pluggable terminal workspace, with terminal multiplexer as the base feature | — | 36.8k | MIT | `CLI` |
-| [**lume**](https://github.com/trycua/cua) | Create and manage Apple Silicon-native virtual machines | — | 36.6k | MIT | `CLI` |
+| [**mihomo**](https://github.com/MetaCubeX/mihomo) | Another rule-based tunnel in Go, formerly known as ClashMeta | — | 37k | MIT | `CLI` |
+| [**zellij**](https://github.com/zellij-org/zellij) | Pluggable terminal workspace, with terminal multiplexer as the base feature | — | 36.9k | MIT | `CLI` |
 | [**zsh-autosuggestions**](https://github.com/zsh-users/zsh-autosuggestions) | Fish-like fast/unobtrusive autosuggestions for zsh | — | 36.3k | MIT | `CLI` |
 | [**fish**](https://github.com/fish-shell/fish-shell) | User-friendly command-line shell for UNIX-like operating systems | — | 34.7k | Other | `CLI` |
 | [**goctl**](https://github.com/zeromicro/go-zero) | Generates server-side and client-side code for web and RPC services | — | 33.5k | MIT | `CLI` |
 | [**atuin**](https://github.com/atuinsh/atuin) | Improved shell history for zsh, bash, fish and nushell | — | 33.1k | MIT | `CLI` |
 | [**k6**](https://github.com/grafana/k6) | Modern load testing tool, using Go and JavaScript | — | 32.6k | AGPL-3.0 | `CLI` |
 | [**portable-openssl**](https://github.com/openssl/openssl) | Cryptography and SSL/TLS Toolkit | — | 31.8k | Apache-2.0 | `CLI` |
-| [**trufflehog**](https://github.com/trufflesecurity/trufflehog) | Find and verify credentials | — | 30.3k | AGPL-3.0 | `CLI` |
-| [**micro**](https://github.com/micro-editor/micro) | Modern and intuitive terminal-based text editor | — | 30.1k | MIT | `CLI` |
+| [**trufflehog**](https://github.com/trufflesecurity/trufflehog) | Find and verify credentials | — | 30.4k | AGPL-3.0 | `CLI` |
+| [**micro**](https://github.com/micro-editor/micro) | Modern and intuitive terminal-based text editor | — | 30.2k | MIT | `CLI` |
 | [**leakcanary-shark**](https://github.com/square/leakcanary) | CLI Java memory leak explorer for LeakCanary | — | 30k | Apache-2.0 | `CLI` |
-| [**hyperfine**](https://github.com/sharkdp/hyperfine) | Command-line benchmarking tool | — | 29.5k | Apache-2.0 | `CLI` |
-| [**tree-sitter-cli**](https://github.com/tree-sitter/tree-sitter) | Parser generator tool | — | 27.8k | MIT | `CLI` |
+| [**hyperfine**](https://github.com/sharkdp/hyperfine) | Command-line benchmarking tool | — | 29.6k | Apache-2.0 | `CLI` |
+| [**tree-sitter-cli**](https://github.com/tree-sitter/tree-sitter) | Parser generator tool | — | 27.9k | MIT | `CLI` |
 | [**the_silver_searcher**](https://github.com/ggreer/the_silver_searcher) | Code-search similar to ack | — | 27.1k | Apache-2.0 | `CLI` |
 | [**elixir**](https://github.com/elixir-lang/elixir) | Functional metaprogramming aware language built on Erlang VM | — | 26.8k | Apache-2.0 | `CLI` |
-| [**biome**](https://github.com/biomejs/biome) | Toolchain of the web | — | 26.4k | Apache-2.0 | `CLI` |
-| [**openlist**](https://github.com/OpenListTeam/OpenList) | New AList fork addressing anti-trust issues | — | 26.3k | AGPL-3.0 | `CLI` |
+| [**biome**](https://github.com/biomejs/biome) | Toolchain of the web | — | 26.6k | Apache-2.0 | `CLI` |
+| [**openlist**](https://github.com/OpenListTeam/OpenList) | New AList fork addressing anti-trust issues | — | 26.4k | AGPL-3.0 | `CLI` |
 | [**spicetify-cli**](https://github.com/spicetify/cli) | Command-line tool to customize Spotify client | — | 26k | LGPL-2.1 | `CLI` |
-| [**fastfetch**](https://github.com/fastfetch-cli/fastfetch) | Like neofetch, but much faster because written mostly in C | — | 25.7k | MIT | `CLI` |
+| [**fastfetch**](https://github.com/fastfetch-cli/fastfetch) | Like neofetch, but much faster because written mostly in C | — | 25.8k | MIT | `CLI` |
 | [**radare2**](https://github.com/radareorg/radare2) | Reverse engineering framework | — | 25.7k | Other | `CLI` |
 | [**v8**](https://github.com/v8/v8) | Google's JavaScript engine | — | 25.4k | Other | `CLI` |
 | [**cookiecutter**](https://github.com/cookiecutter/cookiecutter) | Utility that creates projects from templates | — | 25.2k | BSD-3-Clause | `CLI` |
 | [**pipenv**](https://github.com/pypa/pipenv) | Python dependency management tool | — | 25k | MIT | `CLI` |
 | [**gum**](https://github.com/charmbracelet/gum) | Tool for glamorous shell scripts | — | 24.8k | MIT | `CLI` |
-| [**uutils-coreutils**](https://github.com/uutils/coreutils) | Cross-platform Rust rewrite of the GNU coreutils | — | 24.5k | MIT | `CLI` |
-| [**eza**](https://github.com/eza-community/eza) | Modern, maintained replacement for ls | — | 24.4k | EUPL-1.2 | `CLI` |
+| [**uutils-coreutils**](https://github.com/uutils/coreutils) | Cross-platform Rust rewrite of the GNU coreutils | — | 24.6k | MIT | `CLI` |
+| [**eza**](https://github.com/eza-community/eza) | Modern, maintained replacement for ls | — | 24.5k | EUPL-1.2 | `CLI` |
 | [**superfile**](https://github.com/yorukot/superfile) | Modern and pretty fancy file manager for the terminal | — | 24.3k | MIT | `CLI` |
 | [**go-air**](https://github.com/air-verse/air) | Live reload for Go apps | — | 24.2k | GPL-3.0 | `CLI` |
-| [**oxfmt**](https://github.com/oxc-project/oxc) | High-performance formatting tool for JavaScript and TypeScript | — | 24k | MIT | `CLI` |
+| [**oxfmt**](https://github.com/oxc-project/oxc) | High-performance formatting tool for JavaScript and TypeScript | — | 24.1k | MIT | `CLI` |
 | [**oh-my-posh**](https://github.com/JanDeDobbeleer/oh-my-posh) | Prompt theme engine for any shell | — | 23.9k | MIT | `CLI` |
-| [**witr**](https://github.com/pranshuparmar/witr) | Why is this running? | — | 23.7k | Apache-2.0 | `CLI` |
-| [**protoc-gen-go-grpc**](https://github.com/grpc/grpc-go) | Protoc plugin that generates code for gRPC-Go clients | — | 23.1k | Apache-2.0 | `CLI` |
+| [**witr**](https://github.com/pranshuparmar/witr) | Why is this running? | — | 23.8k | Apache-2.0 | `CLI` |
+| [**protoc-gen-go-grpc**](https://github.com/grpc/grpc-go) | Protoc plugin that generates code for gRPC-Go clients | — | 23.2k | Apache-2.0 | `CLI` |
 | [**zsh-syntax-highlighting**](https://github.com/zsh-users/zsh-syntax-highlighting) | Fish shell like syntax highlighting for zsh | — | 23.1k | BSD-3-Clause | `CLI` |
-| [**lima**](https://github.com/lima-vm/lima) | Linux virtual machines | — | 22.7k | Apache-2.0 | `CLI` |
+| [**lima**](https://github.com/lima-vm/lima) | Linux virtual machines | — | 22.8k | Apache-2.0 | `CLI` |
 | [**micropython**](https://github.com/micropython/micropython) | Python implementation for microcontrollers and constrained systems | — | 22.4k | Other | `CLI` |
-| [**gleam**](https://github.com/gleam-lang/gleam) | Statically typed language for the Erlang VM | — | 22.1k | Apache-2.0 | `CLI` |
+| [**gleam**](https://github.com/gleam-lang/gleam) | Statically typed language for the Erlang VM | — | 22.2k | Apache-2.0 | `CLI` |
 | [**catch2**](https://github.com/catchorg/Catch2) | Modern, C++-native, test framework | — | 21.7k | BSL-1.0 | `CLI` |
 | [**sonic**](https://github.com/valeriansaliou/sonic) | Fast, lightweight & schema-less search backend | — | 21.4k | MPL-2.0 | `CLI` |
 | [**rustscan**](https://github.com/bee-san/RustScan) | Modern Day Portscanner | — | 21k | GPL-3.0 | `CLI` |
 | [**fx**](https://github.com/antonmedv/fx) | Terminal JSON viewer | — | 20.8k | MIT | `CLI` |
 | [**spaceship**](https://github.com/spaceship-prompt/spaceship-prompt) | Zsh prompt for Astronauts | — | 20.6k | MIT | `CLI` |
-| [**crystal**](https://github.com/crystal-lang/crystal) | Fast and statically typed, compiled language with Ruby-like syntax | — | 20.5k | Apache-2.0 | `CLI` |
-| [**keploy**](https://github.com/keploy/keploy) | Testing Toolkit creates test-cases and data mocks from API calls, DB queries | — | 20.4k | Apache-2.0 | `CLI` |
-| [**ccusage**](https://github.com/ccusage/ccusage) | CLI tool for analyzing Claude Code usage from local JSONL files | — | 20k | MIT | `CLI` |
+| [**crystal**](https://github.com/crystal-lang/crystal) | Fast and statically typed, compiled language with Ruby-like syntax | — | 20.6k | Apache-2.0 | `CLI` |
+| [**keploy**](https://github.com/keploy/keploy) | Testing Toolkit creates test-cases and data mocks from API calls, DB queries | — | 20.5k | Apache-2.0 | `CLI` |
+| [**ccusage**](https://github.com/ccusage/ccusage) | CLI tool for analyzing Claude Code usage from local JSONL files | — | 20.1k | MIT | `CLI` |
 | [**flamegraph**](https://github.com/brendangregg/FlameGraph) | Stack trace visualizer | — | 19.9k | — | `CLI` |
 | [**swiftlint**](https://github.com/realm/SwiftLint) | Tool to enforce Swift style and conventions | — | 19.8k | MIT | `CLI` |
 | [**faker**](https://github.com/joke2k/faker) | Python-based fake data generator | — | 19.6k | MIT | `CLI` |
 | [**n**](https://github.com/tj/n) | Node version management | — | 19.5k | MIT | `CLI` |
 | [**gastown**](https://github.com/gastownhall/gastown) | Multi-agent workspace manager | — | 19.2k | MIT | `CLI` |
 | [**lightgbm**](https://github.com/lightgbm-org/LightGBM) | Fast, distributed, high performance gradient boosting framework | — | 19.1k | MIT | `CLI` |
-| [**theharvester**](https://github.com/laramies/theHarvester) | Gather materials from public sources (for pen testers) | — | 18.7k | GPL-2.0 | `CLI` |
-| [**harper**](https://github.com/Automattic/harper) | Grammar Checker for Developers | — | 18.5k | Apache-2.0 | `CLI` |
+| [**theharvester**](https://github.com/laramies/theHarvester) | Gather materials from public sources (for pen testers) | — | 18.8k | GPL-2.0 | `CLI` |
+| [**harper**](https://github.com/Automattic/harper) | Grammar Checker for Developers | — | 18.7k | Apache-2.0 | `CLI` |
 | [**torchvision**](https://github.com/pytorch/vision) | Datasets, transforms, and models for computer vision | — | 18.1k | BSD-3-Clause | `CLI` |
 | [**pybind11**](https://github.com/pybind/pybind11) | Seamless operability between C++11 and Python | — | 18.1k | Other | `CLI` |
-| [**asciinema**](https://github.com/asciinema/asciinema) | Record and share terminal sessions | — | 18k | GPL-3.0 | `CLI` |
-| [**katana**](https://github.com/projectdiscovery/katana) | Crawling and spidering framework | — | 18k | MIT | `CLI` |
-| [**navi**](https://github.com/denisidoro/navi) | Interactive cheatsheet tool for the command-line | — | 17.9k | Apache-2.0 | `CLI` |
-| [**mold**](https://github.com/rui314/mold) | Modern Linker | — | 17.8k | MIT | `CLI` |
+| [**katana**](https://github.com/projectdiscovery/katana) | Crawling and spidering framework | — | 18.1k | MIT | `CLI` |
+| [**asciinema**](https://github.com/asciinema/asciinema) | Record and share terminal sessions | — | 18.1k | GPL-3.0 | `CLI` |
+| [**navi**](https://github.com/denisidoro/navi) | Interactive cheatsheet tool for the command-line | — | 18k | Apache-2.0 | `CLI` |
+| [**mold**](https://github.com/rui314/mold) | Modern Linker | — | 17.9k | MIT | `CLI` |
 | [**swagger-codegen**](https://github.com/swagger-api/swagger-codegen) | Generate clients, server stubs, and docs from an OpenAPI spec | — | 17.8k | Apache-2.0 | `CLI` |
 | [**ory-hydra**](https://github.com/ory/hydra) | OpenID Certified OAuth 2.0 Server and OpenID Connect Provider | — | 17.7k | Apache-2.0 | `CLI` |
 | [**ddns-go**](https://github.com/jeessy2/ddns-go) | Simple and easy-to-use DDNS | — | 17.7k | MIT | `CLI` |
 | [**websocketd**](https://github.com/joewalnes/websocketd) | WebSockets the Unix way | — | 17.5k | BSD-2-Clause | `CLI` |
 | [**tracy**](https://github.com/wolfpld/tracy) | Real-time, nanosecond resolution frame profiler | — | 17.3k | Other | `CLI` |
+| [**ast-grep**](https://github.com/ast-grep/ast-grep) | Code searching, linting, rewriting | — | 17.3k | MIT | `CLI` |
 | [**kubo**](https://github.com/ipfs/kubo) | Peer-to-peer hypermedia protocol | — | 17.2k | Other | `CLI` |
 | [**wtfutil**](https://github.com/wtfutil/wtf) | Personal information dashboard for your terminal | — | 17.2k | MPL-2.0 | `CLI` |
-| [**ast-grep**](https://github.com/ast-grep/ast-grep) | Code searching, linting, rewriting | — | 17.2k | MIT | `CLI` |
 | [**cloudflared**](https://github.com/cloudflare/cloudflared) | Cloudflare Tunnel client (formerly Argo Tunnel) | — | 17.1k | Apache-2.0 | `CLI` |
 | [**autojump**](https://github.com/wting/autojump) | Shell extension to jump to frequently used directories | — | 17k | Other | `CLI` |
 | [**Termix**](https://github.com/Termix-SSH/Termix) | Clientless web-based server management platform with SSH terminal, tunneling, and file editing capabilities. | — | 16.3k | Apache-2.0 | `SH` |
+| [**or-tools**](https://github.com/google/or-tools) | Google's Operations Research tools | — | 16.3k | Apache-2.0 | `CLI` |
 | [**goreleaser**](https://github.com/goreleaser/goreleaser) | Deliver Go binaries as fast and easily as possible | — | 16.2k | MIT | `CLI` |
+| [**direnv**](https://github.com/direnv/direnv) | Load/unload environment variables based on $PWD | — | 15.7k | MIT | `CLI` |
 | [**py-spy**](https://github.com/benfred/py-spy) | Sampling profiler for Python programs | — | 15.7k | MIT | `CLI` |
 | [**monolith**](https://github.com/Y2Z/monolith) | CLI tool for saving complete web pages as a single HTML file | — | 15.7k | 0BSD | `CLI` |
 | [**amass**](https://github.com/owasp-amass/amass) | In-depth attack surface mapping and asset discovery | — | 15.7k | Other | `CLI` |
-| [**direnv**](https://github.com/direnv/direnv) | Load/unload environment variables based on $PWD | — | 15.6k | MIT | `CLI` |
-| [**tokei**](https://github.com/XAMPPRocky/tokei) | Program that allows you to count code, quickly | — | 15.2k | Other | `CLI` |
+| [**tokei**](https://github.com/XAMPPRocky/tokei) | Program that allows you to count code, quickly | — | 15.3k | Other | `CLI` |
 | [**tpm**](https://github.com/tmux-plugins/tpm) | Plugin manager for tmux | — | 15.2k | MIT | `CLI` |
-| [**subfinder**](https://github.com/projectdiscovery/subfinder) | Subdomain discovery tool | — | 15k | MIT | `CLI` |
+| [**subfinder**](https://github.com/projectdiscovery/subfinder) | Subdomain discovery tool | — | 15.1k | MIT | `CLI` |
 | [**logstash**](https://github.com/elastic/logstash) | Tool for managing events and logs | — | 15k | Other | `CLI` |
 | [**mosh**](https://github.com/mobile-shell/mosh) | Remote terminal application | — | 14.7k | GPL-3.0 | `CLI` |
-| [**or-tools**](https://github.com/google/or-tools) | Google's Operations Research tools | — | 14.7k | Apache-2.0 | `CLI` |
 | [**drogon**](https://github.com/drogonframework/drogon) | Modern C++ web application framework | — | 14.5k | MIT | `CLI` |
 | [**pure**](https://github.com/sindresorhus/pure) | Pretty, minimal and fast ZSH prompt | — | 14.5k | MIT | `CLI` |
-| [**pwntools**](https://github.com/Gallopsled/pwntools) | CTF framework used by Gallopsled in every CTF | — | 13.9k | Other | `CLI` |
+| [**pwntools**](https://github.com/Gallopsled/pwntools) | CTF framework used by Gallopsled in every CTF | — | 14k | Other | `CLI` |
 | [**tmuxinator**](https://github.com/tmuxinator/tmuxinator) | Manage complex tmux sessions easily | — | 13.7k | MIT | `CLI` |
 | [**mimalloc**](https://github.com/microsoft/mimalloc) | Compact general purpose allocator | — | 13.7k | MIT | `CLI` |
 | [**php-cs-fixer**](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer) | Tool to automatically fix PHP coding standards issues | — | 13.6k | MIT | `CLI` |
+| [**colmap**](https://github.com/colmap/colmap) | Structure-from-Motion and Multi-View Stereo | — | 13.6k | Other | `CLI` |
 | [**cheat**](https://github.com/cheat/cheat) | Create and view interactive cheat sheets for *nix commands | — | 13.5k | MIT | `CLI` |
-| [**colmap**](https://github.com/colmap/colmap) | Structure-from-Motion and Multi-View Stereo | — | 13.5k | Other | `CLI` |
-| [**gf**](https://github.com/gogf/gf) | App development framework of Golang | — | 13.3k | MIT | `CLI` |
+| [**distrobox**](https://github.com/89luca89/distrobox) | Use any Linux distribution inside your terminal | — | 13.4k | GPL-3.0 | `CLI` |
 | [**entt**](https://github.com/skypjack/entt) | Fast and reliable entity-component system for C++ | — | 13.3k | MIT | `CLI` |
+| [**gf**](https://github.com/gogf/gf) | App development framework of Golang | — | 13.3k | MIT | `CLI` |
 | [**capnp**](https://github.com/capnproto/capnproto) | Data interchange format and capability-based RPC system | — | 13.3k | Other | `CLI` |
 | [**gource**](https://github.com/acaudwell/Gource) | Version Control Visualization Tool | — | 13.3k | GPL-3.0 | `CLI` |
-| [**distrobox**](https://github.com/89luca89/distrobox) | Use any Linux distribution inside your terminal | — | 13.2k | GPL-3.0 | `CLI` |
 | [**z3**](https://github.com/Z3Prover/z3) | High-performance theorem prover | — | 13.2k | Other | `CLI` |
 | [**swag**](https://github.com/swaggo/swag) | Automatically generate RESTful API documentation with Swagger 2.0 for Go | — | 13.1k | MIT | `CLI` |
-| [**volta**](https://github.com/volta-cli/volta) | JavaScript toolchain manager for reproducible environments | — | 13.1k | Other | `CLI` |
+| [**volta**](https://github.com/volta-cli/volta) | JavaScript toolchain manager for reproducible environments | — | 13k | Other | `CLI` |
+| [**ipatool**](https://github.com/majd/ipatool) | CLI tool for searching and downloading app packages from the iOS App Store | — | 13k | MIT | `CLI` |
 | [**dust**](https://github.com/bootandy/dust) | More intuitive version of du in rust | — | 12.9k | Apache-2.0 | `CLI` |
-| [**ipatool**](https://github.com/majd/ipatool) | CLI tool for searching and downloading app packages from the iOS App Store | — | 12.8k | MIT | `CLI` |
 | [**ttyd**](https://github.com/tsl0922/ttyd) | Command-line tool for sharing terminal over the web | — | 12.8k | MIT | `CLI` |
+| [**mesheryctl**](https://github.com/meshery/meshery) | Command-line utility for Meshery, the cloud native management plane | — | 12.7k | Apache-2.0 | `CLI` |
 | [**posting**](https://github.com/darrenburns/posting) | Modern API client that lives in your terminal | — | 12.7k | Apache-2.0 | `CLI` |
+| [**tailcat**](https://github.com/tailscale/tailcat) | Netcat-like tool over Tailscale's data plane, without its control plane | — | 12.7k | BSD-3-Clause | `CLI` |
 | [**auditbeat**](https://github.com/elastic/beats) | Lightweight Shipper for Audit Data | — | 12.7k | Other | `CLI` |
-| [**opa**](https://github.com/open-policy-agent/opa) | Open source, general-purpose policy engine | — | 12.6k | Apache-2.0 | `CLI` |
-| [**mesheryctl**](https://github.com/meshery/meshery) | Command-line utility for Meshery, the cloud native management plane | — | 12.6k | Apache-2.0 | `CLI` |
-| [**tailcat**](https://github.com/tailscale/tailcat) | Netcat-like tool over Tailscale's data plane, without its control plane | — | 12.6k | BSD-3-Clause | `CLI` |
+| [**opa**](https://github.com/open-policy-agent/opa) | Open source, general-purpose policy engine | — | 12.7k | Apache-2.0 | `CLI` |
 | [**concurrentqueue**](https://github.com/cameron314/concurrentqueue) | Fast multi-producer, multi-consumer lock-free concurrent queue for C++11 | — | 12.6k | Other | `CLI` |
 | [**mas**](https://github.com/mas-cli/mas) | Mac App Store command-line interface | — | 12.5k | MIT | `CLI` |
 | [**xmake**](https://github.com/xmake-io/xmake) | Cross-platform build utility based on Lua | — | 12.4k | Apache-2.0 | `CLI` |
 | [**genact**](https://github.com/svenstaro/genact) | Nonsense activity generator | — | 12.3k | MIT | `CLI` |
-| [**taskflow**](https://github.com/taskflow/taskflow) | General-purpose Task-parallel Programming System using Modern C++ | — | 12.3k | Other | `CLI` |
 | [**webhook**](https://github.com/adnanh/webhook) | Lightweight, configurable incoming webhook server | — | 12.3k | MIT | `CLI` |
+| [**taskflow**](https://github.com/taskflow/taskflow) | General-purpose Task-parallel Programming System using Modern C++ | — | 12.3k | Other | `CLI` |
 | [**sentencepiece**](https://github.com/google/sentencepiece) | Unsupervised text tokenizer and detokenizer | — | 12.2k | Apache-2.0 | `CLI` |
 | [**bandwhich**](https://github.com/imsnif/bandwhich) | Terminal bandwidth utilization tool | — | 12.2k | MIT | `CLI` |
 | [**garnet**](https://github.com/microsoft/garnet) | High-performance cache-store | — | 12.1k | MIT | `CLI` |
 | [**bore-cli**](https://github.com/ekzhang/bore) | Modern, simple TCP tunnel in Rust that exposes local ports to a remote server | — | 11.7k | MIT | `CLI` |
-| [**buf**](https://github.com/bufbuild/buf) | New way of working with Protocol Buffers | — | 11.6k | Apache-2.0 | `CLI` |
 | [**linkerd**](https://github.com/linkerd/linkerd2) | Command-line utility to interact with linkerd | — | 11.6k | Apache-2.0 | `CLI` |
+| [**buf**](https://github.com/bufbuild/buf) | New way of working with Protocol Buffers | — | 11.6k | Apache-2.0 | `CLI` |
 | [**xxhash**](https://github.com/Cyan4973/xxHash) | Extremely fast non-cryptographic hash algorithm | — | 11.5k | Other | `CLI` |
-| [**dexidp**](https://github.com/dexidp/dex) | OpenID Connect Identity and OAuth 2.0 Provider | — | 11.3k | Apache-2.0 | `CLI` |
+| [**dexidp**](https://github.com/dexidp/dex) | OpenID Connect Identity and OAuth 2.0 Provider | — | 11.4k | Apache-2.0 | `CLI` |
+| [**pocket-id**](https://github.com/pocket-id/pocket-id) | Open-source identity provider for secure user authentication | — | 11.3k | BSD-2-Clause | `CLI` |
 | [**patch-package**](https://github.com/ds300/patch-package) | Fix broken node modules instantly | — | 11.2k | MIT | `CLI` |
-| [**pocket-id**](https://github.com/pocket-id/pocket-id) | Open-source identity provider for secure user authentication | — | 11.1k | BSD-2-Clause | `CLI` |
 | [**ftxui**](https://github.com/ArthurSonzogni/FTXUI) | C++ Functional Terminal User Interface | — | 11k | MIT | `CLI` |
 | [**nikto**](https://github.com/sullo/nikto) | Web server scanner | — | 10.9k | Other | `CLI` |
 | [**dtm**](https://github.com/dtm-labs/dtm) | Cross-language distributed transaction manager | — | 10.9k | BSD-3-Clause | `CLI` |
@@ -177,28 +177,28 @@
 | [**buildkit**](https://github.com/moby/buildkit) | Concurrent, cache-efficient, and Dockerfile-agnostic builder toolkit | — | 10.5k | Apache-2.0 | `CLI` |
 | [**hexyl**](https://github.com/sharkdp/hexyl) | Command-line hex viewer | — | 10.4k | Apache-2.0 | `CLI` |
 | [**opencc**](https://github.com/BYVoid/OpenCC) | Simplified-traditional Chinese conversion tool | — | 10.2k | Apache-2.0 | `CLI` |
+| [**bubblewrap**](https://github.com/containers/bubblewrap) | Unprivileged sandboxing tool for Linux | — | 10.1k | Other | `CLI` |
 | [**hunk**](https://github.com/modem-dev/hunk) | Review-first terminal diff viewer for agent-authored changesets | — | 10.1k | MIT | `CLI` |
-| [**bubblewrap**](https://github.com/containers/bubblewrap) | Unprivileged sandboxing tool for Linux | — | 10k | Other | `CLI` |
 | [**bash-snippets**](https://github.com/alexanderepstein/Bash-Snippets) | Collection of small bash scripts for heavy terminal users | — | 10k | MIT | `CLI` |
 | [**pkgx**](https://github.com/pkgxdev/pkgx) | Standalone binary that can run anything | — | 9.9k | Apache-2.0 | `CLI` |
 | [**modsecurity**](https://github.com/owasp-modsecurity/ModSecurity) | Libmodsecurity is one component of the ModSecurity v3 project | — | 9.9k | Apache-2.0 | `CLI` |
 | [**m-cli**](https://github.com/rgcr/m-cli) | Swiss Army Knife for macOS | — | 9.9k | MIT | `CLI` |
 | [**re2**](https://github.com/google/re2) | Alternative to backtracking PCRE-style regular expression engines | — | 9.9k | BSD-3-Clause | `CLI` |
-| [**fresh-editor**](https://github.com/sinelaw/fresh) | Text editor for your terminal: easy, powerful and fast | — | 9.8k | GPL-3.0 | `CLI` |
+| [**fresh-editor**](https://github.com/sinelaw/fresh) | Text editor for your terminal: easy, powerful and fast | — | 9.9k | GPL-3.0 | `CLI` |
 | [**checkstyle**](https://github.com/checkstyle/checkstyle) | Check Java source against a coding standard | — | 9.7k | LGPL-2.1 | `CLI` |
-| [**lf**](https://github.com/gokcehan/lf) | Terminal file manager | — | 9.6k | MIT | `CLI` |
+| [**lf**](https://github.com/gokcehan/lf) | Terminal file manager | — | 9.7k | MIT | `CLI` |
 | [**cfssl**](https://github.com/cloudflare/cfssl) | CloudFlare's PKI toolkit | — | 9.5k | BSD-2-Clause | `CLI` |
 | [**fisher**](https://github.com/jorgebucaran/fisher) | Plugin manager for the Fish shell | — | 9.5k | MIT | `CLI` |
-| [**testssl**](https://github.com/testssl/testssl.sh) | Tool which checks for the support of TLS/SSL ciphers and flaws | — | 9.3k | GPL-2.0 | `CLI` |
+| [**testssl**](https://github.com/testssl/testssl.sh) | Tool which checks for the support of TLS/SSL ciphers and flaws | — | 9.4k | GPL-2.0 | `CLI` |
 | [**mapscii**](https://github.com/rastapasta/mapscii) | Whole World In Your Console | — | 9.3k | MIT | `CLI` |
-| [**shfmt**](https://github.com/mvdan/sh) | Autoformat shell script source code | — | 9.3k | BSD-3-Clause | `CLI` |
 | [**capstone**](https://github.com/capstone-engine/capstone) | Multi-platform, multi-architecture disassembly framework | — | 9.3k | — | `CLI` |
+| [**shfmt**](https://github.com/mvdan/sh) | Autoformat shell script source code | — | 9.3k | BSD-3-Clause | `CLI` |
 | [**protoc-gen-grpc-web**](https://github.com/grpc/grpc-web) | Protoc plugin that generates code for gRPC-Web clients | — | 9.3k | Apache-2.0 | `CLI` |
 | [**chisel**](https://github.com/meta/chisel) | Collection of LLDB commands to assist debugging iOS apps | — | 9.2k | MIT | `CLI` |
-| [**presenterm**](https://github.com/mfontanini/presenterm) | Terminal slideshow tool | — | 9k | BSD-2-Clause | `CLI` |
+| [**presenterm**](https://github.com/mfontanini/presenterm) | Terminal slideshow tool | — | 9.1k | BSD-2-Clause | `CLI` |
 | [**gperftools**](https://github.com/gperftools/gperftools) | Multi-threaded malloc() and performance analysis tools | — | 9k | BSD-3-Clause | `CLI` |
 | [**go-blueprint**](https://github.com/Melkeydev/go-blueprint) | CLI to streamline Go project setup with standardized structure | — | 9k | MIT | `CLI` |
-| [**swiftformat**](https://github.com/nicklockwood/SwiftFormat) | Formatting tool for reformatting Swift code | — | 9k | MIT | `CLI` |
+| [**swiftformat**](https://github.com/swiftformat/SwiftFormat) | Formatting tool for reformatting Swift code | — | 9k | MIT | `CLI` |
 | [**flecs**](https://github.com/SanderMertens/flecs) | Fast entity component system for C & C++ | — | 8.9k | Other | `CLI` |
 | [**progress**](https://github.com/Xfennec/progress) | Coreutils progress viewer | — | 8.9k | GPL-3.0 | `CLI` |
 | [**up**](https://github.com/akavel/up) | Tool for writing command-line pipes with instant live preview | — | 8.9k | Apache-2.0 | `CLI` |
@@ -207,7 +207,7 @@
 | [**retdec**](https://github.com/avast/retdec) | Retargetable machine-code decompiler based on LLVM | — | 8.7k | MIT | `CLI` |
 | [**gogcli**](https://github.com/openclaw/gogcli) | Google Suite CLI | — | 8.7k | MIT | `CLI` |
 | [**oatpp**](https://github.com/oatpp/oatpp) | Light and powerful C++ web framework | — | 8.7k | Apache-2.0 | `CLI` |
-| [**nexttrace**](https://github.com/nxtrace/NTrace-core) | Open source visual route tracking CLI tool | — | 8.4k | GPL-3.0 | `CLI` |
+| [**nexttrace**](https://github.com/nxtrace/NTrace-core) | Open source visual route tracking CLI tool | — | 8.5k | GPL-3.0 | `CLI` |
 | [**ntopng**](https://github.com/ntop/ntopng) | Next generation version of the original ntop | — | 8.4k | GPL-3.0 | `CLI` |
 | [**antigen**](https://github.com/zsh-users/antigen) | Plugin manager for zsh, inspired by oh-my-zsh and vundle | — | 8.4k | MIT | `CLI` |
 | [**grex**](https://github.com/pemistahl/grex) | Command-line tool for generating regular expressions | — | 8.3k | Apache-2.0 | `CLI` |
@@ -216,18 +216,19 @@
 | [**wabt**](https://github.com/WebAssembly/wabt) | Web Assembly Binary Toolkit | — | 8.2k | Apache-2.0 | `CLI` |
 | [**wren**](https://github.com/wren-lang/wren) | Small, fast, class-based concurrent scripting language | — | 8.2k | MIT | `CLI` |
 | [**cmake**](https://github.com/Kitware/CMake) | Cross-platform make | — | 8.2k | BSD-3-Clause | `CLI` |
+| [**aircrack-ng**](https://github.com/aircrack-ng/aircrack-ng) | Next-generation aircrack with lots of new features | — | 8.1k | GPL-2.0 | `CLI` |
 | [**gost**](https://github.com/go-gost/gost) | GO Simple Tunnel - a simple tunnel written in golang | — | 8.1k | MIT | `CLI` |
 | [**pixi**](https://github.com/prefix-dev/pixi) | Package management made easy | — | 8.1k | BSD-3-Clause | `CLI` |
 | [**sourcery**](https://github.com/krzysztofzablocki/Sourcery) | Meta-programming for Swift, stop writing boilerplate code | — | 8k | MIT | `CLI` |
 | [**zsh-completions**](https://github.com/zsh-users/zsh-completions) | Additional completion definitions for zsh | — | 7.9k | Other | `CLI` |
 | [**peco**](https://github.com/peco/peco) | Simplistic interactive filtering tool | — | 7.9k | MIT | `CLI` |
+| [**rio-terminal**](https://github.com/raphamorim/rio) | Hardware-accelerated GPU terminal emulator powered by WebGPU | — | 7.9k | MIT | `CLI` |
 | [**mcfly**](https://github.com/cantino/mcfly) | Fly through your shell history | — | 7.8k | MIT | `CLI` |
-| [**rio-terminal**](https://github.com/raphamorim/rio) | Hardware-accelerated GPU terminal emulator powered by WebGPU | — | 7.8k | MIT | `CLI` |
 | [**dependency-check**](https://github.com/dependency-check/DependencyCheck) | OWASP dependency-check | — | 7.8k | Apache-2.0 | `CLI` |
 | [**boa**](https://github.com/boa-dev/boa) | Embeddable and experimental Javascript engine written in Rust | — | 7.8k | MIT | `CLI` |
-| [**sshx**](https://github.com/ekzhang/sshx) | Fast, collaborative live terminal sharing over the web | — | 7.7k | MIT | `CLI` |
+| [**sshx**](https://github.com/ekzhang/sshx) | Fast, collaborative live terminal sharing over the web | — | 7.8k | MIT | `CLI` |
 | [**sidekick**](https://github.com/MightyMoud/sidekick) | Deploy applications to your VPS | — | 7.6k | GPL-3.0 | `CLI` |
-| [**sd**](https://github.com/chmln/sd) | Intuitive find & replace CLI | — | 7.5k | MIT | `CLI` |
+| [**sd**](https://github.com/chmln/sd) | Intuitive find & replace CLI | — | 7.6k | MIT | `CLI` |
 | [**calicoctl**](https://github.com/projectcalico/calico) | Calico CLI tool | — | 7.5k | Apache-2.0 | `CLI` |
 | [**jerryscript**](https://github.com/jerryscript-project/jerryscript) | Ultra-lightweight JavaScript engine for the Internet of Things | — | 7.4k | Apache-2.0 | `CLI` |
 | [**terminal-notifier**](https://github.com/julienXX/terminal-notifier) | Send macOS User Notifications from the command-line | — | 7.4k | Other | `CLI` |
@@ -237,19 +238,19 @@
 | [**virtctl**](https://github.com/kubevirt/kubevirt) | Allows for using more advanced kubevirt features | — | 7.3k | Apache-2.0 | `CLI` |
 | [**sapling**](https://github.com/meta/sapling) | Source control client | — | 7.3k | GPL-2.0 | `CLI` |
 | [**wstunnel**](https://github.com/erebe/wstunnel) | Tunnel all your traffic over Websocket or HTTP2 | — | 7.3k | BSD-3-Clause | `CLI` |
-| [**mockery**](https://github.com/vektra/mockery) | Mock code autogenerator for Golang | — | 7.2k | BSD-3-Clause | `CLI` |
 | [**rustup**](https://github.com/rust-lang/rustup) | Rust toolchain installer | — | 7.2k | Apache-2.0 | `CLI` |
+| [**mockery**](https://github.com/vektra/mockery) | Mock code autogenerator for Golang | — | 7.2k | BSD-3-Clause | `CLI` |
 | [**planoai**](https://github.com/katanemo/plano) | CLI for Plano | — | 7.2k | Apache-2.0 | `CLI` |
-| [**detekt**](https://github.com/detekt/detekt) | Static code analysis for Kotlin | — | 7.1k | Apache-2.0 | `CLI` |
-| [**sk**](https://github.com/skim-rs/skim) | Fuzzy Finder in rust! | — | 7k | MIT | `CLI` |
-| [**tuios**](https://github.com/Gaurav-Gosain/tuios) | Terminal UI OS (Terminal Multiplexer) | — | 7k | MIT | `CLI` |
+| [**detekt**](https://github.com/detekt/detekt) | Static code analysis for Kotlin | — | 7.2k | Apache-2.0 | `CLI` |
+| [**tuios**](https://github.com/Gaurav-Gosain/tuios) | Terminal UI OS (Terminal Multiplexer) | — | 7.1k | MIT | `CLI` |
+| [**sk**](https://github.com/skim-rs/skim) | Fuzzy Finder in rust! | — | 7.1k | MIT | `CLI` |
 | [**afl++**](https://github.com/AFLplusplus/AFLplusplus) | American Fuzzy Lop++ | — | 7k | AGPL-3.0 | `CLI` |
-| [**chsrc**](https://github.com/RubyMetric/chsrc) | Change Source for every software on every platform from the command-line | — | 6.9k | GPL-3.0 | `CLI` |
-| [**zsh-autocomplete**](https://github.com/marlonrichert/zsh-autocomplete) | Real-time type-ahead completion for Zsh | — | 6.8k | MIT | `CLI` |
-| [**sysbench**](https://github.com/akopytov/sysbench) | System performance benchmark tool | — | 6.8k | GPL-2.0 | `CLI` |
-| [**h3**](https://github.com/uber/h3) | Hexagonal hierarchical geospatial indexing system | — | 6.8k | Apache-2.0 | `CLI` |
-| [**tbb**](https://github.com/uxlfoundation/oneTBB) | Rich and complete approach to parallelism in C++ | — | 6.8k | Apache-2.0 | `CLI` |
+| [**chsrc**](https://github.com/RubyMetric/chsrc) | Change Source for every software on every platform from the command-line | — | 7k | GPL-3.0 | `CLI` |
 | [**vite-plus**](https://github.com/voidzero-dev/vite-plus) | Unified toolchain and entry point for web development | — | 6.8k | MIT | `CLI` |
+| [**h3**](https://github.com/uber/h3) | Hexagonal hierarchical geospatial indexing system | — | 6.8k | Apache-2.0 | `CLI` |
+| [**zsh-autocomplete**](https://github.com/marlonrichert/zsh-autocomplete) | Real-time type-ahead completion for Zsh | — | 6.8k | MIT | `CLI` |
+| [**tbb**](https://github.com/uxlfoundation/oneTBB) | Rich and complete approach to parallelism in C++ | — | 6.8k | Apache-2.0 | `CLI` |
+| [**sysbench**](https://github.com/akopytov/sysbench) | System performance benchmark tool | — | 6.8k | GPL-2.0 | `CLI` |
 | [**mailcatcher**](https://github.com/sj26/mailcatcher) | Catches mail and serves it through a dream | — | 6.8k | Other | `CLI` |
 | [**pyenv-virtualenv**](https://github.com/pyenv/pyenv-virtualenv) | Pyenv plugin to manage virtualenv | — | 6.7k | MIT | `CLI` |
 | [**beanstalkd**](https://github.com/beanstalkd/beanstalkd) | Generic work queue originally designed to reduce web latency | — | 6.7k | Other | `CLI` |
@@ -264,48 +265,49 @@
 | [**elvish**](https://github.com/elves/elvish) | Friendly and expressive shell | — | 6.4k | BSD-2-Clause | `CLI` |
 | [**bats-core**](https://github.com/bats-core/bats-core) | Bash Automated Testing System | — | 6.4k | MIT | `CLI` |
 | [**cue**](https://github.com/cue-lang/cue) | Validate and define text-based and dynamic configuration | — | 6.4k | Apache-2.0 | `CLI` |
-| [**procs**](https://github.com/dalance/procs) | Modern replacement for ps written in Rust | — | 6.3k | MIT | `CLI` |
-| [**harfbuzz**](https://github.com/harfbuzz/harfbuzz) | OpenType text shaping engine | — | 6.3k | Other | `CLI` |
 | [**openfga**](https://github.com/openfga/openfga) | High performance and flexible authorization/permission engine | — | 6.3k | Apache-2.0 | `CLI` |
+| [**harfbuzz**](https://github.com/harfbuzz/harfbuzz) | OpenType text shaping engine | — | 6.3k | Other | `CLI` |
+| [**procs**](https://github.com/dalance/procs) | Modern replacement for ps written in Rust | — | 6.3k | MIT | `CLI` |
+| [**luau**](https://github.com/luau-lang/luau) | Fast, safe, gradually typed embeddable scripting language derived from Lua | — | 6.3k | MIT | `CLI` |
 | [**magic_enum**](https://github.com/Neargye/magic_enum) | Static reflection for enums (to string, from string, iteration) for modern C++ | — | 6.3k | MIT | `CLI` |
 | [**dehydrated**](https://github.com/dehydrated-io/dehydrated) | LetsEncrypt/acme client implemented as a shell-script | — | 6.3k | MIT | `CLI` |
-| [**luau**](https://github.com/luau-lang/luau) | Fast, safe, gradually typed embeddable scripting language derived from Lua | — | 6.3k | MIT | `CLI` |
 | [**duktape**](https://github.com/svaarala/duktape) | Embeddable Javascript engine with compact footprint | — | 6.2k | MIT | `CLI` |
 | [**openh264**](https://github.com/cisco/openh264) | H.264 codec from Cisco | — | 6.2k | BSD-2-Clause | `CLI` |
 | [**keyd**](https://github.com/rvaiya/keyd) | Key remapping daemon for Linux | — | 6.2k | MIT | `CLI` |
 | [**volcano-cli**](https://github.com/volcano-sh/volcano) | CLI for Volcano, Cloud Native Batch System | — | 6.2k | Apache-2.0 | `CLI` |
 | [**foreman**](https://github.com/ddollar/foreman) | Manage Procfile-based applications | — | 6.2k | MIT | `CLI` |
 | [**pyoxidizer**](https://github.com/indygreg/PyOxidizer) | Modern Python application packaging and distribution tool | — | 6.2k | MPL-2.0 | `CLI` |
-| [**xxh**](https://github.com/xxh/xxh) | Bring your favorite shell wherever you go through the ssh | — | 6.1k | BSD-2-Clause | `CLI` |
+| [**xxh**](https://github.com/xxh/xxh) | Bring your favorite shell wherever you go through the ssh | — | 6.2k | BSD-2-Clause | `CLI` |
 | [**baidupcs-go**](https://github.com/qjfoidnh/BaiduPCS-Go) | Terminal utility for Baidu Network Disk | — | 6.1k | Apache-2.0 | `CLI` |
 | [**recon-ng**](https://github.com/lanmaster53/recon-ng) | Web Reconnaissance Framework | — | 6.1k | GPL-3.0 | `CLI` |
 | [**jira-cli**](https://github.com/ankitpokhrel/jira-cli) | Feature-rich interactive Jira CLI | — | 6.1k | MIT | `CLI` |
-| [**serf**](https://github.com/hashicorp/serf) | Service orchestration and management tool | — | 6.1k | MPL-2.0 | `CLI` |
 | [**cargo-flamegraph**](https://github.com/flamegraph-rs/flamegraph) | Easy flamegraphs for Rust projects and everything else | — | 6.1k | Apache-2.0 | `CLI` |
+| [**serf**](https://github.com/hashicorp/serf) | Service orchestration and management tool | — | 6.1k | MPL-2.0 | `CLI` |
 | [**spark**](https://github.com/holman/spark) | Sparklines for the shell | — | 6.1k | MIT | `CLI` |
 | [**zplug**](https://github.com/zplug/zplug) | Next-generation plugin manager for zsh | — | 6k | MIT | `CLI` |
 | [**maturin**](https://github.com/PyO3/maturin) | Build and publish Rust crates as Python packages | — | 6k | Apache-2.0 | `CLI` |
 | [**permify**](https://github.com/Permify/permify) | Open-source authorization service & policy engine based on Google Zanzibar | — | 6k | AGPL-3.0 | `CLI` |
 | [**clipboard**](https://github.com/Slackadays/Clipboard) | Cut, copy, and paste anything, anywhere, all from the terminal | — | 6k | GPL-3.0 | `CLI` |
+| [**gemini-api-cli**](https://github.com/google-gemini/gemini-api-cli) | CLI for Gemini models, media generation, and managed agents | — | 5.9k | Apache-2.0 | `CLI` |
 | [**grpcui**](https://github.com/fullstorydev/grpcui) | Interactive web UI for gRPC, along the lines of postman | — | 5.9k | MIT | `CLI` |
 | [**garble**](https://github.com/burrowers/garble) | Obfuscate Go builds | — | 5.9k | BSD-3-Clause | `CLI` |
 | [**adr-tools**](https://github.com/npryce/adr-tools) | CLI tool for working with Architecture Decision Records | — | 5.8k | Other | `CLI` |
 | [**karmadactl**](https://github.com/karmada-io/karmada) | CLI for Karmada control plane | — | 5.8k | Apache-2.0 | `CLI` |
-| [**cc-switch-cli**](https://github.com/SaladDay/cc-switch-cli) | All-in-one assistant tool for Claude Code, Codex, Gemini, OpenCode and OpenClaw | — | 5.7k | MIT | `CLI` |
+| [**cc-switch-cli**](https://github.com/SaladDay/cc-switch-cli) | All-in-one assistant tool for Claude Code, Codex, Gemini, OpenCode and OpenClaw | — | 5.8k | MIT | `CLI` |
 | [**rocq**](https://github.com/rocq-prover/rocq) | Proof assistant for higher-order logic | — | 5.7k | LGPL-2.1 | `CLI` |
 | [**lief-patchelf**](https://github.com/lief-project/LIEF) | Robust, modern reimplementation of patchelf based on the LIEF | — | 5.7k | Apache-2.0 | `CLI` |
-| [**bloaty**](https://github.com/google/bloaty) | Size profiler for binaries | — | 5.6k | Apache-2.0 | `CLI` |
-| [**gemini-api-cli**](https://github.com/google-gemini/gemini-api-cli) | CLI for Gemini models, media generation, and managed agents | — | 5.6k | Apache-2.0 | `CLI` |
 | [**fallow**](https://github.com/fallow-rs/fallow) | Codebase intelligence for TypeScript and JavaScript | — | 5.6k | MIT | `CLI` |
+| [**bloaty**](https://github.com/google/bloaty) | Size profiler for binaries | — | 5.6k | Apache-2.0 | `CLI` |
 | [**phpbrew**](https://github.com/phpbrew/phpbrew) | Brew & manage PHP versions in pure PHP at HOME | — | 5.5k | MIT | `CLI` |
 | [**WeTTY**](https://github.com/butlerx/wetty) | Terminal in browser over http/https. | — | 5.5k | MIT | `SH` |
 | [**semver**](https://github.com/npm/node-semver) | Semantic version parser for node (the one npm uses) | — | 5.5k | ISC | `CLI` |
 | [**viddy**](https://github.com/sachaos/viddy) | Modern watch command | — | 5.5k | MIT | `CLI` |
-| [**hy**](https://github.com/hylang/hy) | Dialect of Lisp that's embedded in Python | — | 5.4k | Other | `CLI` |
+| [**hy**](https://github.com/hylang/hy) | Dialect of Lisp that's embedded in Python | — | 5.5k | Other | `CLI` |
 | [**cjdns**](https://github.com/cjdelisle/cjdns) | Advanced mesh routing system with cryptographic addressing | — | 5.4k | GPL-3.0 | `CLI` |
 | [**glslviewer**](https://github.com/patriciogonzalezvivo/glslViewer) | Live-coding console tool that renders GLSL Shaders | — | 5.4k | BSD-3-Clause | `CLI` |
-| [**tetra**](https://github.com/cilium/tetragon) | Tetragon CLI to observe, manage and troubleshoot Tetragon instances | — | 5.3k | Apache-2.0 | `CLI` |
+| [**tetra**](https://github.com/cilium/tetragon) | Tetragon CLI to observe, manage and troubleshoot Tetragon instances | — | 5.4k | Apache-2.0 | `CLI` |
 | [**stlink**](https://github.com/stlink-org/stlink) | STM32 discovery line Linux programmer | — | 5.3k | BSD-3-Clause | `CLI` |
+| [**google-colab-cli**](https://github.com/googlecolab/google-colab-cli) | Command-line interface for Google Colab | — | 5.2k | Apache-2.0 | `CLI` |
 | [**credo**](https://github.com/rrrene/credo) | Static code analysis tool for the Elixir | — | 5.2k | MIT | `CLI` |
 | [**fpp**](https://github.com/meta/PathPicker) | CLI program that accepts piped input and presents files for selection | — | 5.2k | MIT | `CLI` |
 | [**asciidoctor**](https://github.com/asciidoctor/asciidoctor) | Text processor and publishing toolchain for AsciiDoc | — | 5.2k | Other | `CLI` |
@@ -323,108 +325,107 @@
 | [**passenger**](https://github.com/phusion/passenger) | Server for Ruby, Python, and Node.js apps via Apache/NGINX | — | 5.1k | MIT | `CLI` |
 | [**spoofdpi**](https://github.com/xvzc/SpoofDPI) | Simple and fast anti-censorship tool written in Go | — | 5.1k | Apache-2.0 | `CLI` |
 | [**vulture**](https://github.com/jendrikseipp/vulture) | Find dead Python code | — | 5.1k | MIT | `CLI` |
-| [**crow**](https://github.com/CrowCpp/Crow) | Fast and Easy to use microframework for the web | — | 5k | Other | `CLI` |
+| [**crow**](https://github.com/CrowCpp/Crow) | Fast and Easy to use microframework for the web | — | 5.1k | Other | `CLI` |
 | [**fzf-tab**](https://github.com/Aloxaf/fzf-tab) | Replace zsh completion selection menu with fzf | — | 5k | MIT | `CLI` |
 | [**ssh3**](https://github.com/francoismichel/ssh3) | Faster and richer secure shell using HTTP/3 | — | 5k | Apache-2.0 | `CLI` |
 | [**msdfgen**](https://github.com/Chlumsky/msdfgen) | Multi-channel signed distance field generator | — | 5k | MIT | `CLI` |
+| [**topgrade**](https://github.com/topgrade-rs/topgrade) | Upgrade all the things | — | 5k | GPL-3.0 | `CLI` |
+| [**Termux:API**](https://github.com/termux/termux-api) | Access Android functions from Termux | — | 5k | — | `Mob` |
 | [**pidcat**](https://github.com/JakeWharton/pidcat) | Colored logcat script to show entries only for specified app | — | 5k | Apache-2.0 | `CLI` |
-| [**topgrade**](https://github.com/topgrade-rs/topgrade) | Upgrade all the things | — | 4.9k | GPL-3.0 | `CLI` |
 | [**xcodes**](https://github.com/XcodesOrg/xcodes) | Command-line tool to install and switch between multiple versions of Xcode | — | 4.9k | MIT | `CLI` |
 | [**zinit**](https://github.com/zdharma-continuum/zinit) | Flexible and fast Zsh plugin manager | — | 4.9k | MIT | `CLI` |
-| [**Termux:API**](https://github.com/termux/termux-api) | Access Android functions from Termux | — | 4.9k | — | `Mob` |
+| [**c2rust**](https://github.com/immunant/c2rust) | Migrate C code to Rust | — | 4.9k | Other | `CLI` |
 | [**youplot**](https://github.com/red-data-tools/YouPlot) | Command-line tool that draw plots on the terminal | — | 4.9k | MIT | `CLI` |
 | [**lxc**](https://github.com/canonical/lxd) | CLI client for interacting with LXD | — | 4.9k | AGPL-3.0 | `CLI` |
-| [**c2rust**](https://github.com/immunant/c2rust) | Migrate C code to Rust | — | 4.9k | Other | `CLI` |
-| [**jo**](https://github.com/jpmens/jo) | JSON output from a shell | — | 4.9k | Other | `CLI` |
 | [**xplr**](https://github.com/sayanarijit/xplr) | Hackable, minimal, fast TUI file explorer | — | 4.9k | MIT | `CLI` |
-| [**google-colab-cli**](https://github.com/googlecolab/google-colab-cli) | Command-line interface for Google Colab | — | 4.9k | Apache-2.0 | `CLI` |
+| [**jo**](https://github.com/jpmens/jo) | JSON output from a shell | — | 4.9k | Other | `CLI` |
 | [**cxxopts**](https://github.com/jarro2783/cxxopts) | Lightweight C++ command-line option parser | — | 4.8k | MIT | `CLI` |
 | [**shellharden**](https://github.com/anordal/shellharden) | Bash syntax highlighter that encourages/fixes variables quoting | — | 4.8k | MPL-2.0 | `CLI` |
 | [**uthash**](https://github.com/troydhanson/uthash) | C macros for hash tables and more | — | 4.8k | Other | `CLI` |
+| [**netwatch**](https://github.com/matthart1983/netwatch) | Cross-platform realtime network diagnostics TUI | — | 4.8k | MIT | `CLI` |
 | [**melody**](https://github.com/yoav-lavi/melody) | Language that compiles to regular expressions | — | 4.7k | Apache-2.0 | `CLI` |
 | [**zimfw**](https://github.com/zimfw/zimfw) | Zsh plugin manager | — | 4.7k | MIT | `CLI` |
 | [**liquidprompt**](https://github.com/liquidprompt/liquidprompt) | Adaptive prompt for bash and zsh shells | — | 4.7k | AGPL-3.0 | `CLI` |
 | [**readerwriterqueue**](https://github.com/cameron314/readerwriterqueue) | Fast single-producer, single-consumer lock-free queue for C++ | — | 4.7k | Other | `CLI` |
 | [**autopep8**](https://github.com/hhatto/autopep8) | Automatically formats Python code to conform to the PEP 8 style guide | — | 4.7k | MIT | `CLI` |
 | [**gcviewer**](https://github.com/chewiebug/GCViewer) | Java garbage collection visualization tool | — | 4.6k | Other | `CLI` |
-| [**netwatch**](https://github.com/matthart1983/netwatch) | Cross-platform realtime network diagnostics TUI | — | 4.6k | MIT | `CLI` |
 | [**displayplacer**](https://github.com/jakehilborn/displayplacer) | Utility to configure multi-display resolutions and arrangements | — | 4.6k | MIT | `CLI` |
+| [**binsider**](https://github.com/orhun/binsider) | Analyzes ELF binaries | — | 4.6k | Apache-2.0 | `CLI` |
 | [**cli11**](https://github.com/CLIUtils/CLI11) | Simple and intuitive command-line parser for C++11 | — | 4.6k | Other | `CLI` |
-| [**binsider**](https://github.com/orhun/binsider) | Analyzes ELF binaries | — | 4.5k | Apache-2.0 | `CLI` |
 | [**samply**](https://github.com/mstange/samply) | CLI sampling profiler | — | 4.5k | Apache-2.0 | `CLI` |
 | [**easy-rsa**](https://github.com/OpenVPN/easy-rsa) | CLI utility to build and manage a PKI CA | — | 4.5k | Other | `CLI` |
 | [**evans**](https://github.com/ktr0731/evans) | More expressive universal gRPC client | — | 4.5k | MIT | `CLI` |
 | [**hstr**](https://github.com/dvorka/hstr) | Bash and zsh history suggest box | — | 4.5k | Apache-2.0 | `CLI` |
 | [**gam**](https://github.com/GAM-team/GAM) | Command-line management for Google Workspace | — | 4.5k | Apache-2.0 | `CLI` |
+| [**zvec-grep**](https://github.com/zvec-ai/zvec-grep) | Agent-friendly hybrid workspace search across code and non-code content | — | 4.5k | Apache-2.0 | `CLI` |
 | [**docfx**](https://github.com/dotnet/docfx) | Tools for building and publishing API documentation for .NET projects | — | 4.5k | MIT | `CLI` |
 | [**moco**](https://github.com/dreamhead/moco) | Stub server with Maven, Gradle, Scala, and shell integration | — | 4.4k | MIT | `CLI` |
-| [**zvec-grep**](https://github.com/zvec-ai/zvec-grep) | Agent-friendly hybrid workspace search across code and non-code content | — | 4.4k | Apache-2.0 | `CLI` |
 | [**step**](https://github.com/smallstep/cli) | Crypto and x509 Swiss-Army-Knife | — | 4.4k | Apache-2.0 | `CLI` |
+| [**quickjs-ng**](https://github.com/quickjs-ng/quickjs) | QuickJS, the Next Generation: a mighty JavaScript engine | — | 4.4k | MIT | `CLI` |
+| [**rizin**](https://github.com/rizinorg/rizin) | UNIX-like reverse engineering framework and command-line toolset | — | 4.4k | LGPL-3.0 | `CLI` |
 | [**coconut**](https://github.com/evhub/coconut) | Simple, elegant, Pythonic functional programming | — | 4.4k | Apache-2.0 | `CLI` |
 | [**cmu-pocketsphinx**](https://github.com/cmusphinx/pocketsphinx) | Lightweight speech recognition engine for mobile devices | — | 4.4k | Other | `CLI` |
-| [**quickjs-ng**](https://github.com/quickjs-ng/quickjs) | QuickJS, the Next Generation: a mighty JavaScript engine | — | 4.3k | MIT | `CLI` |
-| [**rizin**](https://github.com/rizinorg/rizin) | UNIX-like reverse engineering framework and command-line toolset | — | 4.3k | LGPL-3.0 | `CLI` |
 | [**nextdns**](https://github.com/nextdns/nextdns) | CLI for NextDNS's DNS-over-HTTPS (DoH) | — | 4.3k | MIT | `CLI` |
 | [**gator**](https://github.com/open-policy-agent/gatekeeper) | CLI Utility for Open Policy Agent Gatekeeper | — | 4.3k | Apache-2.0 | `CLI` |
 | [**taze**](https://github.com/made-in-common/taze) | Modern cli tool that keeps your deps fresh | — | 4.3k | MIT | `CLI` |
 | [**patchelf**](https://github.com/NixOS/patchelf) | Modify dynamic ELF executables | — | 4.3k | GPL-3.0 | `CLI` |
 | [**riemann**](https://github.com/riemann/riemann) | Event stream processor | — | 4.3k | EPL-1.0 | `CLI` |
 | [**typos-cli**](https://github.com/crate-ci/typos) | Source code spell checker | — | 4.3k | Apache-2.0 | `CLI` |
-| [**moon**](https://github.com/moonrepo/moon) | Task runner and repo management tool for the web ecosystem, written in Rust | — | 4.2k | MIT | `CLI` |
 | [**lychee**](https://github.com/lycheeverse/lychee) | Fast, async, resource-friendly link checker | — | 4.2k | Apache-2.0 | `CLI` |
-| [**dynomite**](https://github.com/Netflix/dynomite) | Generic dynamo implementation for different k-v storage engines | — | 4.2k | Apache-2.0 | `CLI` |
+| [**moon**](https://github.com/moonrepo/moon) | Task runner and repo management tool for the web ecosystem, written in Rust | — | 4.2k | MIT | `CLI` |
 | [**verilator**](https://github.com/verilator/verilator) | Verilog simulator | — | 4.2k | Other | `CLI` |
+| [**dynomite**](https://github.com/Netflix/dynomite) | Generic dynamo implementation for different k-v storage engines | — | 4.2k | Apache-2.0 | `CLI` |
 | [**wild**](https://github.com/wild-linker/wild) | Very fast linker for Linux | — | 4.2k | Apache-2.0 | `CLI` |
-| [**lsix**](https://github.com/hackerb9/lsix) | Shows thumbnails in terminal using sixel graphics | — | 4.2k | GPL-3.0 | `CLI` |
 | [**dprint**](https://github.com/dprint/dprint) | Pluggable and configurable code formatting platform written in Rust | — | 4.2k | MIT | `CLI` |
+| [**lsix**](https://github.com/hackerb9/lsix) | Shows thumbnails in terminal using sixel graphics | — | 4.2k | GPL-3.0 | `CLI` |
+| [**martin**](https://github.com/maplibre/martin) | Blazing fast tile server, tile generation, and mbtiles tooling | — | 4.2k | Apache-2.0 | `CLI` |
 | [**amp**](https://github.com/jmacdonald/amp) | Text editor for your terminal | — | 4.1k | Other | `CLI` |
-| [**martin**](https://github.com/maplibre/martin) | Blazing fast tile server, tile generation, and mbtiles tooling | — | 4.1k | Apache-2.0 | `CLI` |
 | [**pyupgrade**](https://github.com/asottile/pyupgrade) | Upgrade syntax for newer versions of Python | — | 4.1k | MIT | `CLI` |
 | [**gofumpt**](https://github.com/mvdan/gofumpt) | Stricter gofmt | — | 4.1k | BSD-3-Clause | `CLI` |
+| [**ipsw**](https://github.com/blacktop/ipsw) | Research tool for iOS & macOS devices | — | 4.1k | MIT | `CLI` |
 | [**nali**](https://github.com/zu1k/nali) | Tool for querying IP geographic information and CDN provider | — | 4.1k | MIT | `CLI` |
 | [**haskell-stack**](https://github.com/commercialhaskell/stack) | Cross-platform program for developing Haskell projects | — | 4.1k | Other | `CLI` |
-| [**ipsw**](https://github.com/blacktop/ipsw) | Research tool for iOS & macOS devices | — | 4.1k | MIT | `CLI` |
 | [**screenfetch**](https://github.com/KittyKatt/screenFetch) | Generate ASCII art with terminal, shell, and OS info | — | 4.1k | GPL-3.0 | `CLI` |
 | [**flex**](https://github.com/westes/flex) | Fast Lexical Analyzer, generates Scanners (tokenizers) | — | 4.1k | Other | `CLI` |
-| [**lazyssh**](https://github.com/Adembc/lazyssh) | Terminal-based SSH manager | — | 4k | Apache-2.0 | `CLI` |
+| [**lazyssh**](https://github.com/Adembc/lazyssh) | Terminal-based SSH manager | — | 4.1k | Apache-2.0 | `CLI` |
 | [**kumactl**](https://github.com/kumahq/kuma) | Kuma control plane command-line utility | — | 4k | Apache-2.0 | `CLI` |
 | [**ruby-build**](https://github.com/rbenv/ruby-build) | Install various Ruby versions and implementations | — | 4k | MIT | `CLI` |
 | [**et**](https://github.com/MisterTea/EternalTerminal) | Remote terminal with IP roaming | — | 4k | Apache-2.0 | `CLI` |
 | [**luvit**](https://github.com/luvit/luvit) | Asynchronous I/O for Lua | — | 4k | Apache-2.0 | `CLI` |
-| [**ouch**](https://github.com/ouch-org/ouch) | Painless compression and decompression for your terminal | — | 3.9k | Other | `CLI` |
+| [**ouch**](https://github.com/ouch-org/ouch) | Painless compression and decompression for your terminal | — | 4k | Other | `CLI` |
 | [**ctre**](https://github.com/hanickadot/compile-time-regular-expressions) | Compile-time regular expression matcher for C++ | — | 3.9k | Apache-2.0 | `CLI` |
 | [**jaq**](https://github.com/01mf02/jaq) | JQ clone focussed on correctness, speed, and simplicity | — | 3.9k | MIT | `CLI` |
 | [**kargo**](https://github.com/akuity/kargo) | Multi-Stage GitOps Continuous Promotion | — | 3.9k | Apache-2.0 | `CLI` |
 | [**ghq**](https://github.com/x-motemen/ghq) | Remote repository management made easy | — | 3.9k | MIT | `CLI` |
-| [**findomain**](https://github.com/Findomain/Findomain) | Cross-platform subdomain enumerator | — | 3.9k | GPL-3.0 | `CLI` |
 | [**dosbox-x**](https://github.com/joncampbell123/dosbox-x) | DOSBox with accurate emulation and wide testing | — | 3.9k | GPL-2.0 | `CLI` |
+| [**findomain**](https://github.com/Findomain/Findomain) | Cross-platform subdomain enumerator | — | 3.9k | GPL-3.0 | `CLI` |
 | [**tengo**](https://github.com/d5/tengo) | Fast script language for Go | — | 3.8k | MIT | `CLI` |
 | [**gist**](https://github.com/defunkt/gist) | Command-line utility for uploading Gists | — | 3.8k | MIT | `CLI` |
 | [**xtensor**](https://github.com/xtensor-stack/xtensor) | Multi-dimensional arrays with broadcasting and lazy computing | — | 3.8k | BSD-3-Clause | `CLI` |
 | [**overmind**](https://github.com/DarthSim/overmind) | Process manager for Procfile-based applications and tmux | — | 3.8k | MIT | `CLI` |
-| [**atac**](https://github.com/Julien-cpsn/ATAC) | Simple API client (Postman-like) in your terminal | — | 3.8k | MIT | `CLI` |
 | [**ox**](https://github.com/curlpipe/ox) | Independent Rust text editor that runs in your terminal | — | 3.8k | GPL-2.0 | `CLI` |
+| [**atac**](https://github.com/Julien-cpsn/ATAC) | Simple API client (Postman-like) in your terminal | — | 3.8k | MIT | `CLI` |
 | [**joshuto**](https://github.com/kamiyaa/joshuto) | Ranger-like terminal file manager written in Rust | — | 3.8k | LGPL-3.0 | `CLI` |
+| [**sem-cli**](https://github.com/Ataraxy-Labs/sem) | Semantic version control CLI with entity-level diffs and blame | — | 3.8k | Apache-2.0 | `CLI` |
 | [**tinymist**](https://github.com/Myriad-Dreamin/tinymist) | Services for Typst | — | 3.7k | Apache-2.0 | `CLI` |
-| [**sem-cli**](https://github.com/Ataraxy-Labs/sem) | Semantic version control CLI with entity-level diffs and blame | — | 3.7k | Apache-2.0 | `CLI` |
 | [**tproxy**](https://github.com/kevwan/tproxy) | CLI tool to proxy and analyze TCP connections | — | 3.7k | MIT | `CLI` |
 | [**sbjson**](https://github.com/SBJson/SBJson) | JSON CLI parser & reformatter based on SBJson v5 | — | 3.7k | BSD-3-Clause | `CLI` |
 | [**wemux**](https://github.com/zolrath/wemux) | Enhances tmux's to provide multiuser terminal multiplexing | — | 3.7k | MIT | `CLI` |
 | [**walk**](https://github.com/antonmedv/walk) | Terminal navigator | — | 3.7k | MIT | `CLI` |
 | [**srt**](https://github.com/Haivision/srt) | Secure Reliable Transport | — | 3.6k | MPL-2.0 | `CLI` |
 | [**ios-deploy**](https://github.com/ios-control/ios-deploy) | Install and debug iPhone apps from the command-line | — | 3.6k | GPL-3.0 | `CLI` |
+| [**openvdb**](https://github.com/AcademySoftwareFoundation/openvdb) | Sparse volumetric data processing toolkit | — | 3.6k | Apache-2.0 | `CLI` |
 | [**rmpc**](https://github.com/mierak/rmpc) | Terminal based Media Player Client with album art support | — | 3.6k | BSD-3-Clause | `CLI` |
 | [**mago**](https://github.com/carthage-software/mago) | Toolchain for PHP to help developers write better code | — | 3.6k | Apache-2.0 | `CLI` |
-| [**openvdb**](https://github.com/AcademySoftwareFoundation/openvdb) | Sparse volumetric data processing toolkit | — | 3.6k | Apache-2.0 | `CLI` |
-| [**vulcain**](https://github.com/dunglas/vulcain) | Fast and idiomatic client-driven REST APIs | — | 3.6k | AGPL-3.0 | `CLI` |
 | [**ddgr**](https://github.com/jarun/ddgr) | DuckDuckGo from the terminal | — | 3.6k | GPL-3.0 | `CLI` |
+| [**vulcain**](https://github.com/dunglas/vulcain) | Fast and idiomatic client-driven REST APIs | — | 3.6k | AGPL-3.0 | `CLI` |
 | [**pycparser**](https://github.com/eliben/pycparser) | C parser in Python | — | 3.6k | Other | `CLI` |
-| [**argparse**](https://github.com/p-ranav/argparse) | Argument Parser for Modern C++ | — | 3.6k | MIT | `CLI` |
-| [**bdw-gc**](https://github.com/bdwgc/bdwgc) | Garbage collector for C and C++ | — | 3.6k | Other | `CLI` |
 | [**winetricks**](https://github.com/Winetricks/winetricks) | Automatic workarounds for problems in Wine | — | 3.6k | LGPL-2.1 | `CLI` |
+| [**bdw-gc**](https://github.com/bdwgc/bdwgc) | Garbage collector for C and C++ | — | 3.6k | Other | `CLI` |
+| [**argparse**](https://github.com/p-ranav/argparse) | Argument Parser for Modern C++ | — | 3.6k | MIT | `CLI` |
 | [**openj9**](https://github.com/eclipse-openj9/openj9) | High performance, scalable, Java virtual machine | — | 3.6k | Other | `CLI` |
-| [**imageoptim-cli**](https://github.com/JamieMason/ImageOptim-CLI) | CLI for ImageOptim, ImageAlpha and JPEGmini | — | 3.5k | MIT | `CLI` |
 | [**f3**](https://github.com/AltraMayor/f3) | Test various flash cards | — | 3.5k | GPL-3.0 | `CLI` |
+| [**imageoptim-cli**](https://github.com/JamieMason/ImageOptim-CLI) | CLI for ImageOptim, ImageAlpha and JPEGmini | — | 3.5k | MIT | `CLI` |
 | [**spek**](https://github.com/alexkay/spek) | Acoustic spectrum analyser | — | 3.5k | GPL-3.0 | `CLI` |
 | [**gravitino**](https://github.com/apache/gravitino) | High-performance, geo-distributed, and federated metadata lake | — | 3.5k | Apache-2.0 | `CLI` |
 | [**uftrace**](https://github.com/namhyung/uftrace) | Function graph tracer for C/C++/Rust | — | 3.5k | GPL-2.0 | `CLI` |
@@ -439,38 +440,38 @@
 | [**indicators**](https://github.com/p-ranav/indicators) | Activity indicators for modern C++ | — | 3.4k | MIT | `CLI` |
 | [**trurl**](https://github.com/curl/trurl) | Command-line tool for URL parsing and manipulation | — | 3.4k | Other | `CLI` |
 | [**protoc-gen-go**](https://github.com/protocolbuffers/protobuf-go) | Go support for Google's protocol buffers | — | 3.4k | BSD-3-Clause | `CLI` |
-| [**ghz**](https://github.com/bojand/ghz) | Simple gRPC benchmarking and load testing tool | — | 3.4k | Apache-2.0 | `CLI` |
 | [**json2ts**](https://github.com/bcherny/json-schema-to-typescript) | Compile JSONSchema to TypeScript type declarations | — | 3.4k | MIT | `CLI` |
 | [**ratty**](https://github.com/orhun/ratty) | GPU-rendered terminal emulator with inline 3D graphics | — | 3.4k | MIT | `CLI` |
-| [**virt-manager**](https://github.com/virt-manager/virt-manager) | App for managing virtual machines | — | 3.3k | GPL-2.0 | `CLI` |
+| [**ghz**](https://github.com/bojand/ghz) | Simple gRPC benchmarking and load testing tool | — | 3.4k | Apache-2.0 | `CLI` |
+| [**virt-manager**](https://github.com/virt-manager/virt-manager) | App for managing virtual machines | — | 3.4k | GPL-2.0 | `CLI` |
 | [**sjk**](https://github.com/aragozin/jvm-tools) | Swiss Java Knife | — | 3.3k | Apache-2.0 | `CLI` |
+| [**ddns-updater**](https://github.com/qdm12/ddns-updater) | Lightweight universal DDNS Updater program | — | 3.3k | MIT | `CLI` |
 | [**fzy**](https://github.com/jhawthorn/fzy) | Fast, simple fuzzy text selector with an advanced scoring algorithm | — | 3.3k | MIT | `CLI` |
 | [**smap**](https://github.com/s0md3v/Smap) | Drop-in replacement for Nmap powered by shodan.io | — | 3.3k | AGPL-3.0 | `CLI` |
-| [**ddns-updater**](https://github.com/qdm12/ddns-updater) | Lightweight universal DDNS Updater program | — | 3.3k | MIT | `CLI` |
 | [**percol**](https://github.com/mooz/percol) | Interactive grep tool | — | 3.3k | — | `CLI` |
 | [**minica**](https://github.com/jsha/minica) | Small, simple certificate authority | — | 3.3k | MIT | `CLI` |
 | [**storj-uplink**](https://github.com/storj/storj) | Uplink CLI for the Storj network | — | 3.3k | AGPL-3.0 | `CLI` |
 | [**gnu-getopt**](https://github.com/util-linux/util-linux) | Command-line option parsing utility | — | 3.3k | GPL-2.0 | `CLI` |
 | [**tio**](https://github.com/tio/tio) | Simple TTY terminal I/O application | — | 3.3k | Other | `CLI` |
 | [**dbg-macro**](https://github.com/sharkdp/dbg-macro) | Dbg(…) macro for C++ | — | 3.2k | MIT | `CLI` |
-| [**gomplate**](https://github.com/hairyhenderson/gomplate) | Command-line Golang template processor | — | 3.2k | MIT | `CLI` |
 | [**egctl**](https://github.com/envoyproxy/gateway) | Command-line utility for operating Envoy Gateway | — | 3.2k | Apache-2.0 | `CLI` |
+| [**gomplate**](https://github.com/hairyhenderson/gomplate) | Command-line Golang template processor | — | 3.2k | MIT | `CLI` |
 | [**ccat**](https://github.com/owenthereal/ccat) | Like cat but displays content with syntax highlighting | — | 3.2k | MIT | `CLI` |
 | [**bluepill**](https://github.com/MobileNativeFoundation/bluepill) | Testing tool for iOS that runs UI tests using multiple simulators | — | 3.2k | BSD-2-Clause | `CLI` |
 | [**cloud-nuke**](https://github.com/gruntwork-io/cloud-nuke) | CLI tool to nuke (delete) cloud resources | — | 3.2k | MIT | `CLI` |
 | [**firefoxpwa**](https://github.com/filips123/PWAsForFirefox) | Tool to install, manage and use Progressive Web Apps in Mozilla Firefox | — | 3.2k | MPL-2.0 | `CLI` |
+| [**lammps**](https://github.com/lammps/lammps) | Molecular Dynamics Simulator | — | 3.2k | GPL-2.0 | `CLI` |
 | [**rlwrap**](https://github.com/hanslub42/rlwrap) | Readline wrapper: adds readline support to tools that lack it | — | 3.2k | GPL-2.0 | `CLI` |
 | [**phoronix-test-suite**](https://github.com/phoronix-test-suite/phoronix-test-suite) | Open-source automated testing/benchmarking software | — | 3.2k | GPL-3.0 | `CLI` |
 | [**diskonaut**](https://github.com/imsnif/diskonaut) | Terminal visual disk space navigator | — | 3.2k | MIT | `CLI` |
-| [**lammps**](https://github.com/lammps/lammps) | Molecular Dynamics Simulator | — | 3.2k | GPL-2.0 | `CLI` |
 | [**simde**](https://github.com/simd-everywhere/simde) | Implementations of SIMD intrinsics for systems which don't natively support them | — | 3.2k | MIT | `CLI` |
-| [**cargo-expand**](https://github.com/dtolnay/cargo-expand) | Show what Rust code looks like with macros expanded | — | 3.2k | Apache-2.0 | `CLI` |
 | [**web-ext**](https://github.com/mozilla/web-ext) | Command-line tool to help build, run, and test web extensions | — | 3.2k | MPL-2.0 | `CLI` |
-| [**chaiscript**](https://github.com/ChaiScript/ChaiScript) | Easy to use embedded scripting language for C++ | — | 3.1k | Other | `CLI` |
+| [**cargo-expand**](https://github.com/dtolnay/cargo-expand) | Show what Rust code looks like with macros expanded | — | 3.2k | Apache-2.0 | `CLI` |
 | [**uncover**](https://github.com/projectdiscovery/uncover) | Tool to discover exposed hosts on the internet using multiple search engines | — | 3.1k | MIT | `CLI` |
+| [**chaiscript**](https://github.com/ChaiScript/ChaiScript) | Easy to use embedded scripting language for C++ | — | 3.1k | Other | `CLI` |
 | [**nq**](https://github.com/leahneukirchen/nq) | Unix command-line queue utility | — | 3.1k | Other | `CLI` |
-| [**zsh-history-substring-search**](https://github.com/zsh-users/zsh-history-substring-search) | Zsh port of Fish shell's history search | — | 3.1k | — | `CLI` |
 | [**Contour Terminal Emulator**](https://github.com/contour-terminal/contour) | Contour is a modern and actually fast, modal, virtual terminal emulator, for everyday use | — | 3.1k | Apache-2.0 | `D` |
+| [**zsh-history-substring-search**](https://github.com/zsh-users/zsh-history-substring-search) | Zsh port of Fish shell's history search | — | 3.1k | — | `CLI` |
 | [**parquet-cli**](https://github.com/apache/parquet-java) | Apache Parquet command-line tools and utilities | — | 3.1k | Apache-2.0 | `CLI` |
 | [**wangle**](https://github.com/meta/wangle) | Modular, composable client/server abstractions framework | — | 3.1k | Apache-2.0 | `CLI` |
 | [**fibjs**](https://github.com/fibjs/fibjs) | JavaScript on Fiber | — | 3.1k | Other | `CLI` |
@@ -481,20 +482,20 @@
 | [**pipdeptree**](https://github.com/tox-dev/pipdeptree) | CLI to display dependency tree of the installed Python packages | — | 3k | MIT | `CLI` |
 | [**geph4**](https://github.com/geph-official/geph4-client) | Modular Internet censorship circumvention system to deal with national filtering | — | 3k | GPL-3.0 | `CLI` |
 | [**cargo-binstall**](https://github.com/cargo-bins/cargo-binstall) | Binary installation for rust projects | — | 3k | GPL-3.0 | `CLI` |
-| [**nrm**](https://github.com/Pana/nrm) | NPM registry manager, fast switch between different registries | — | 3k | MIT | `CLI` |
 | [**klee**](https://github.com/klee/klee) | Symbolic Execution Engine | — | 3k | Other | `CLI` |
+| [**nrm**](https://github.com/Pana/nrm) | NPM registry manager, fast switch between different registries | — | 3k | MIT | `CLI` |
 | [**mogenerator**](https://github.com/rentzsch/mogenerator) | Generate Objective-C & Swift classes from your Core Data model | — | 3k | MIT | `CLI` |
 | [**sesh**](https://github.com/joshmedeski/sesh) | Smart session manager for the terminal | — | 3k | MIT | `CLI` |
 | [**lastpass-cli**](https://github.com/lastpass/lastpass-cli) | LastPass command-line interface tool | — | 2.9k | GPL-2.0 | `CLI` |
 | [**chruby**](https://github.com/postmodern/chruby) | Ruby environment tool | — | 2.9k | MIT | `CLI` |
 | [**aptly**](https://github.com/aptly-dev/aptly) | Swiss army knife for Debian repository management | — | 2.9k | MIT | `CLI` |
 | [**powerline-go**](https://github.com/justjanne/powerline-go) | Beautiful and useful low-latency prompt for your shell | — | 2.9k | GPL-3.0 | `CLI` |
+| [**AShell You**](https://github.com/DP-Hridayan/aShellYou) | Material Design 3 shell, ADB, and Fastboot utility for Android | — | 2.9k | GPL-3.0 | `Mob` |
 | [**minijinja-cli**](https://github.com/mitsuhiko/minijinja) | Render Jinja2 templates directly from the command-line to stdout | — | 2.9k | Apache-2.0 | `CLI` |
 | [**erg**](https://github.com/erg-lang/erg) | Statically typed language that can deeply improve the Python ecosystem | — | 2.9k | Apache-2.0 | `CLI` |
+| [**stress-ng**](https://github.com/ColinIanKing/stress-ng) | Stress test a computer system in various selectable ways | — | 2.9k | GPL-2.0 | `CLI` |
 | [**jqp**](https://github.com/noahgorstein/jqp) | TUI playground to experiment and play with jq | — | 2.9k | MIT | `CLI` |
-| [**stress-ng**](https://github.com/ColinIanKing/stress-ng) | Stress test a computer system in various selectable ways | — | 2.8k | GPL-2.0 | `CLI` |
 | [**tidy-html5**](https://github.com/htacg/tidy-html5) | Granddaddy of HTML tools, with support for modern standards | — | 2.8k | — | `CLI` |
-| [**AShell You**](https://github.com/DP-Hridayan/aShellYou) | Material Design 3 shell, ADB, and Fastboot utility for Android | — | 2.8k | GPL-3.0 | `Mob` |
 | [**ettercap**](https://github.com/Ettercap/ettercap) | Multipurpose sniffer/interceptor/logger for switched LAN | — | 2.8k | GPL-2.0 | `CLI` |
 | [**sqlitecpp**](https://github.com/SRombauts/SQLiteCpp) | Smart and easy to use C++ SQLite3 wrapper | — | 2.8k | MIT | `CLI` |
 | [**the_platinum_searcher**](https://github.com/monochromegane/the_platinum_searcher) | Multi-platform code-search similar to ack and ag | — | 2.8k | MIT | `CLI` |
@@ -503,66 +504,67 @@
 | [**xsimd**](https://github.com/xtensor-stack/xsimd) | Modern, portable C++ wrappers for SIMD intrinsics | — | 2.8k | BSD-3-Clause | `CLI` |
 | [**cargo-bloat**](https://github.com/RazrFalcon/cargo-bloat) | Find out what takes most of the space in your executable | — | 2.8k | MIT | `CLI` |
 | [**kokkos**](https://github.com/kokkos/kokkos) | C++ Performance Portability Ecosystem for parallel execution and abstraction | — | 2.8k | Other | `CLI` |
-| [**fennel**](https://github.com/bakpakin/Fennel) | Lua Lisp Language | — | 2.8k | MIT | `CLI` |
 | [**cfr-decompiler**](https://github.com/leibnitz27/cfr) | Yet Another Java Decompiler | — | 2.8k | MIT | `CLI` |
+| [**fennel**](https://github.com/bakpakin/Fennel) | Lua Lisp Language | — | 2.8k | MIT | `CLI` |
 | [**cargo-zigbuild**](https://github.com/rust-cross/cargo-zigbuild) | Compile Cargo project with zig as linker | — | 2.8k | MIT | `CLI` |
-| [**gotestsum**](https://github.com/gotestyourself/gotestsum) | Human friendly `go test` runner | — | 2.7k | Apache-2.0 | `CLI` |
+| [**gotestsum**](https://github.com/gotestyourself/gotestsum) | Human friendly `go test` runner | — | 2.8k | Apache-2.0 | `CLI` |
 | [**go-jira**](https://github.com/go-jira/jira) | Simple jira command-line client in Go | — | 2.7k | Apache-2.0 | `CLI` |
 | [**pspg**](https://github.com/okbob/pspg) | Unix pager optimized for psql | — | 2.7k | BSD-2-Clause | `CLI` |
+| [**astroterm**](https://github.com/da-luce/astroterm) | Planetarium for your terminal | — | 2.7k | MIT | `CLI` |
 | [**nexus**](https://github.com/sonatype/nexus-public) | Repository manager for binary software components | — | 2.7k | EPL-1.0 | `CLI` |
 | [**bpftop**](https://github.com/jfernandez/bpftop) | Dynamic real-time view of running eBPF programs | — | 2.7k | Apache-2.0 | `CLI` |
-| [**krakend**](https://github.com/krakend/krakend-ce) | Ultra-High performance API Gateway built in Go | — | 2.7k | Apache-2.0 | `CLI` |
-| [**nfpm**](https://github.com/goreleaser/nfpm) | Simple deb and rpm packager | — | 2.7k | MIT | `CLI` |
-| [**astroterm**](https://github.com/da-luce/astroterm) | Planetarium for your terminal | — | 2.7k | MIT | `CLI` |
 | [**freeradius-server**](https://github.com/FreeRADIUS/freeradius-server) | High-performance and highly configurable RADIUS server | — | 2.7k | GPL-2.0 | `CLI` |
+| [**nfpm**](https://github.com/goreleaser/nfpm) | Simple deb and rpm packager | — | 2.7k | MIT | `CLI` |
+| [**krakend**](https://github.com/krakend/krakend-ce) | Ultra-High performance API Gateway built in Go | — | 2.7k | Apache-2.0 | `CLI` |
 | [**spring-loaded**](https://github.com/spring-projects/spring-loaded) | Java agent to enable class reloading in a running JVM | — | 2.7k | Apache-2.0 | `CLI` |
 | [**fbthrift**](https://github.com/meta/fbthrift) | Facebook's branch of Apache Thrift, including a new C++ server | — | 2.7k | Apache-2.0 | `CLI` |
 | [**terminator**](https://github.com/gnome-terminator/terminator) | Multiple GNOME terminals in one window | — | 2.7k | GPL-2.0 | `CLI` |
+| [**comby**](https://github.com/comby-tools/comby) | Tool for changing code across many languages | — | 2.7k | Apache-2.0 | `CLI` |
 | [**kubie**](https://github.com/kubie-org/kubie) | Much more powerful alternative to kubectx and kubens | — | 2.7k | Zlib | `CLI` |
 | [**bunster**](https://github.com/yassinebenaid/bunster) | Compile shell scripts to static binaries | — | 2.7k | BSD-3-Clause | `CLI` |
-| [**emp**](https://github.com/remind101/empire) | CLI for Empire | — | 2.7k | BSD-2-Clause | `CLI` |
 | [**create-dmg**](https://github.com/create-dmg/create-dmg) | Shell script to build fancy DMGs | — | 2.7k | MIT | `CLI` |
+| [**emp**](https://github.com/remind101/empire) | CLI for Empire | — | 2.7k | BSD-2-Clause | `CLI` |
 | [**driftctl**](https://github.com/snyk/driftctl) | Detect, track and alert on infrastructure drift | — | 2.7k | Apache-2.0 | `CLI` |
 | [**goreman**](https://github.com/mattn/goreman) | Foreman clone written in Go | — | 2.7k | MIT | `CLI` |
+| [**tweakcc**](https://github.com/Piebald-AI/tweakcc) | Customize your Claude Code themes, thinking verbs, and more | — | 2.7k | MIT | `CLI` |
 | [**resty**](https://github.com/micha/resty) | Command-line REST client that can be used in pipelines | — | 2.6k | MIT | `CLI` |
-| [**sslscan**](https://github.com/rbsec/sslscan) | Test SSL/TLS enabled services to discover supported cipher suites | — | 2.6k | GPL-3.0 | `CLI` |
-| [**tweakcc**](https://github.com/Piebald-AI/tweakcc) | Customize your Claude Code themes, thinking verbs, and more | — | 2.6k | MIT | `CLI` |
 | [**hunspell**](https://github.com/hunspell/hunspell) | Spell checker and morphological analyzer | — | 2.6k | LGPL-2.1 | `CLI` |
+| [**sslscan**](https://github.com/rbsec/sslscan) | Test SSL/TLS enabled services to discover supported cipher suites | — | 2.6k | GPL-3.0 | `CLI` |
 | [**lizard-analyzer**](https://github.com/terryyin/lizard) | Extensible Cyclomatic Complexity Analyzer | — | 2.6k | Other | `CLI` |
 | [**s-search**](https://github.com/zquestz/s) | Web search from the terminal | — | 2.6k | MIT | `CLI` |
 | [**muffet**](https://github.com/raviqqe/muffet) | Fast website link checker in Go | — | 2.6k | MIT | `CLI` |
 | [**betty**](https://github.com/pickhardt/betty) | English-like interface for the command-line | — | 2.6k | — | `CLI` |
 | [**python-tabulate**](https://github.com/astanin/python-tabulate) | Pretty-print tabular data in Python | — | 2.6k | MIT | `CLI` |
 | [**sq**](https://github.com/neilotoole/sq) | Data wrangler with jq-like query language | — | 2.6k | MIT | `CLI` |
-| [**rbspy**](https://github.com/rbspy/rbspy) | Sampling profiler for Ruby | — | 2.6k | MIT | `CLI` |
 | [**govc**](https://github.com/vmware/govmomi) | Command-line tool for VMware vSphere | — | 2.6k | Apache-2.0 | `CLI` |
+| [**rbspy**](https://github.com/rbspy/rbspy) | Sampling profiler for Ruby | — | 2.6k | MIT | `CLI` |
 | [**spirv-cross**](https://github.com/KhronosGroup/SPIRV-Cross) | Performing reflection and disassembling SPIR-V | — | 2.6k | Apache-2.0 | `CLI` |
 | [**desk**](https://github.com/jamesob/desk) | Lightweight workspace manager for the shell | — | 2.6k | MIT | `CLI` |
 | [**goenv**](https://github.com/go-nv/goenv) | Go version management | — | 2.6k | MIT | `CLI` |
+| [**oras**](https://github.com/oras-project/oras) | OCI Registry As Storage | — | 2.5k | Apache-2.0 | `CLI` |
+| [**vineflower**](https://github.com/Vineflower/vineflower) | Java decompiler | — | 2.5k | Apache-2.0 | `CLI` |
 | [**licenseplist**](https://github.com/mono0926/LicensePlist) | License list generator of all your dependencies for iOS applications | — | 2.5k | MIT | `CLI` |
 | [**hoverfly**](https://github.com/SpectoLabs/hoverfly) | API simulations for development and testing | — | 2.5k | Apache-2.0 | `CLI` |
-| [**oras**](https://github.com/oras-project/oras) | OCI Registry As Storage | — | 2.5k | Apache-2.0 | `CLI` |
 | [**errcheck**](https://github.com/kisielk/errcheck) | Finds silently ignored errors in Go code | — | 2.5k | MIT | `CLI` |
-| [**crosstool-ng**](https://github.com/crosstool-ng/crosstool-ng) | Tool for building toolchains | — | 2.5k | Other | `CLI` |
-| [**vineflower**](https://github.com/Vineflower/vineflower) | Java decompiler | — | 2.5k | Apache-2.0 | `CLI` |
-| [**smenu**](https://github.com/p-gen/smenu) | Powerful and versatile CLI selection tool for interactive or scripting use | — | 2.5k | MPL-2.0 | `CLI` |
 | [**litehtml**](https://github.com/litehtml/litehtml) | Fast and lightweight HTML/CSS rendering engine | — | 2.5k | BSD-3-Clause | `CLI` |
+| [**crosstool-ng**](https://github.com/crosstool-ng/crosstool-ng) | Tool for building toolchains | — | 2.5k | Other | `CLI` |
+| [**smenu**](https://github.com/p-gen/smenu) | Powerful and versatile CLI selection tool for interactive or scripting use | — | 2.5k | MPL-2.0 | `CLI` |
 | [**weggli**](https://github.com/weggli-rs/weggli) | Fast and robust semantic search tool for C and C++ codebases | — | 2.5k | Apache-2.0 | `CLI` |
 | [**scryer-prolog**](https://github.com/mthom/scryer-prolog) | Modern ISO Prolog implementation written mostly in Rust | — | 2.5k | BSD-3-Clause | `CLI` |
 | [**whosthere**](https://github.com/ramonvermeulen/whosthere) | LAN discovery tool with a modern TUI written in Go | — | 2.5k | Apache-2.0 | `CLI` |
 | [**fastp**](https://github.com/OpenGene/fastp) | Ultra-fast all-in-one FASTQ preprocessor | — | 2.5k | MIT | `CLI` |
 | [**bashly**](https://github.com/bashly-framework/bashly) | Bash command-line framework and CLI generator | — | 2.5k | MIT | `CLI` |
-| [**f2**](https://github.com/ayoisaiah/f2) | Command-line batch renaming tool | — | 2.5k | MIT | `CLI` |
-| [**lfe**](https://github.com/lfe/lfe) | Concurrent Lisp for the Erlang VM | — | 2.5k | Apache-2.0 | `CLI` |
 | [**cozypkg**](https://github.com/cozystack/cozystack) | CLI for managing Cozystack packages | — | 2.5k | Apache-2.0 | `CLI` |
+| [**lfe**](https://github.com/lfe/lfe) | Concurrent Lisp for the Erlang VM | — | 2.5k | Apache-2.0 | `CLI` |
+| [**f2**](https://github.com/ayoisaiah/f2) | Command-line batch renaming tool | — | 2.5k | MIT | `CLI` |
 | [**loc**](https://github.com/cgag/loc) | Count lines of code quickly | — | 2.5k | MIT | `CLI` |
 | [**wiredtiger**](https://github.com/wiredtiger/wiredtiger) | High performance NoSQL extensible platform for data management | — | 2.4k | Other | `CLI` |
 | [**sourcekitten**](https://github.com/jpsim/SourceKitten) | Framework and command-line tool for interacting with SourceKit | — | 2.4k | MIT | `CLI` |
 | [**brigade-cli**](https://github.com/brigadecore/brigade) | Brigade command-line interface | — | 2.4k | Apache-2.0 | `CLI` |
 | [**gomodifytags**](https://github.com/fatih/gomodifytags) | Go tool to modify struct field tags | — | 2.4k | BSD-3-Clause | `CLI` |
 | [**reattach-to-user-namespace**](https://github.com/ChrisJohnsen/tmux-MacOSX-pasteboard) | Reattach process (e.g., tmux) to background | — | 2.4k | BSD-2-Clause | `CLI` |
-| [**syslog-ng**](https://github.com/syslog-ng/syslog-ng) | Log daemon with advanced processing pipeline and a wide range of I/O methods | — | 2.4k | Other | `CLI` |
 | [**baguette**](https://github.com/tddworks/baguette) | Headless iOS Simulator manager and host-side input injection for iOS 26 | — | 2.4k | Apache-2.0 | `CLI` |
+| [**syslog-ng**](https://github.com/syslog-ng/syslog-ng) | Log daemon with advanced processing pipeline and a wide range of I/O methods | — | 2.4k | Other | `CLI` |
 | [**kapacitor**](https://github.com/influxdata/kapacitor) | Open source time series data processor | — | 2.4k | MIT | `CLI` |
 | [**mac-cleanup-py**](https://github.com/mac-cleanup/mac-cleanup-py) | Python cleanup script for macOS | — | 2.4k | Apache-2.0 | `CLI` |
 | [**simple-obfs**](https://github.com/shadowsocks/simple-obfs) | Simple obfusacting plugin of shadowsocks-libev | — | 2.4k | GPL-3.0 | `CLI` |
@@ -570,136 +572,137 @@
 | [**entityx**](https://github.com/alecthomas/entityx) | Fast, type-safe C++ Entity Component System | — | 2.3k | MIT | `CLI` |
 | [**goclone**](https://github.com/goclone-dev/goclone) | Website Cloner | — | 2.3k | MIT | `CLI` |
 | [**rna-star**](https://github.com/alexdobin/STAR) | RNA-seq aligner | — | 2.3k | MIT | `CLI` |
+| [**baresip**](https://github.com/baresip/baresip) | Modular SIP useragent | — | 2.3k | BSD-3-Clause | `CLI` |
 | [**xbyak**](https://github.com/herumi/xbyak) | C++ JIT assembler for x86 (IA32), x64 (AMD64, x86-64) | — | 2.3k | BSD-3-Clause | `CLI` |
 | [**choose-rust**](https://github.com/theryangeary/choose) | Human-friendly and fast alternative to cut and (sometimes) awk | — | 2.3k | GPL-3.0 | `CLI` |
-| [**baresip**](https://github.com/baresip/baresip) | Modular SIP useragent | — | 2.3k | BSD-3-Clause | `CLI` |
 | [**vivid**](https://github.com/sharkdp/vivid) | Generator for LS_COLORS with support for multiple color themes | — | 2.3k | Apache-2.0 | `CLI` |
 | [**minimap2**](https://github.com/lh3/minimap2) | Versatile pairwise aligner for genomic and spliced nucleotide sequences | — | 2.3k | Other | `CLI` |
-| [**jjui**](https://github.com/idursun/jjui) | TUI for interacting with the Jujutsu version control system | — | 2.3k | MIT | `CLI` |
 | [**cidr2range**](https://github.com/ipinfo/cli) | Converts CIDRs to IP ranges | — | 2.3k | Apache-2.0 | `CLI` |
-| [**flit**](https://github.com/pypa/flit) | Simplified packaging of Python modules | — | 2.3k | BSD-3-Clause | `CLI` |
+| [**jjui**](https://github.com/idursun/jjui) | TUI for interacting with the Jujutsu version control system | — | 2.3k | MIT | `CLI` |
 | [**microsocks**](https://github.com/rofl0r/microsocks) | Tiny, portable SOCKS5 server with very moderate resource usage | — | 2.3k | Other | `CLI` |
 | [**stripe-cli**](https://github.com/stripe/stripe-cli) | Command-line tool for Stripe | — | 2.3k | Apache-2.0 | `CLI` |
+| [**flit**](https://github.com/pypa/flit) | Simplified packaging of Python modules | — | 2.3k | BSD-3-Clause | `CLI` |
+| [**bento**](https://github.com/warpstreamlabs/bento) | Fancy stream processing made operationally mundane | — | 2.3k | Other | `CLI` |
 | [**Muon**](https://github.com/subhra74/snowflake) | Graphical SFTP client and terminal emulator with helpful utilities | — | 2.3k | GPL-3.0 | `D` |
-| [**osqp**](https://github.com/osqp/osqp) | Operator splitting QP solver | — | 2.2k | Apache-2.0 | `CLI` |
 | [**awk**](https://github.com/onetrueawk/awk) | Text processing scripting language | — | 2.2k | Other | `CLI` |
-| [**bento**](https://github.com/warpstreamlabs/bento) | Fancy stream processing made operationally mundane | — | 2.2k | Other | `CLI` |
+| [**osqp**](https://github.com/osqp/osqp) | Operator splitting QP solver | — | 2.2k | Apache-2.0 | `CLI` |
 | [**twtxt**](https://github.com/buckket/twtxt) | Decentralised, minimalist microblogging service for hackers | — | 2.2k | MIT | `CLI` |
 | [**runme**](https://github.com/runmedev/runme) | Execute commands inside your runbooks, docs, and READMEs | — | 2.2k | Apache-2.0 | `CLI` |
-| [**async_simple**](https://github.com/alibaba/async_simple) | Simple, light-weight and easy-to-use asynchronous components | — | 2.2k | Apache-2.0 | `CLI` |
 | [**austin**](https://github.com/P403n1x87/austin) | Python frame stack sampler for CPython | — | 2.2k | GPL-3.0 | `CLI` |
+| [**async_simple**](https://github.com/alibaba/async_simple) | Simple, light-weight and easy-to-use asynchronous components | — | 2.2k | Apache-2.0 | `CLI` |
 | [**gmailctl**](https://github.com/mbrt/gmailctl) | Declarative configuration for Gmail filters | — | 2.2k | MIT | `CLI` |
 | [**nap**](https://github.com/maaslalani/nap) | Code snippets in your terminal | — | 2.2k | — | `CLI` |
 | [**grc**](https://github.com/garabik/grc) | Colorize logfiles and command output | — | 2.2k | Other | `CLI` |
 | [**rp**](https://github.com/0vercl0k/rp) | Tool to find ROP sequences in PE/Elf/Mach-O x86/x64 binaries | — | 2.2k | MIT | `CLI` |
 | [**ice**](https://github.com/zeroc-ice/ice) | Comprehensive RPC framework | — | 2.2k | GPL-2.0 | `CLI` |
-| [**go-size-analyzer**](https://github.com/Zxilly/go-size-analyzer) | Analyzing the dependencies in compiled Golang binaries | — | 2.2k | AGPL-3.0 | `CLI` |
 | [**mmseqs2**](https://github.com/soedinglab/MMseqs2) | Software suite for very fast sequence search and clustering | — | 2.2k | MIT | `CLI` |
-| [**tabulate**](https://github.com/p-ranav/tabulate) | Table Maker for Modern C++ | — | 2.2k | MIT | `CLI` |
-| [**c**](https://github.com/ryanmjacobs/c) | Compile and execute C "scripts" in one go | — | 2.2k | MIT | `CLI` |
+| [**go-size-analyzer**](https://github.com/Zxilly/go-size-analyzer) | Analyzing the dependencies in compiled Golang binaries | — | 2.2k | AGPL-3.0 | `CLI` |
 | [**hyfetch**](https://github.com/hykilpikonna/hyfetch) | Fast, highly customisable system info script with LGBTQ+ pride flags | — | 2.2k | MIT | `CLI` |
+| [**c**](https://github.com/ryanmjacobs/c) | Compile and execute C "scripts" in one go | — | 2.2k | MIT | `CLI` |
+| [**tabulate**](https://github.com/p-ranav/tabulate) | Table Maker for Modern C++ | — | 2.2k | MIT | `CLI` |
 | [**easyengine**](https://github.com/EasyEngine/easyengine) | Command-line control panel to manage WordPress sites | — | 2.2k | MIT | `CLI` |
 | [**taskwarrior-tui**](https://github.com/kdheepak/taskwarrior-tui) | Terminal user interface for taskwarrior | — | 2.2k | MIT | `CLI` |
 | [**ubertooth**](https://github.com/greatscottgadgets/ubertooth) | Host tools for Project Ubertooth | — | 2.2k | GPL-2.0 | `CLI` |
+| [**apache-polaris**](https://github.com/apache/polaris) | Interoperable, open source catalog for Apache Iceberg | — | 2.2k | Apache-2.0 | `CLI` |
 | [**umka-lang**](https://github.com/vtereshkov/umka-lang) | Statically typed embeddable scripting language | — | 2.2k | BSD-2-Clause | `CLI` |
-| [**apache-polaris**](https://github.com/apache/polaris) | Interoperable, open source catalog for Apache Iceberg | — | 2.1k | Apache-2.0 | `CLI` |
 | [**zlib-ng**](https://github.com/zlib-ng/zlib-ng) | Zlib replacement with optimizations for next generation systems | — | 2.1k | Zlib | `CLI` |
 | [**coursier**](https://github.com/coursier/coursier) | Pure Scala Artifact Fetching | — | 2.1k | Apache-2.0 | `CLI` |
 | [**pie**](https://github.com/php/pie) | PHP Installer for Extensions | — | 2.1k | BSD-3-Clause | `CLI` |
 | [**cli53**](https://github.com/barnybug/cli53) | Command-line tool for Amazon Route 53 | — | 2.1k | MIT | `CLI` |
 | [**flarectl**](https://github.com/cloudflare/cloudflare-go) | CLI application for interacting with a Cloudflare account | — | 2.1k | Apache-2.0 | `CLI` |
 | [**gdrive**](https://github.com/glotlabs/gdrive) | Google Drive CLI Client | — | 2.1k | MIT | `CLI` |
-| [**circumflex**](https://github.com/bensadeh/circumflex) | Hacker News in your terminal | — | 2.1k | MIT | `CLI` |
 | [**lol-html**](https://github.com/cloudflare/lol-html) | Low output latency streaming HTML parser/rewriter with CSS selector-based API | — | 2.1k | BSD-3-Clause | `CLI` |
+| [**circumflex**](https://github.com/bensadeh/circumflex) | Hacker News in your terminal | — | 2.1k | MIT | `CLI` |
 | [**tmux-xpanes**](https://github.com/greymd/tmux-xpanes) | Ultimate terminal divider powered by tmux | — | 2.1k | MIT | `CLI` |
 | [**tiledb**](https://github.com/TileDB-Inc/TileDB) | Universal storage engine | — | 2.1k | MIT | `CLI` |
 | [**inframap**](https://github.com/cycloidio/inframap) | Read your tfstate or HCL to generate a graph | — | 2.1k | MIT | `CLI` |
-| [**hsd**](https://github.com/handshake-org/hsd) | Handshake Daemon & Full Node | — | 2.1k | Other | `CLI` |
 | [**enkits**](https://github.com/dougbinks/enkiTS) | C and C++ Task Scheduler for creating parallel programs | — | 2.1k | Zlib | `CLI` |
-| [**sad**](https://github.com/ms-jpq/sad) | CLI search and replace \| Space Age seD | — | 2.1k | MIT | `CLI` |
+| [**hsd**](https://github.com/handshake-org/hsd) | Handshake Daemon & Full Node | — | 2.1k | Other | `CLI` |
 | [**simdutf**](https://github.com/simdutf/simdutf) | Unicode conversion routines, fast | — | 2.1k | Apache-2.0 | `CLI` |
-| [**credstash**](https://github.com/fugue/credstash) | Little utility for managing credentials in the cloud | — | 2.1k | Apache-2.0 | `CLI` |
+| [**sad**](https://github.com/ms-jpq/sad) | CLI search and replace \| Space Age seD | — | 2.1k | MIT | `CLI` |
 | [**ov**](https://github.com/noborus/ov) | Feature-rich terminal-based text viewer | — | 2.1k | MIT | `CLI` |
+| [**credstash**](https://github.com/fugue/credstash) | Little utility for managing credentials in the cloud | — | 2.1k | Apache-2.0 | `CLI` |
 | [**qnm**](https://github.com/ranyitz/qnm) | CLI for querying the node_modules directory | — | 2.1k | MIT | `CLI` |
 | [**eg-examples**](https://github.com/srsudar/eg) | Useful examples at the command-line | — | 2.1k | MIT | `CLI` |
-| [**shpool**](https://github.com/shell-pool/shpool) | Persistent shell session manager | — | 2k | Apache-2.0 | `CLI` |
+| [**shpool**](https://github.com/shell-pool/shpool) | Persistent shell session manager | — | 2.1k | Apache-2.0 | `CLI` |
+| [**carapace**](https://github.com/carapace-sh/carapace-bin) | Multi-shell multi-command argument completer | — | 2.1k | MIT | `CLI` |
 | [**shpotify**](https://github.com/hnarayanan/shpotify) | Command-line interface for Spotify on a Mac | — | 2k | — | `CLI` |
-| [**carapace**](https://github.com/carapace-sh/carapace-bin) | Multi-shell multi-command argument completer | — | 2k | MIT | `CLI` |
 | [**dotter**](https://github.com/SuperCuber/dotter) | Dotfile manager and templater written in rust | — | 2k | Unlicense | `CLI` |
-| [**av1an**](https://github.com/rust-av/Av1an) | Cross-platform command-line encoding framework | — | 2k | GPL-3.0 | `CLI` |
-| [**treehouse**](https://github.com/kunchenguid/treehouse) | Manage worktrees without managing worktrees | — | 2k | MIT | `CLI` |
-| [**needle**](https://github.com/uber/needle) | Compile-time safe Swift dependency injection framework with real code | — | 2k | Apache-2.0 | `CLI` |
 | [**highs**](https://github.com/ERGO-Code/HiGHS) | Linear optimization software | — | 2k | MIT | `CLI` |
-| [**sgn**](https://github.com/EgeBalci/sgn) | Shikata ga nai (仕方がない) encoder ported into go with several improvements | — | 2k | MIT | `CLI` |
-| [**utf8cpp**](https://github.com/nemtrif/utfcpp) | UTF-8 with C++ in a Portable Way | — | 2k | BSL-1.0 | `CLI` |
-| [**inja**](https://github.com/pantor/inja) | Template engine for modern C++ | — | 2k | MIT | `CLI` |
-| [**zsign**](https://github.com/zhlynn/zsign) | Cross-platform codesigning tool for iOS apps | — | 2k | MIT | `CLI` |
-| [**macchina**](https://github.com/Macchina-CLI/macchina) | System information fetcher, with an emphasis on performance and minimalism | — | 2k | MIT | `CLI` |
+| [**av1an**](https://github.com/rust-av/Av1an) | Cross-platform command-line encoding framework | — | 2k | GPL-3.0 | `CLI` |
 | [**rojo**](https://github.com/rojo-rbx/rojo) | Professional grade Roblox development tools | — | 2k | MPL-2.0 | `CLI` |
-| [**rsc_2fa**](https://github.com/rsc/2fa) | Two-factor authentication on the command-line | — | 2k | BSD-3-Clause | `CLI` |
+| [**treehouse**](https://github.com/kunchenguid/treehouse) | Manage worktrees without managing worktrees | — | 2k | MIT | `CLI` |
+| [**sgn**](https://github.com/EgeBalci/sgn) | Shikata ga nai (仕方がない) encoder ported into go with several improvements | — | 2k | MIT | `CLI` |
+| [**needle**](https://github.com/uber/needle) | Compile-time safe Swift dependency injection framework with real code | — | 2k | Apache-2.0 | `CLI` |
+| [**utf8cpp**](https://github.com/nemtrif/utfcpp) | UTF-8 with C++ in a Portable Way | — | 2k | BSL-1.0 | `CLI` |
+| [**zsign**](https://github.com/zhlynn/zsign) | Cross-platform codesigning tool for iOS apps | — | 2k | MIT | `CLI` |
+| [**darkline-cli**](https://github.com/anomalyco/darkline) | Command-line tools for PDFs | — | 2k | Apache-2.0 | `CLI` |
+| [**inja**](https://github.com/pantor/inja) | Template engine for modern C++ | — | 2k | MIT | `CLI` |
+| [**macchina**](https://github.com/Macchina-CLI/macchina) | System information fetcher, with an emphasis on performance and minimalism | — | 2k | MIT | `CLI` |
 | [**samtools**](https://github.com/samtools/samtools) | Tools for manipulating next-generation sequencing data | — | 2k | Other | `CLI` |
-| [**jsonlint**](https://github.com/zaach/jsonlint) | JSON parser and validator with a CLI | — | 2k | — | `CLI` |
+| [**rsc_2fa**](https://github.com/rsc/2fa) | Two-factor authentication on the command-line | — | 2k | BSD-3-Clause | `CLI` |
 | [**adaptivecpp**](https://github.com/AdaptiveCpp/AdaptiveCpp) | SYCL and C++ standard parallelism for CPUs and GPUs | — | 2k | BSD-2-Clause | `CLI` |
+| [**jsonlint**](https://github.com/zaach/jsonlint) | JSON parser and validator with a CLI | — | 2k | — | `CLI` |
+| [**Termux:Styling**](https://github.com/termux/termux-styling) | Customize your Termux terminal | — | 2k | Other | `Mob` |
 | [**ruby-install**](https://github.com/postmodern/ruby-install) | Install Ruby, JRuby, Rubinius, TruffleRuby, or mruby | — | 2k | MIT | `CLI` |
 | [**vulkan-volk**](https://github.com/zeux/volk) | Meta loader for Vulkan API | — | 2k | MIT | `CLI` |
-| [**Termux:Styling**](https://github.com/termux/termux-styling) | Customize your Termux terminal | — | 2k | Other | `Mob` |
 | [**dislocker**](https://github.com/Aorimn/dislocker) | FUSE driver to read/write Windows' BitLocker-ed volumes | — | 2k | GPL-2.0 | `CLI` |
 | [**asn**](https://github.com/nitefood/asn) | Organization lookup and server tool (ASN / IPv4 / IPv6 / Prefix / AS Path) | — | 2k | MIT | `CLI` |
-| [**pelikan**](https://github.com/twitter/pelikan) | Production-ready cache services | — | 2k | Apache-2.0 | `CLI` |
 | [**vroom**](https://github.com/VROOM-Project/vroom) | Vehicle Routing Open-Source Optimization Machine | — | 2k | BSD-2-Clause | `CLI` |
-| [**cloudfoundry-cli**](https://github.com/cloudfoundry/cli) | Official command-line client for Cloud Foundry | — | 1.9k | Apache-2.0 | `CLI` |
-| [**tldx**](https://github.com/brandonyoungdev/tldx) | Domain Availability Research Tool | — | 1.9k | Apache-2.0 | `CLI` |
-| [**zsh-you-should-use**](https://github.com/MichaelAquilina/zsh-you-should-use) | ZSH plugin that reminds you to use existing aliases for commands you just typed | — | 1.9k | GPL-3.0 | `CLI` |
+| [**pelikan**](https://github.com/twitter/pelikan) | Production-ready cache services | — | 2k | Apache-2.0 | `CLI` |
+| [**Termux:Boot**](https://github.com/termux/termux-boot) | Add-on for Termux allowing programs to be run at boot | — | 2k | — | `Mob` |
 | [**fastmod**](https://github.com/facebookincubator/fastmod) | Fast, partial replacement for codemod (find/replace tool for programmers) | — | 1.9k | Apache-2.0 | `CLI` |
+| [**cloudfoundry-cli**](https://github.com/cloudfoundry/cli) | Official command-line client for Cloud Foundry | — | 1.9k | Apache-2.0 | `CLI` |
+| [**tldx**](https://github.com/brandonyoungdev/tldx) | Generate domain names from keywords and check their availability | — | 1.9k | Apache-2.0 | `CLI` |
 | [**julius**](https://github.com/julius-speech/julius) | Two-pass large vocabulary continuous speech recognition engine | — | 1.9k | BSD-3-Clause | `CLI` |
+| [**zsh-you-should-use**](https://github.com/MichaelAquilina/zsh-you-should-use) | ZSH plugin that reminds you to use existing aliases for commands you just typed | — | 1.9k | GPL-3.0 | `CLI` |
 | [**kfr**](https://github.com/kfrlib/kfr) | Fast, modern C++ DSP framework | — | 1.9k | GPL-2.0 | `CLI` |
 | [**lapack**](https://github.com/Reference-LAPACK/lapack) | Linear Algebra PACKage | — | 1.9k | Other | `CLI` |
-| [**Termux:Boot**](https://github.com/termux/termux-boot) | Add-on for Termux allowing programs to be run at boot | — | 1.9k | — | `Mob` |
+| [**Termux:Widget**](https://github.com/termux/termux-widget) | Launch Termux commands from the homescreen | — | 1.9k | Other | `Mob` |
 | [**ada-url**](https://github.com/ada-url/ada) | WHATWG-compliant and fast URL parser written in modern C++ | — | 1.9k | Apache-2.0 | `CLI` |
 | [**croaring**](https://github.com/RoaringBitmap/CRoaring) | Roaring bitmaps in C (and C++) | — | 1.9k | Other | `CLI` |
 | [**atomic_queue**](https://github.com/max0x7ba/atomic_queue) | C++14 lock-free queues | — | 1.9k | MIT | `CLI` |
 | [**tl-expected**](https://github.com/TartanLlama/expected) | C++11/14/17 std::expected with functional-style extensions | — | 1.9k | CC0-1.0 | `CLI` |
-| [**Termux:Widget**](https://github.com/termux/termux-widget) | Launch Termux commands from the homescreen | — | 1.9k | Other | `Mob` |
 | [**hcloud**](https://github.com/hetznercloud/cli) | Command-line interface for Hetzner Cloud | — | 1.9k | MIT | `CLI` |
 | [**autorestic**](https://github.com/cupcakearmy/autorestic) | High level CLI utility for restic | — | 1.9k | Apache-2.0 | `CLI` |
-| [**swift-sh**](https://github.com/mxcl/swift-sh) | Scripting with easy zero-conf dependency imports | — | 1.9k | Unlicense | `CLI` |
 | [**jbang**](https://github.com/jbangdev/jbang) | Tool to create, edit and run self-contained source-only Java programs | — | 1.9k | MIT | `CLI` |
+| [**swift-sh**](https://github.com/mxcl/swift-sh) | Scripting with easy zero-conf dependency imports | — | 1.9k | Unlicense | `CLI` |
 | [**batt**](https://github.com/charlie0129/batt) | Control and limit battery charging on Apple Silicon MacBooks | — | 1.9k | GPL-2.0 | `CLI` |
 | [**redo**](https://github.com/apenwarr/redo) | Implements djb's redo: an alternative to make | — | 1.9k | Apache-2.0 | `CLI` |
-| [**skate**](https://github.com/charmbracelet/skate) | Personal key value store | — | 1.9k | MIT | `CLI` |
+| [**nextpnr-himbaechel**](https://github.com/YosysHQ/nextpnr) | Portable FPGA place and route tool for Gowin FPGAs | — | 1.9k | ISC | `CLI` |
 | [**dosbox-staging**](https://github.com/dosbox-staging/dosbox-staging) | Modernized DOSBox soft-fork | — | 1.9k | Other | `CLI` |
+| [**skate**](https://github.com/charmbracelet/skate) | Personal key value store | — | 1.9k | MIT | `CLI` |
 | [**anyenv**](https://github.com/anyenv/anyenv) | All in one for **env | — | 1.9k | MIT | `CLI` |
+| [**threemux**](https://github.com/aaronjanse/3mux) | Terminal multiplexer inspired by i3 | — | 1.9k | MIT | `CLI` |
 | [**xclogparser**](https://github.com/MobileNativeFoundation/XCLogParser) | Tool to parse the SLF serialization format used by Xcode | — | 1.9k | Apache-2.0 | `CLI` |
 | [**antidote**](https://github.com/mattmc3/antidote) | Plugin manager for zsh, inspired by antigen and antibody | — | 1.8k | MIT | `CLI` |
-| [**threemux**](https://github.com/aaronjanse/3mux) | Terminal multiplexer inspired by i3 | — | 1.8k | MIT | `CLI` |
 | [**wtfis**](https://github.com/pirxthepilot/wtfis) | Passive hostname, domain, and IP lookup tool | — | 1.8k | MIT | `CLI` |
-| [**nextpnr-himbaechel**](https://github.com/YosysHQ/nextpnr) | Portable FPGA place and route tool for Gowin FPGAs | — | 1.8k | ISC | `CLI` |
+| [**openfpgaloader**](https://github.com/trabucayre/openFPGALoader) | Universal utility for programming FPGA | — | 1.8k | Apache-2.0 | `CLI` |
 | [**gotestwaf**](https://github.com/wallarm/gotestwaf) | Tool for API and OWASP attack simulation | — | 1.8k | MIT | `CLI` |
 | [**granted**](https://github.com/fwdcloudsec/granted) | Easiest way to access your cloud | — | 1.8k | MIT | `CLI` |
-| [**openfpgaloader**](https://github.com/trabucayre/openFPGALoader) | Universal utility for programming FPGA | — | 1.8k | Apache-2.0 | `CLI` |
 | [**um**](https://github.com/sinclairtarget/um) | Command-line utility for creating and maintaining personal man pages | — | 1.8k | MIT | `CLI` |
 | [**spacer**](https://github.com/samwho/spacer) | Small command-line utility for adding spacers to command output | — | 1.8k | MIT | `CLI` |
 | [**ipopt**](https://github.com/coin-or/Ipopt) | Interior point optimizer | — | 1.8k | EPL-2.0 | `CLI` |
 | [**tere**](https://github.com/mgunyho/tere) | Terminal file explorer | — | 1.8k | EUPL-1.2 | `CLI` |
 | [**logstalgia**](https://github.com/acaudwell/Logstalgia) | Web server access log visualizer with retro style | — | 1.8k | GPL-3.0 | `CLI` |
 | [**recoverpy**](https://github.com/PabloLec/recoverpy) | TUI to recover overwritten or deleted data | — | 1.8k | GPL-3.0 | `CLI` |
-| [**nodeenv**](https://github.com/ekalinin/nodeenv) | Node.js virtual environment builder | — | 1.8k | Other | `CLI` |
-| [**npq**](https://github.com/lirantal/npq) | Audit npm packages before you install them | — | 1.8k | Apache-2.0 | `CLI` |
 | [**pymol**](https://github.com/schrodinger/pymol-open-source) | Molecular visualization system | — | 1.8k | Other | `CLI` |
+| [**npq**](https://github.com/lirantal/npq) | Audit npm packages before you install them | — | 1.8k | Apache-2.0 | `CLI` |
+| [**nodeenv**](https://github.com/ekalinin/nodeenv) | Node.js virtual environment builder | — | 1.8k | Other | `CLI` |
+| [**ta-lib**](https://github.com/ta-lib/ta-lib) | Tools for market analysis | — | 1.8k | BSD-3-Clause | `CLI` |
+| [**zsh-fast-syntax-highlighting**](https://github.com/zdharma-continuum/fast-syntax-highlighting) | Feature-rich syntax highlighting for Zsh | — | 1.8k | BSD-3-Clause | `CLI` |
 | [**twine**](https://github.com/pypa/twine) | Utilities for interacting with PyPI | — | 1.8k | Apache-2.0 | `CLI` |
 | [**bingrep**](https://github.com/m4b/bingrep) | Greps through binaries from various OSs and architectures | — | 1.8k | MIT | `CLI` |
-| [**zsh-fast-syntax-highlighting**](https://github.com/zdharma-continuum/fast-syntax-highlighting) | Feature-rich syntax highlighting for Zsh | — | 1.8k | BSD-3-Clause | `CLI` |
 | [**gpg-tui**](https://github.com/orhun/gpg-tui) | Manage your GnuPG keys with ease! | — | 1.8k | MIT | `CLI` |
 | [**sqlancer**](https://github.com/sqlancer/sqlancer) | Detecting Logic Bugs in DBMS | — | 1.8k | MIT | `CLI` |
 | [**bwa**](https://github.com/lh3/bwa) | Burrow-Wheeler Aligner for pairwise alignment of DNA | — | 1.8k | GPL-3.0 | `CLI` |
-| [**ta-lib**](https://github.com/ta-lib/ta-lib) | Tools for market analysis | — | 1.8k | BSD-3-Clause | `CLI` |
 | [**matlab2tikz**](https://github.com/matlab2tikz/matlab2tikz) | Convert MATLAB(R) figures into TikZ/Pgfplots figures | — | 1.8k | BSD-2-Clause | `CLI` |
 | [**bilix**](https://github.com/HFrost0/bilix) | Lightning-fast asynchronous download tool for bilibili and more | — | 1.8k | Apache-2.0 | `CLI` |
 | [**ssllabs-scan**](https://github.com/ssllabs/ssllabs-scan) | This tool is a command-line client for the SSL Labs APIs | — | 1.8k | Apache-2.0 | `CLI` |
-| [**byobu**](https://github.com/dustinkirkland/byobu) | Text-based window manager and terminal multiplexer | — | 1.8k | GPL-3.0 | `CLI` |
 | [**beads_viewer**](https://github.com/Dicklesworthstone/beads_viewer) | Terminal-based UI for the Beads issue tracker | — | 1.8k | Other | `CLI` |
+| [**byobu**](https://github.com/dustinkirkland/byobu) | Text-based window manager and terminal multiplexer | — | 1.8k | GPL-3.0 | `CLI` |
 | [**goda**](https://github.com/loov/goda) | Go dependency analysis toolkit | — | 1.8k | MIT | `CLI` |
-| [**enzyme**](https://github.com/EnzymeAD/Enzyme) | High-performance automatic differentiation of LLVM | — | 1.7k | Other | `CLI` |
+| [**enzyme**](https://github.com/EnzymeAD/Enzyme) | High-performance automatic differentiation of LLVM | — | 1.8k | Other | `CLI` |
 | [**clifm**](https://github.com/leo-arch/clifm) | Command-line Interface File Manager | — | 1.7k | Other | `CLI` |
 | [**rm-improved**](https://github.com/nivekuil/rip) | Command-line deletion tool focused on safety, ergonomics, and performance | — | 1.7k | GPL-3.0 | `CLI` |
 | [**dnsglobe**](https://github.com/514-labs/dnsglobe) | Global DNS propagation checker TUI | — | 1.7k | MIT | `CLI` |
@@ -707,31 +710,31 @@
 | [**yank**](https://github.com/mptre/yank) | Copy terminal output to clipboard | — | 1.7k | MIT | `CLI` |
 | [**honcho**](https://github.com/nickstenning/honcho) | Python clone of Foreman, for managing Procfile-based applications | — | 1.7k | MIT | `CLI` |
 | [**decker**](https://github.com/JohnEarnest/Decker) | HyperCard-like multimedia sketchpad | — | 1.7k | MIT | `CLI` |
-| [**jupyter-r**](https://github.com/IRkernel/IRkernel) | R support for Jupyter | — | 1.7k | Other | `CLI` |
 | [**jql**](https://github.com/yamafaktory/jql) | JSON query language CLI tool | — | 1.7k | Apache-2.0 | `CLI` |
-| [**eventpp**](https://github.com/wqking/eventpp) | Event Dispatcher and callback list for C++ | — | 1.7k | Other | `CLI` |
 | [**Termux:Tasker**](https://github.com/termux/termux-tasker) | Tasker plug-in to run Termux scripts from Tasker | — | 1.7k | Other | `Mob` |
+| [**jupyter-r**](https://github.com/IRkernel/IRkernel) | R support for Jupyter | — | 1.7k | Other | `CLI` |
+| [**eventpp**](https://github.com/wqking/eventpp) | Event Dispatcher and callback list for C++ | — | 1.7k | Other | `CLI` |
 | [**rgbds**](https://github.com/gbdev/rgbds) | Rednex GameBoy Development System | — | 1.7k | MIT | `CLI` |
 | [**shuffledns**](https://github.com/projectdiscovery/shuffledns) | Enumerate subdomains using active bruteforce & resolve subdomains with wildcards | — | 1.7k | GPL-3.0 | `CLI` |
-| [**scws**](https://github.com/hightman/scws) | Simple Chinese Word Segmentation | — | 1.7k | Other | `CLI` |
 | [**mvfst**](https://github.com/meta/mvfst) | QUIC transport protocol implementation | — | 1.7k | MIT | `CLI` |
+| [**scws**](https://github.com/hightman/scws) | Simple Chinese Word Segmentation | — | 1.7k | Other | `CLI` |
 | [**cargo-geiger**](https://github.com/geiger-rs/cargo-geiger) | Detects usage of unsafe Rust in a Rust crate and its dependencies | — | 1.7k | — | `CLI` |
 | [**mkp224o**](https://github.com/cathugger/mkp224o) | Vanity address generator for tor onion v3 (ed25519) hidden services | — | 1.7k | CC0-1.0 | `CLI` |
 | [**kerl**](https://github.com/kerl/kerl) | Easy building and installing of Erlang/OTP instances | — | 1.7k | Other | `CLI` |
 | [**flamebearer**](https://github.com/mourner/flamebearer) | Blazing fast flame graph tool for V8 and Node | — | 1.7k | ISC | `CLI` |
 | [**slowhttptest**](https://github.com/shekyan/slowhttptest) | Simulates application layer denial of service attacks | — | 1.7k | Apache-2.0 | `CLI` |
 | [**sift**](https://github.com/svent/sift) | Fast and powerful open source alternative to grep | — | 1.7k | GPL-3.0 | `CLI` |
-| [**nixfmt**](https://github.com/NixOS/nixfmt) | Command-line tool to format Nix language code | — | 1.7k | MPL-2.0 | `CLI` |
 | [**busted**](https://github.com/lunarmodules/busted) | Elegant Lua unit testing | — | 1.7k | MIT | `CLI` |
+| [**nixfmt**](https://github.com/NixOS/nixfmt) | Command-line tool to format Nix language code | — | 1.7k | MPL-2.0 | `CLI` |
+| [**bat-extras**](https://github.com/eth-p/bat-extras) | Bash scripts that integrate bat with various command-line tools | — | 1.7k | MIT | `CLI` |
 | [**pickle**](https://github.com/FriendsOfPHP/pickle) | PHP Extension installer | — | 1.6k | Other | `CLI` |
-| [**bat-extras**](https://github.com/eth-p/bat-extras) | Bash scripts that integrate bat with various command-line tools | — | 1.6k | MIT | `CLI` |
 | [**tippecanoe**](https://github.com/felt/tippecanoe) | Build vector tilesets from collections of GeoJSON features | — | 1.6k | BSD-2-Clause | `CLI` |
 | [**lisette**](https://github.com/ivov/lisette) | Language inspired by Rust that compiles to Go | — | 1.6k | MIT | `CLI` |
 | [**nave**](https://github.com/isaacs/nave) | Virtual environments for Node.js | — | 1.6k | BlueOak-1.0.0 | `CLI` |
 | [**gwt**](https://github.com/gwtproject/gwt) | Google web toolkit | — | 1.6k | — | `CLI` |
 | [**notify**](https://github.com/projectdiscovery/notify) | Stream the output of any CLI and publish it to a variety of supported platforms | — | 1.6k | MIT | `CLI` |
-| [**cargo-update**](https://github.com/nabijaczleweli/cargo-update) | Cargo subcommand for checking and applying updates to installed executables | — | 1.6k | MIT | `CLI` |
 | [**sheldon**](https://github.com/rossmacarthur/sheldon) | Fast, configurable, shell plugin manager | — | 1.6k | Apache-2.0 | `CLI` |
+| [**cargo-update**](https://github.com/nabijaczleweli/cargo-update) | Cargo subcommand for checking and applying updates to installed executables | — | 1.6k | MIT | `CLI` |
 | [**dockutil**](https://github.com/kcrawford/dockutil) | Tool for managing dock items | — | 1.6k | Apache-2.0 | `CLI` |
 | [**cargo-release**](https://github.com/crate-ci/cargo-release) | Cargo subcommand `release`: everything about releasing a rust crate | — | 1.6k | Apache-2.0 | `CLI` |
 | [**nyancat**](https://github.com/klange/nyancat) | Renders an animated, color, ANSI-text loop of the Poptart Cat | — | 1.6k | — | `CLI` |
@@ -746,33 +749,33 @@
 | [**lakekeeper**](https://github.com/lakekeeper/lakekeeper) | Apache Iceberg REST Catalog | — | 1.6k | Apache-2.0 | `CLI` |
 | [**jprq**](https://github.com/azimjohn/jprq) | Join Public Router, Quickly | — | 1.6k | — | `CLI` |
 | [**vc**](https://github.com/VcDevel/Vc) | SIMD Vector Classes for C++ | — | 1.6k | BSD-3-Clause | `CLI` |
+| [**virustotal-cli**](https://github.com/VirusTotal/vt-cli) | Command-line interface for VirusTotal | — | 1.6k | Apache-2.0 | `CLI` |
 | [**bzip3**](https://github.com/iczelia/bzip3) | Better and stronger spiritual successor to BZip2 | — | 1.5k | LGPL-3.0 | `CLI` |
-| [**virustotal-cli**](https://github.com/VirusTotal/vt-cli) | Command-line interface for VirusTotal | — | 1.5k | Apache-2.0 | `CLI` |
-| [**gradle-profiler**](https://github.com/gradle/gradle-profiler) | Profiling and benchmarking tool for Gradle builds | — | 1.5k | Apache-2.0 | `CLI` |
 | [**unordered_dense**](https://github.com/martinus/unordered_dense) | Hashmap and hashset based on robin-hood backward shift deletion | — | 1.5k | MIT | `CLI` |
-| [**pyp**](https://github.com/hauntsaninja/pyp) | Easily run Python at the shell! Magical, but never mysterious | — | 1.5k | MIT | `CLI` |
+| [**gradle-profiler**](https://github.com/gradle/gradle-profiler) | Profiling and benchmarking tool for Gradle builds | — | 1.5k | Apache-2.0 | `CLI` |
 | [**xleak**](https://github.com/bgreenwell/xleak) | Terminal Excel viewer with an interactive TUI | — | 1.5k | MIT | `CLI` |
+| [**pyp**](https://github.com/hauntsaninja/pyp) | Easily run Python at the shell! Magical, but never mysterious | — | 1.5k | MIT | `CLI` |
 | [**povray**](https://github.com/POV-Ray/povray) | Persistence Of Vision RAYtracer (POVRAY) | — | 1.5k | AGPL-3.0 | `CLI` |
-| [**keyring**](https://github.com/jaraco/keyring) | Easy way to access the system keyring service from python | — | 1.5k | — | `CLI` |
+| [**pixivbiu**](https://github.com/txperl/PixivBiu) | Pixiv client. Easy to search, browse, and download artworks | — | 1.5k | MIT | `CLI` |
 | [**corrosion**](https://github.com/corrosion-rs/corrosion) | Easy Rust and C/C++ Integration | — | 1.5k | MIT | `CLI` |
+| [**keyring**](https://github.com/jaraco/keyring) | Easy way to access the system keyring service from python | — | 1.5k | — | `CLI` |
+| [**cargo-llvm-cov**](https://github.com/taiki-e/cargo-llvm-cov) | Cargo subcommand to easily use LLVM source-based code coverage | — | 1.5k | Apache-2.0 | `CLI` |
 | [**jwt-cli**](https://github.com/mike-engel/jwt-cli) | Super fast CLI tool to decode and encode JWTs built in Rust | — | 1.5k | MIT | `CLI` |
 | [**shell2http**](https://github.com/msoap/shell2http) | Executing shell commands via HTTP server | — | 1.5k | MIT | `CLI` |
 | [**datatype99**](https://github.com/Hirrolot/datatype99) | Algebraic data types for C99 | — | 1.5k | MIT | `CLI` |
-| [**cargo-llvm-cov**](https://github.com/taiki-e/cargo-llvm-cov) | Cargo subcommand to easily use LLVM source-based code coverage | — | 1.5k | Apache-2.0 | `CLI` |
-| [**pixivbiu**](https://github.com/txperl/PixivBiu) | Pixiv client. Easy to search, browse, and download artworks | — | 1.5k | MIT | `CLI` |
 | [**ttl**](https://github.com/lance0/ttl) | Modern traceroute/mtr-style TUI with hop stats and ASN/geo enrichment | — | 1.5k | Apache-2.0 | `CLI` |
 | [**tmux-fingers**](https://github.com/Morantron/tmux-fingers) | Copy pasting in terminal with vimium/vimperator like hints | — | 1.5k | MIT | `CLI` |
+| [**ideviceinstaller**](https://github.com/libimobiledevice/ideviceinstaller) | Tool for managing apps on iOS devices | — | 1.5k | GPL-2.0 | `CLI` |
 | [**cpputest**](https://github.com/cpputest/cpputest) | C /C++ based unit xUnit test framework | — | 1.5k | BSD-3-Clause | `CLI` |
 | [**pict**](https://github.com/Microsoft/pict) | Pairwise Independent Combinatorial Tool | — | 1.5k | Other | `CLI` |
-| [**ideviceinstaller**](https://github.com/libimobiledevice/ideviceinstaller) | Tool for managing apps on iOS devices | — | 1.5k | GPL-2.0 | `CLI` |
 | [**cronboard**](https://github.com/antoniorodr/cronboard) | Terminal-based dashboard for managing cron jobs locally and on servers | — | 1.5k | Apache-2.0 | `CLI` |
-| [**luajit-openresty**](https://github.com/openresty/luajit2) | OpenResty's Branch of LuaJIT 2 | — | 1.5k | Other | `CLI` |
 | [**wgpu-native**](https://github.com/gfx-rs/wgpu-native) | Native WebGPU implementation based on wgpu-core | — | 1.5k | Apache-2.0 | `CLI` |
+| [**luajit-openresty**](https://github.com/openresty/luajit2) | OpenResty's Branch of LuaJIT 2 | — | 1.5k | Other | `CLI` |
 | [**flyline**](https://github.com/HalFrgrd/flyline) | Supercharged Bash plugin replacement for readline | — | 1.5k | GPL-3.0 | `CLI` |
+| [**crit**](https://github.com/tomasz-tomczyk/crit) | Your feedback loop with the agent: review plans and code locally | — | 1.5k | MIT | `CLI` |
+| [**cargo-mutants**](https://github.com/sourcefrog/cargo-mutants) | Inject bugs and see if your tests catch them | — | 1.5k | MIT | `CLI` |
 | [**exercism**](https://github.com/exercism/cli) | Command-line tool to interact with exercism.io | — | 1.5k | MIT | `CLI` |
-| [**cppman**](https://github.com/aitjcize/cppman) | C++ manual pages from cplusplus.com and cppreference.com | — | 1.4k | GPL-3.0 | `CLI` |
-| [**cargo-mutants**](https://github.com/sourcefrog/cargo-mutants) | Inject bugs and see if your tests catch them | — | 1.4k | MIT | `CLI` |
-| [**crit**](https://github.com/tomasz-tomczyk/crit) | Your feedback loop with the agent: review plans and code locally | — | 1.4k | MIT | `CLI` |
+| [**cppman**](https://github.com/aitjcize/cppman) | C++ manual pages from cplusplus.com and cppreference.com | — | 1.5k | GPL-3.0 | `CLI` |
 | [**ferium**](https://github.com/gorilla-devs/ferium) | Fast and multi-source CLI program for managing Minecraft mods and modpacks | — | 1.4k | MPL-2.0 | `CLI` |
 | [**alejandra**](https://github.com/kamadorueda/alejandra) | Command-line tool for formatting Nix Code | — | 1.4k | Unlicense | `CLI` |
 | [**porter**](https://github.com/getporter/porter) | App artifacts, tools, configs, and logic packaged as distributable installer | — | 1.4k | Apache-2.0 | `CLI` |
@@ -792,8 +795,9 @@
 | [**opentelemetry-cpp**](https://github.com/open-telemetry/opentelemetry-cpp) | OpenTelemetry C++ Client | — | 1.4k | Apache-2.0 | `CLI` |
 | [**xcode-kotlin**](https://github.com/touchlab/xcode-kotlin) | Kotlin Native Xcode Plugin | — | 1.4k | Apache-2.0 | `CLI` |
 | [**ttyplot**](https://github.com/tenox7/ttyplot) | Realtime plotting utility for terminal with data input from stdin | — | 1.4k | Apache-2.0 | `CLI` |
-| [**wmbusmeters**](https://github.com/wmbusmeters/wmbusmeters) | Read wired or wireless mbus protocol to acquire utility meter readings | — | 1.4k | GPL-3.0 | `CLI` |
 | [**cargo-bundle**](https://github.com/burtonageo/cargo-bundle) | Wrap rust executables in OS-specific app bundles | — | 1.4k | Other | `CLI` |
+| [**wmbusmeters**](https://github.com/wmbusmeters/wmbusmeters) | Read wired or wireless mbus protocol to acquire utility meter readings | — | 1.4k | GPL-3.0 | `CLI` |
+| [**kuna**](https://github.com/Noelo-Lab/kuna) | Agent-first decompiler for analyzing native binaries | — | 1.4k | Apache-2.0 | `CLI` |
 | [**openapi-tui**](https://github.com/zaghaghi/openapi-tui) | TUI to list, browse and run APIs defined with openapi spec | — | 1.4k | MIT | `CLI` |
 | [**ngt**](https://github.com/NGT-labs/NGT) | Neighborhood graph and tree for indexing high-dimensional data | — | 1.4k | Apache-2.0 | `CLI` |
 | [**upterm**](https://github.com/owenthereal/upterm) | Instant terminal sharing | — | 1.4k | Apache-2.0 | `CLI` |
@@ -801,32 +805,30 @@
 | [**darkhttpd**](https://github.com/emikulic/darkhttpd) | Small static webserver without CGI | — | 1.4k | ISC | `CLI` |
 | [**install-nothing**](https://github.com/buyukakyuz/install-nothing) | Simulates installing things but doesn't actually install anything | — | 1.4k | MIT | `CLI` |
 | [**ignite**](https://github.com/ignite/cli) | Build, launch, and maintain any crypto application with Ignite CLI | — | 1.4k | Other | `CLI` |
-| [**pomsky**](https://github.com/pomsky-lang/pomsky) | Regular expression language | — | 1.4k | Apache-2.0 | `CLI` |
+| [**dotnet**](https://github.com/dotnet/dotnet) | .NET Core | — | 1.4k | MIT | `CLI` |
+| [**envchain**](https://github.com/sorah/envchain) | Secure your credentials in environment variables | — | 1.4k | MIT | `CLI` |
 | [**sttr**](https://github.com/abhimanyu003/sttr) | CLI to perform various operations on string | — | 1.4k | MIT | `CLI` |
-| [**dotnet**](https://github.com/dotnet/dotnet) | .NET Core | — | 1.3k | MIT | `CLI` |
-| [**envchain**](https://github.com/sorah/envchain) | Secure your credentials in environment variables | — | 1.3k | MIT | `CLI` |
+| [**pomsky**](https://github.com/pomsky-lang/pomsky) | Regular expression language | — | 1.3k | Apache-2.0 | `CLI` |
 | [**xclip**](https://github.com/astrand/xclip) | Access X11 clipboards from the command-line | — | 1.3k | GPL-2.0 | `CLI` |
 | [**diamond**](https://github.com/bbuchfink/diamond) | Accelerated BLAST compatible local sequence aligner | — | 1.3k | GPL-3.0 | `CLI` |
 | [**jp**](https://github.com/sgreben/jp) | Dead simple terminal plots from JSON data | — | 1.3k | MIT | `CLI` |
-| [**darkline-cli**](https://github.com/anomalyco/darkline) | Command-line tools for PDFs | — | 1.3k | Apache-2.0 | `CLI` |
-| [**pkgsite**](https://github.com/golang/pkgsite) | Documentation server for Go packages | — | 1.3k | BSD-3-Clause | `CLI` |
 | [**tracetest**](https://github.com/kubeshop/tracetest) | Build integration and end-to-end tests | — | 1.3k | Other | `CLI` |
-| [**binocle**](https://github.com/sharkdp/binocle) | Graphical tool to visualize binary data | — | 1.3k | Apache-2.0 | `CLI` |
-| [**iguana**](https://github.com/qicosmos/iguana) | Universal serialization engine | — | 1.3k | Apache-2.0 | `CLI` |
+| [**pkgsite**](https://github.com/golang/pkgsite) | Documentation server for Go packages | — | 1.3k | BSD-3-Clause | `CLI` |
 | [**rvvm**](https://github.com/LekKit/RVVM) | RISC-V Virtual Machine | — | 1.3k | GPL-3.0 | `CLI` |
-| [**scnlib**](https://github.com/eliaskosunen/scnlib) | Scanf for modern C++ | — | 1.3k | Apache-2.0 | `CLI` |
-| [**ponysay**](https://github.com/erkin/ponysay) | Cowsay but with ponies | — | 1.3k | GPL-3.0 | `CLI` |
+| [**binocle**](https://github.com/sharkdp/binocle) | Graphical tool to visualize binary data | — | 1.3k | Apache-2.0 | `CLI` |
 | [**arp-scan**](https://github.com/royhills/arp-scan) | ARP scanning and fingerprinting tool | — | 1.3k | GPL-3.0 | `CLI` |
-| [**uhd**](https://github.com/EttusResearch/uhd) | Hardware driver for all USRP devices | — | 1.3k | Other | `CLI` |
-| [**re2c**](https://github.com/skvadrik/re2c) | Generate C-based recognizers from regular expressions | — | 1.3k | Other | `CLI` |
-| [**intelli-shell**](https://github.com/lasantosr/intelli-shell) | Like IntelliSense, but for shells | — | 1.3k | Apache-2.0 | `CLI` |
-| [**kuna**](https://github.com/Noelo-Lab/kuna) | Agent-first decompiler for analyzing native binaries | — | 1.3k | Apache-2.0 | `CLI` |
+| [**scnlib**](https://github.com/eliaskosunen/scnlib) | Scanf for modern C++ | — | 1.3k | Apache-2.0 | `CLI` |
+| [**iguana**](https://github.com/qicosmos/iguana) | Universal serialization engine | — | 1.3k | Apache-2.0 | `CLI` |
+| [**ponysay**](https://github.com/erkin/ponysay) | Cowsay but with ponies | — | 1.3k | GPL-3.0 | `CLI` |
 | [**quien**](https://github.com/retlehs/quien) | Better WHOIS and domain intelligence toolkit | — | 1.3k | MIT | `CLI` |
+| [**intelli-shell**](https://github.com/lasantosr/intelli-shell) | Like IntelliSense, but for shells | — | 1.3k | Apache-2.0 | `CLI` |
+| [**re2c**](https://github.com/skvadrik/re2c) | Generate C-based recognizers from regular expressions | — | 1.3k | Other | `CLI` |
+| [**uhd**](https://github.com/EttusResearch/uhd) | Hardware driver for all USRP devices | — | 1.3k | Other | `CLI` |
 | [**juliaup**](https://github.com/JuliaLang/juliaup) | Julia installer and version multiplexer | — | 1.3k | MIT | `CLI` |
 | [**boom-completion**](https://github.com/holman/boom) | Bash and Zsh completion for Boom | — | 1.3k | MIT | `CLI` |
-| [**countdown**](https://github.com/antonmedv/countdown) | Terminal countdown timer | — | 1.3k | MIT | `CLI` |
 | [**roxctl**](https://github.com/stackrox/stackrox) | CLI for Stackrox | — | 1.3k | Apache-2.0 | `CLI` |
 | [**scooter**](https://github.com/thomasschafer/scooter) | Interactive find and replace in the terminal | — | 1.3k | MIT | `CLI` |
+| [**countdown**](https://github.com/antonmedv/countdown) | Terminal countdown timer | — | 1.3k | MIT | `CLI` |
 | [**yaws**](https://github.com/erlyaws/yaws) | Webserver for dynamic content (written in Erlang) | — | 1.3k | BSD-3-Clause | `CLI` |
 | [**snapcraft**](https://github.com/canonical/snapcraft) | Package any app for every Linux desktop, server, cloud or device | — | 1.3k | GPL-3.0 | `CLI` |
 | [**hr**](https://github.com/LuRsT/hr) | Hr /, for your terminal window | — | 1.3k | MIT | `CLI` |
@@ -840,24 +842,24 @@
 | [**xurls**](https://github.com/mvdan/xurls) | Extract urls from text | — | 1.3k | BSD-3-Clause | `CLI` |
 | [**cargo-msrv**](https://github.com/foresterre/cargo-msrv) | Find the minimum supported Rust version (MSRV) for your project | — | 1.3k | Apache-2.0 | `CLI` |
 | [**clang-build-analyzer**](https://github.com/aras-p/ClangBuildAnalyzer) | Tool to analyze compilation time | — | 1.3k | Unlicense | `CLI` |
-| [**daktilo**](https://github.com/orhun/daktilo) | Plays typewriter sounds every time you press a key | — | 1.3k | Apache-2.0 | `CLI` |
-| [**multi-gitter**](https://github.com/lindell/multi-gitter) | Update multiple repositories in with one command | — | 1.3k | Apache-2.0 | `CLI` |
 | [**rekor-cli**](https://github.com/sigstore/rekor) | CLI for interacting with Rekor | — | 1.3k | Apache-2.0 | `CLI` |
-| [**mapcidr**](https://github.com/projectdiscovery/mapcidr) | Subnet/CIDR operation utility | — | 1.2k | MIT | `CLI` |
-| [**alive2**](https://github.com/AliveToolkit/alive2) | Automatic verification of LLVM optimizations | — | 1.2k | MIT | `CLI` |
+| [**multi-gitter**](https://github.com/lindell/multi-gitter) | Update multiple repositories in with one command | — | 1.3k | Apache-2.0 | `CLI` |
+| [**daktilo**](https://github.com/orhun/daktilo) | Plays typewriter sounds every time you press a key | — | 1.3k | Apache-2.0 | `CLI` |
+| [**alive2**](https://github.com/AliveToolkit/alive2) | Automatic verification of LLVM optimizations | — | 1.3k | MIT | `CLI` |
+| [**mapcidr**](https://github.com/projectdiscovery/mapcidr) | Subnet/CIDR operation utility | — | 1.3k | MIT | `CLI` |
 | [**form**](https://github.com/form-dev/form) | Symbolic manipulation system | — | 1.2k | GPL-3.0 | `CLI` |
 | [**slumber**](https://github.com/LucasPickering/slumber) | Terminal-based HTTP/REST client | — | 1.2k | MIT | `CLI` |
-| [**lla**](https://github.com/chaqchase/lla) | High-performance, extensible alternative to ls | — | 1.2k | MIT | `CLI` |
 | [**cljfmt**](https://github.com/weavejester/cljfmt) | Formatting Clojure code | — | 1.2k | EPL-1.0 | `CLI` |
+| [**lla**](https://github.com/chaqchase/lla) | High-performance, extensible alternative to ls | — | 1.2k | MIT | `CLI` |
 | [**dartsim**](https://github.com/dartsim/dart) | Dynamic Animation and Robotics Toolkit | — | 1.2k | BSD-2-Clause | `CLI` |
-| [**mtm**](https://github.com/deadpixi/mtm) | Micro terminal multiplexer | — | 1.2k | — | `CLI` |
-| [**tre-command**](https://github.com/dduan/tre) | Tree command, improved | — | 1.2k | MIT | `CLI` |
 | [**Termux:GUI**](https://github.com/termux/termux-gui) | A plugin for Termux to use the Android GUI from terminal applications. | — | 1.2k | GPL-3.0 | `Mob` |
+| [**tre-command**](https://github.com/dduan/tre) | Tree command, improved | — | 1.2k | MIT | `CLI` |
+| [**mtm**](https://github.com/deadpixi/mtm) | Micro terminal multiplexer | — | 1.2k | — | `CLI` |
 | [**procyon-decompiler**](https://github.com/mstrobel/procyon) | Modern decompiler for Java 5 and beyond | — | 1.2k | Other | `CLI` |
 | [**avrdude**](https://github.com/avrdudes/avrdude) | Atmel AVR MCU programmer | — | 1.2k | GPL-2.0 | `CLI` |
 | [**avisynthplus**](https://github.com/AviSynth/AviSynthPlus) | Improved version of the AviSynth frameserver | — | 1.2k | — | `CLI` |
-| [**dcm2niix**](https://github.com/rordenlab/dcm2niix) | DICOM to NIfTI converter | — | 1.2k | Other | `CLI` |
 | [**cbmc**](https://github.com/diffblue/cbmc) | C Bounded Model Checker | — | 1.2k | Other | `CLI` |
+| [**dcm2niix**](https://github.com/rordenlab/dcm2niix) | DICOM to NIfTI converter | — | 1.2k | Other | `CLI` |
 | [**dssim**](https://github.com/kornelski/dssim) | RGBA Structural Similarity Rust implementation | — | 1.2k | AGPL-3.0 | `CLI` |
 | [**rainbarf**](https://github.com/creaktive/rainbarf) | CPU/RAM/battery stats chart bar for tmux (and GNU screen) | — | 1.2k | Other | `CLI` |
 | [**bandcamp-dl**](https://github.com/evolution0/bandcamp-dl) | Simple python script to download Bandcamp albums | — | 1.2k | Unlicense | `CLI` |
@@ -866,31 +868,31 @@
 | [**argc**](https://github.com/sigoden/argc) | Easily create and use cli based on bash script | — | 1.2k | Apache-2.0 | `CLI` |
 | [**pdtm**](https://github.com/projectdiscovery/pdtm) | ProjectDiscovery's Open Source Tool Manager | — | 1.2k | MIT | `CLI` |
 | [**flint-checker**](https://github.com/pengwynn/flint) | Check your project for common sources of contributor friction | — | 1.2k | MIT | `CLI` |
-| [**alembic**](https://github.com/alembic/alembic) | Open computer graphics interchange framework | — | 1.2k | Other | `CLI` |
 | [**tlsx**](https://github.com/projectdiscovery/tlsx) | Fast and configurable TLS grabber focused on TLS based data collection | — | 1.2k | MIT | `CLI` |
+| [**alembic**](https://github.com/alembic/alembic) | Open computer graphics interchange framework | — | 1.2k | Other | `CLI` |
 | [**aliyun-cli**](https://github.com/aliyun/aliyun-cli) | Universal Command-Line Interface for Alibaba Cloud | — | 1.2k | Apache-2.0 | `CLI` |
 | [**cdxgen**](https://github.com/cdxgen/cdxgen) | Creates CycloneDX Software Bill-of-Materials (SBOM) for projects | — | 1.2k | Apache-2.0 | `CLI` |
 | [**dump1090-fa**](https://github.com/flightaware/dump1090) | FlightAware ADS-B Ground Station System for SDRs | — | 1.2k | Other | `CLI` |
 | [**opendht**](https://github.com/savoirfairelinux/opendht) | C++17 Distributed Hash Table implementation | — | 1.2k | MIT | `CLI` |
-| [**counterfeiter**](https://github.com/maxbrunsfeld/counterfeiter) | Tool for generating self-contained, type-safe test doubles in go | — | 1.1k | MIT | `CLI` |
+| [**counterfeiter**](https://github.com/maxbrunsfeld/counterfeiter) | Tool for generating self-contained, type-safe test doubles in go | — | 1.2k | MIT | `CLI` |
 | [**kubecm**](https://github.com/sunny0826/kubecm) | KubeConfig Manager | — | 1.1k | Apache-2.0 | `CLI` |
 | [**otel-tui**](https://github.com/ymtdzzz/otel-tui) | Terminal OpenTelemetry viewer | — | 1.1k | Apache-2.0 | `CLI` |
 | [**softhsm**](https://github.com/softhsm/SoftHSMv2) | Cryptographic store accessible through a PKCS#11 interface | — | 1.1k | Other | `CLI` |
 | [**rush-parallel**](https://github.com/shenwei356/rush) | Cross-platform command-line tool for executing jobs in parallel | — | 1.1k | MIT | `CLI` |
 | [**mfcuk**](https://github.com/nfc-tools/mfcuk) | MiFare Classic Universal toolKit | — | 1.1k | GPL-2.0 | `CLI` |
-| [**lemmeknow**](https://github.com/swanandx/lemmeknow) | Fastest way to identify anything! | — | 1.1k | MIT | `CLI` |
-| [**primesieve**](https://github.com/kimwalisch/primesieve) | Fast C/C++ prime number generator | — | 1.1k | BSD-2-Clause | `CLI` |
-| [**argocd-autopilot**](https://github.com/argoproj-labs/argocd-autopilot) | Opinionated way of installing Argo CD and managing GitOps repositories | — | 1.1k | Apache-2.0 | `CLI` |
 | [**vet**](https://github.com/safedep/vet) | Policy driven vetting of open source dependencies | — | 1.1k | Apache-2.0 | `CLI` |
+| [**primesieve**](https://github.com/kimwalisch/primesieve) | Fast C/C++ prime number generator | — | 1.1k | BSD-2-Clause | `CLI` |
+| [**lemmeknow**](https://github.com/swanandx/lemmeknow) | Fastest way to identify anything! | — | 1.1k | MIT | `CLI` |
+| [**argocd-autopilot**](https://github.com/argoproj-labs/argocd-autopilot) | Opinionated way of installing Argo CD and managing GitOps repositories | — | 1.1k | Apache-2.0 | `CLI` |
 | [**pyscn**](https://github.com/ludo-technologies/pyscn) | Intelligent Python Code Quality Analyzer | — | 1.1k | MIT | `CLI` |
-| [**lcov**](https://github.com/linux-test-project/lcov) | Graphical front-end for GCC's coverage testing tool (gcov) | — | 1.1k | GPL-2.0 | `CLI` |
 | [**steamguard-cli**](https://github.com/dyc3/steamguard-cli) | CLI for steamguard | — | 1.1k | GPL-3.0 | `CLI` |
+| [**lcov**](https://github.com/linux-test-project/lcov) | Graphical front-end for GCC's coverage testing tool (gcov) | — | 1.1k | GPL-2.0 | `CLI` |
 | [**cloudflare-speed-cli**](https://github.com/kavehtehrani/cloudflare-speed-cli) | Cloudflare-based speed test with optional TUI | — | 1.1k | GPL-3.0 | `CLI` |
-| [**gradle-completion**](https://github.com/gradle/gradle-completion) | Bash and Zsh completion for Gradle | — | 1.1k | MIT | `CLI` |
 | [**treefmt**](https://github.com/numtide/treefmt) | One CLI to format the code tree | — | 1.1k | MIT | `CLI` |
+| [**gradle-completion**](https://github.com/gradle/gradle-completion) | Bash and Zsh completion for Gradle | — | 1.1k | MIT | `CLI` |
+| [**tlrc**](https://github.com/tldr-pages/tlrc) | Official tldr client written in Rust | — | 1.1k | MIT | `CLI` |
 | [**tsduck**](https://github.com/tsduck/tsduck) | MPEG Transport Stream Toolkit | — | 1.1k | BSD-2-Clause | `CLI` |
 | [**picoruby**](https://github.com/picoruby/picoruby) | Smallest Ruby implementation for microcontrollers | — | 1.1k | MIT | `CLI` |
-| [**tlrc**](https://github.com/tldr-pages/tlrc) | Official tldr client written in Rust | — | 1.1k | MIT | `CLI` |
 | [**usage**](https://github.com/jdx/usage) | Tool for working with usage-spec CLIs | — | 1.1k | MIT | `CLI` |
 | [**wartremover**](https://github.com/wartremover/wartremover) | Flexible Scala code linting tool | — | 1.1k | Apache-2.0 | `CLI` |
 | [**hwatch**](https://github.com/blacknon/hwatch) | Modern alternative to the watch command | — | 1.1k | MIT | `CLI` |
@@ -901,110 +903,108 @@
 | [**picard-tools**](https://github.com/broadinstitute/picard) | Tools for manipulating HTS data and formats | — | 1.1k | MIT | `CLI` |
 | [**smbclient-ng**](https://github.com/p0dalirius/smbclient-ng) | Fast and user friendly way to interact with SMB shares | — | 1.1k | GPL-3.0 | `CLI` |
 | [**pandoc-crossref**](https://github.com/lierdakil/pandoc-crossref) | Pandoc filter for numbering and cross-referencing | — | 1.1k | GPL-2.0 | `CLI` |
-| [**bash-preexec**](https://github.com/rcaloras/bash-preexec) | Preexec and precmd functions for Bash (like Zsh) | — | 1.1k | MIT | `CLI` |
 | [**vulkan-validationlayers**](https://github.com/KhronosGroup/Vulkan-ValidationLayers) | Vulkan layers that enable developers to verify correct use of the Vulkan API | — | 1.1k | Other | `CLI` |
+| [**bash-preexec**](https://github.com/rcaloras/bash-preexec) | Preexec and precmd functions for Bash (like Zsh) | — | 1.1k | MIT | `CLI` |
 | [**cloudlist**](https://github.com/projectdiscovery/cloudlist) | Tool for listing assets from multiple cloud providers | — | 1.1k | MIT | `CLI` |
 | [**pup**](https://github.com/DataDog/pup) | CLI companion with 200+ commands across 33+ Datadog products | — | 1.1k | Apache-2.0 | `CLI` |
 | [**yj**](https://github.com/sclevine/yj) | CLI to convert between YAML, TOML, JSON and HCL | — | 1.1k | Apache-2.0 | `CLI` |
 | [**bedtools**](https://github.com/arq5x/bedtools2) | Tools for genome arithmetic (set theory on the genome) | — | 1.1k | MIT | `CLI` |
 | [**pyperformance**](https://github.com/python/pyperformance) | Python benchmark suite | — | 1k | MIT | `CLI` |
+| [**goshs**](https://github.com/goshs-labs/goshs) | Simple, yet feature-rich web server written in Go | — | 1k | MIT | `CLI` |
 | [**licensed**](https://github.com/licensee/licensed) | Cache and verify the licenses of dependencies | — | 1k | MIT | `CLI` |
 | [**nmrpflash**](https://github.com/jclehner/nmrpflash) | Netgear Unbrick Utility | — | 1k | GPL-3.0 | `CLI` |
 | [**macpine**](https://github.com/beringresearch/macpine) | Lightweight Linux VMs on MacOS | — | 1k | Apache-2.0 | `CLI` |
-| [**certigo**](https://github.com/square/certigo) | Utility to examine and validate certificates in a variety of formats | — | 1k | Apache-2.0 | `CLI` |
-| [**goshs**](https://github.com/goshs-labs/goshs) | Simple, yet feature-rich web server written in Go | — | 1k | MIT | `CLI` |
-| [**tern**](https://github.com/tern-tools/tern) | Software Bill of Materials (SBOM) tool | — | 1k | BSD-2-Clause | `CLI` |
 | [**certifi**](https://github.com/certifi/python-certifi) | Mozilla CA bundle for Python | — | 1k | Other | `CLI` |
+| [**tern**](https://github.com/tern-tools/tern) | Software Bill of Materials (SBOM) tool | — | 1k | BSD-2-Clause | `CLI` |
+| [**certigo**](https://github.com/square/certigo) | Utility to examine and validate certificates in a variety of formats | — | 1k | Apache-2.0 | `CLI` |
+| [**flagd**](https://github.com/open-feature/flagd) | Feature flag daemon with a Unix philosophy | — | 1k | Apache-2.0 | `CLI` |
 | [**r-rig**](https://github.com/r-lib/rig) | R Installation Manager | — | 1k | MIT | `CLI` |
 | [**muvm**](https://github.com/AsahiLinux/muvm) | Run programs from your system in a microVM | — | 1k | — | `CLI` |
-| [**flagd**](https://github.com/open-feature/flagd) | Feature flag daemon with a Unix philosophy | — | 1k | Apache-2.0 | `CLI` |
-| [**scw**](https://github.com/scaleway/scaleway-cli) | Command-line Interface for Scaleway | — | 1k | Apache-2.0 | `CLI` |
 | [**picotool**](https://github.com/raspberrypi/picotool) | Tool for interacting with RP2040/RP2350 devices and binaries | — | 1k | BSD-3-Clause | `CLI` |
+| [**scw**](https://github.com/scaleway/scaleway-cli) | Command-line Interface for Scaleway | — | 1k | Apache-2.0 | `CLI` |
 | [**aklomp-base64**](https://github.com/aklomp/base64) | Fast Base64 stream encoder/decoder in C99, with SIMD acceleration | — | 1k | BSD-2-Clause | `CLI` |
 | [**cbc**](https://github.com/coin-or/Cbc) | Mixed integer linear programming solver | — | 1k | Other | `CLI` |
+| [**lazyrsync**](https://github.com/westpoint-io/lazyrsync) | Terminal UI for rsync, written in Rust | — | 1k | MIT | `CLI` |
 | [**stylish-haskell**](https://github.com/haskell/stylish-haskell) | Haskell code prettifier | — | 1k | Other | `CLI` |
 | [**qshell**](https://github.com/qiniu/qshell) | Shell Tools for Qiniu Cloud | — | 1k | MIT | `CLI` |
-| [**lazyrsync**](https://github.com/westpoint-io/lazyrsync) | Terminal UI for rsync, written in Rust | — | 1k | MIT | `CLI` |
 | [**haiti**](https://github.com/noraj/haiti) | Hash type identifier | — | 1k | MIT | `CLI` |
 | [**opendoor**](https://github.com/stanislav-web/OpenDoor) | CLI for web reconnaissance, directory discovery, and exposure assessment | — | 1k | GPL-3.0 | `CLI` |
 | [**httperf**](https://github.com/httperf/httperf) | Tool for measuring webserver performance | — | 1k | GPL-2.0 | `CLI` |
 | [**prettierd**](https://github.com/fsouza/prettierd) | Prettier daemon | — | 1k | ISC | `CLI` |
 | [**rhit**](https://github.com/Canop/rhit) | Nginx log explorer | — | 1k | MIT | `CLI` |
 | [**openfast**](https://github.com/openfast/openfast) | NREL-supported OpenFAST whole-turbine simulation code | — | 1k | Apache-2.0 | `CLI` |
-| [**brew-php-switcher**](https://github.com/philcook/brew-php-switcher) | Switch Apache / Valet / CLI configs between PHP versions | — | 1k | MIT | `CLI` |
-| [**godap**](https://github.com/Macmod/godap) | Complete TUI (terminal user interface) for LDAP | — | 1k | MIT | `CLI` |
 | [**abduco**](https://github.com/martanne/abduco) | Provides session management: i.e. separate programs from terminals | — | 1k | ISC | `CLI` |
+| [**brew-php-switcher**](https://github.com/philcook/brew-php-switcher) | Switch Apache / Valet / CLI configs between PHP versions | — | 1k | MIT | `CLI` |
+| [**gmt**](https://github.com/GenericMappingTools/gmt) | Tools for manipulating and plotting geographic and Cartesian data | — | 1k | Other | `CLI` |
 | [**geometry**](https://github.com/geometry-zsh/geometry) | Minimal, fully customizable and composable zsh prompt theme | — | 1k | ISC | `CLI` |
+| [**godap**](https://github.com/Macmod/godap) | Complete TUI (terminal user interface) for LDAP | — | 1k | MIT | `CLI` |
+| [**cargo-cache**](https://github.com/matthiaskrgr/cargo-cache) | Display information on the cargo cache, plus optional cache pruning | — | 1k | Other | `CLI` |
 | [**testscript**](https://github.com/rogpeppe/go-internal) | Integration tests for command-line applications in .txtar format | — | 1k | BSD-3-Clause | `CLI` |
 | [**tty-share**](https://github.com/elisescu/tty-share) | Terminal sharing over the Internet | — | 1k | MIT | `CLI` |
-| [**gmt**](https://github.com/GenericMappingTools/gmt) | Tools for manipulating and plotting geographic and Cartesian data | — | 1k | Other | `CLI` |
-| [**cargo-cache**](https://github.com/matthiaskrgr/cargo-cache) | Display information on the cargo cache, plus optional cache pruning | — | 1k | Other | `CLI` |
-| [**stdman**](https://github.com/jeaye/stdman) | Formatted C++ stdlib man pages from cppreference.com | — | 996 | MIT | `CLI` |
-| [**envio**](https://github.com/humblepenguinn/envio) | Modern And Secure CLI Tool For Managing Environment Variables | — | 990 | Apache-2.0 | `CLI` |
-| [**swiftly**](https://github.com/swiftlang/swiftly) | Swift toolchain installer and manager | — | 987 | Apache-2.0 | `CLI` |
-| [**buffa**](https://github.com/anthropics/buffa) | Pure-Rust Protocol Buffers implementation with editions support | — | 980 | Apache-2.0 | `CLI` |
-| [**kvazaar**](https://github.com/ultravideo/kvazaar) | Ultravideo HEVC encoder | — | 979 | BSD-3-Clause | `CLI` |
-| [**spades**](https://github.com/ablab/spades) | De novo genome sequence assembly | — | 977 | Other | `CLI` |
-| [**dhall-bash**](https://github.com/dhall-lang/dhall-haskell) | Compile Dhall to Bash | — | 976 | BSD-3-Clause | `CLI` |
-| [**nsh**](https://github.com/nuta/nsh) | Fish-like, POSIX-compatible shell | — | 976 | — | `CLI` |
+| [**buffa**](https://github.com/anthropics/buffa) | Pure-Rust Protocol Buffers implementation with editions support | — | 999 | Apache-2.0 | `CLI` |
+| [**stdman**](https://github.com/jeaye/stdman) | Formatted C++ stdlib man pages from cppreference.com | — | 997 | MIT | `CLI` |
+| [**envio**](https://github.com/humblepenguinn/envio) | Modern And Secure CLI Tool For Managing Environment Variables | — | 992 | Apache-2.0 | `CLI` |
+| [**swiftly**](https://github.com/swiftlang/swiftly) | Swift toolchain installer and manager | — | 988 | Apache-2.0 | `CLI` |
+| [**kvazaar**](https://github.com/ultravideo/kvazaar) | Ultravideo HEVC encoder | — | 981 | BSD-3-Clause | `CLI` |
+| [**spades**](https://github.com/ablab/spades) | De novo genome sequence assembly | — | 980 | Other | `CLI` |
+| [**syswatch**](https://github.com/matthart1983/syswatch) | Cross-platform system diagnostics TUI | — | 980 | MIT | `CLI` |
+| [**nsh**](https://github.com/nuta/nsh) | Fish-like, POSIX-compatible shell | — | 978 | — | `CLI` |
+| [**dhall-bash**](https://github.com/dhall-lang/dhall-haskell) | Compile Dhall to Bash | — | 977 | BSD-3-Clause | `CLI` |
+| [**unxip**](https://github.com/saagarjha/unxip) | Fast Xcode unarchiver | — | 974 | LGPL-3.0 | `CLI` |
+| [**clozure-cl**](https://github.com/Clozure/ccl) | Common Lisp implementation with a long history | — | 973 | Apache-2.0 | `CLI` |
 | [**humanlog**](https://github.com/humanlogio/humanlog) | Logs for humans to read | — | 973 | Apache-2.0 | `CLI` |
-| [**unxip**](https://github.com/saagarjha/unxip) | Fast Xcode unarchiver | — | 973 | LGPL-3.0 | `CLI` |
-| [**clozure-cl**](https://github.com/Clozure/ccl) | Common Lisp implementation with a long history | — | 972 | Apache-2.0 | `CLI` |
+| [**morphe**](https://github.com/MorpheApp/morphe-desktop) | Desktop app and CLI for patching Android apps with Morphe | — | 971 | GPL-3.0 | `CLI` |
 | [**standardese**](https://github.com/standardese/standardese) | Next-gen documentation generator for C++ | — | 971 | Other | `CLI` |
 | [**bumpp**](https://github.com/made-in-common/bumpp) | Interactive CLI that bumps your version numbers and more | — | 970 | MIT | `CLI` |
-| [**syswatch**](https://github.com/matthart1983/syswatch) | Cross-platform system diagnostics TUI | — | 970 | MIT | `CLI` |
 | [**mle**](https://github.com/adsr/mle) | Flexible terminal-based text editor | — | 967 | Apache-2.0 | `CLI` |
 | [**g3log**](https://github.com/KjellKod/g3log) | Asynchronous, 'crash safe', logger that is easy to use | — | 965 | Unlicense | `CLI` |
-| [**flye**](https://github.com/mikolmogorov/Flye) | De novo assembler for single molecule sequencing reads using repeat graphs | — | 962 | Other | `CLI` |
+| [**flye**](https://github.com/mikolmogorov/Flye) | De novo assembler for single molecule sequencing reads using repeat graphs | — | 963 | Other | `CLI` |
 | [**oauth2c**](https://github.com/SecureAuthCorp/oauth2c) | User-friendly CLI for OAuth2 | — | 962 | Apache-2.0 | `CLI` |
-| [**kraken2**](https://github.com/DerrickWood/kraken2) | Taxonomic sequence classification system | — | 958 | MIT | `CLI` |
-| [**typewritten**](https://github.com/reobin/typewritten) | Minimal zsh prompt | — | 956 | MIT | `CLI` |
+| [**elio**](https://github.com/elio-fm/elio) | Batteries-included terminal file manager with rich previews | — | 960 | MIT | `CLI` |
+| [**kraken2**](https://github.com/DerrickWood/kraken2) | Taxonomic sequence classification system | — | 959 | MIT | `CLI` |
+| [**typewritten**](https://github.com/reobin/typewritten) | Minimal zsh prompt | — | 958 | MIT | `CLI` |
 | [**crip**](https://github.com/Hakky54/certificate-ripper) | Tool to extract server certificates | — | 953 | Apache-2.0 | `CLI` |
 | [**cryptominisat**](https://github.com/msoos/cryptominisat) | Advanced SAT solver | — | 953 | Other | `CLI` |
+| [**deja**](https://github.com/geo-fer/deja) | Predictive ghost-text autosuggestions for zsh | — | 953 | MIT | `CLI` |
+| [**salmon**](https://github.com/COMBINE-lab/salmon) | Transcript-level quantification from RNA-seq reads | — | 953 | BSD-3-Clause | `CLI` |
 | [**zyre**](https://github.com/zeromq/zyre) | Local Area Clustering for Peer-to-Peer Applications | — | 953 | MPL-2.0 | `CLI` |
-| [**deja**](https://github.com/geo-fer/deja) | Predictive ghost-text autosuggestions for zsh | — | 952 | MIT | `CLI` |
 | [**ultralist**](https://github.com/gammons/ultralist) | Simple GTD-style task management for the command-line | — | 952 | MIT | `CLI` |
-| [**salmon**](https://github.com/COMBINE-lab/salmon) | Transcript-level quantification from RNA-seq reads | — | 951 | BSD-3-Clause | `CLI` |
-| [**typioca**](https://github.com/bloznelis/typioca) | Cozy typing speed tester in terminal | — | 948 | MIT | `CLI` |
-| [**morphe**](https://github.com/MorpheApp/morphe-desktop) | Desktop app and CLI for patching Android apps with Morphe | — | 946 | GPL-3.0 | `CLI` |
+| [**typioca**](https://github.com/bloznelis/typioca) | Cozy typing speed tester in terminal | — | 947 | MIT | `CLI` |
 | [**cobra-cli**](https://github.com/spf13/cobra-cli) | Tool to generate cobra applications and commands | — | 941 | Apache-2.0 | `CLI` |
-| [**elio**](https://github.com/elio-fm/elio) | Batteries-included terminal file manager with rich previews | — | 939 | MIT | `CLI` |
 | [**xdot**](https://github.com/jrfonseca/xdot.py) | Interactive viewer for graphs written in Graphviz's dot language | — | 939 | LGPL-3.0 | `CLI` |
-| [**changie**](https://github.com/miniscruff/changie) | Automated changelog tool for preparing releases | — | 931 | MIT | `CLI` |
-| [**dcmtk**](https://github.com/DCMTK/dcmtk) | OFFIS DICOM toolkit command-line utilities | — | 924 | Other | `CLI` |
-| [**licensee**](https://github.com/licensee/licensee) | Detect under what license a project is distributed | — | 924 | MIT | `CLI` |
-| [**proper**](https://github.com/proper-testing/proper) | QuickCheck-inspired property-based testing tool for Erlang | — | 920 | GPL-3.0 | `CLI` |
+| [**changie**](https://github.com/miniscruff/changie) | Automated changelog tool for preparing releases | — | 933 | MIT | `CLI` |
+| [**licensee**](https://github.com/licensee/licensee) | Detect under what license a project is distributed | — | 927 | MIT | `CLI` |
+| [**dcmtk**](https://github.com/DCMTK/dcmtk) | OFFIS DICOM toolkit command-line utilities | — | 925 | Other | `CLI` |
+| [**proper**](https://github.com/proper-testing/proper) | QuickCheck-inspired property-based testing tool for Erlang | — | 922 | GPL-3.0 | `CLI` |
+| [**hashlink**](https://github.com/HaxeFoundation/hashlink) | Virtual machine for Haxe | — | 917 | MIT | `CLI` |
 | [**srgn**](https://github.com/alexpovel/srgn) | Code surgeon for precise text and code transplantation | — | 916 | MIT | `CLI` |
-| [**hashlink**](https://github.com/HaxeFoundation/hashlink) | Virtual machine for Haxe | — | 915 | MIT | `CLI` |
 | [**smug**](https://github.com/ivaaaan/smug) | Automate your tmux workflow | — | 911 | MIT | `CLI` |
 | [**bench**](https://github.com/Gabriella439/bench) | Command-line benchmark tool | — | 910 | BSD-3-Clause | `CLI` |
 | [**Termux:Float**](https://github.com/termux/termux-float) | Use Termux in a floating terminal window | — | 909 | Other | `Mob` |
 | [**tz**](https://github.com/oz/tz) | CLI time zone visualizer | — | 907 | GPL-3.0 | `CLI` |
 | [**trinity**](https://github.com/trinityrnaseq/trinityrnaseq) | RNA-Seq de novo transcriptome assembler | — | 905 | BSD-3-Clause | `CLI` |
-| [**chaos-client**](https://github.com/projectdiscovery/chaos-client) | Client to communicate with Chaos DB API | — | 902 | MIT | `CLI` |
-| [**snowball**](https://github.com/snowballstem/snowball) | Stemming algorithms | — | 901 | BSD-3-Clause | `CLI` |
-| [**cargo-auditable**](https://github.com/rust-secure-code/cargo-auditable) | Make production Rust binaries auditable | — | 894 | Apache-2.0 | `CLI` |
-| [**gossip**](https://github.com/mikedilger/gossip) | Desktop client for Nostr written in Rust | — | 889 | Other | `CLI` |
-| [**pokerstove**](https://github.com/andrewprock/pokerstove) | Poker evaluation and enumeration software | — | 889 | BSD-3-Clause | `CLI` |
-| [**eureka**](https://github.com/simeg/eureka) | CLI tool to input and store your ideas without leaving the terminal | — | 888 | MIT | `CLI` |
+| [**chaos-client**](https://github.com/projectdiscovery/chaos-client) | Client to communicate with Chaos DB API | — | 904 | MIT | `CLI` |
+| [**snowball**](https://github.com/snowballstem/snowball) | Stemming algorithms | — | 902 | BSD-3-Clause | `CLI` |
+| [**cargo-auditable**](https://github.com/rust-secure-code/cargo-auditable) | Make production Rust binaries auditable | — | 898 | Apache-2.0 | `CLI` |
+| [**speedtest-go**](https://github.com/showwin/speedtest-go) | CLI and Go API to Test Internet Speed using speedtest.net | — | 894 | MIT | `CLI` |
+| [**gossip**](https://github.com/mikedilger/gossip) | Desktop client for Nostr written in Rust | — | 890 | Other | `CLI` |
+| [**eureka**](https://github.com/simeg/eureka) | CLI tool to input and store your ideas without leaving the terminal | — | 889 | MIT | `CLI` |
+| [**svu**](https://github.com/caarlos0/svu) | Semantic version utility | — | 889 | MIT | `CLI` |
 | [**mosdepth**](https://github.com/brentp/mosdepth) | Fast BAM/CRAM depth calculation for WGS, exome, or targeted sequencing | — | 888 | MIT | `CLI` |
-| [**speedtest-go**](https://github.com/showwin/speedtest-go) | CLI and Go API to Test Internet Speed using speedtest.net | — | 887 | MIT | `CLI` |
+| [**pokerstove**](https://github.com/andrewprock/pokerstove) | Poker evaluation and enumeration software | — | 887 | BSD-3-Clause | `CLI` |
 | [**mockolo**](https://github.com/uber/mockolo) | Efficient Mock Generator for Swift | — | 886 | Apache-2.0 | `CLI` |
-| [**svu**](https://github.com/caarlos0/svu) | Semantic version utility | — | 886 | MIT | `CLI` |
-| [**freebayes**](https://github.com/freebayes/freebayes) | Bayesian haplotype-based genetic polymorphism discovery and genotyping | — | 881 | MIT | `CLI` |
+| [**freebayes**](https://github.com/freebayes/freebayes) | Bayesian haplotype-based genetic polymorphism discovery and genotyping | — | 882 | MIT | `CLI` |
+| [**clingo**](https://github.com/potassco/clingo) | ASP system to ground and solve logic programs | — | 880 | MIT | `CLI` |
 | [**ecoji**](https://github.com/keith-turner/ecoji) | Encodes (and decodes) data as emojis | — | 880 | Apache-2.0 | `CLI` |
-| [**clingo**](https://github.com/potassco/clingo) | ASP system to ground and solve logic programs | — | 877 | MIT | `CLI` |
 | [**python-build**](https://github.com/pypa/build) | Simple, correct PEP 517 build frontend | — | 871 | MIT | `CLI` |
-| [**serpl**](https://github.com/yassinebridi/serpl) | Simple terminal UI for search and replace | — | 866 | MIT | `CLI` |
+| [**fcp**](https://github.com/Svetlitski/fcp) | Significantly faster alternative to the classic Unix cp(1) command | — | 867 | BSD-3-Clause | `CLI` |
+| [**serpl**](https://github.com/yassinebridi/serpl) | Simple terminal UI for search and replace | — | 867 | MIT | `CLI` |
 | [**dasht**](https://github.com/sunaku/dasht) | Search API docs offline, in your terminal or browser | — | 865 | — | `CLI` |
-| [**fcp**](https://github.com/Svetlitski/fcp) | Significantly faster alternative to the classic Unix cp(1) command | — | 865 | BSD-3-Clause | `CLI` |
 | [**gotags**](https://github.com/jstemmer/gotags) | Tag generator for Go, compatible with ctags | — | 862 | MIT | `CLI` |
 | [**excel-compare**](https://github.com/na-ka-na/ExcelCompare) | Command-line tool (and API) for diffing Excel Workbooks | — | 859 | — | `CLI` |
-| [**bartib**](https://github.com/nikolassv/bartib) | Simple timetracker for the command-line | — | 858 | GPL-3.0 | `CLI` |
+| [**bartib**](https://github.com/nikolassv/bartib) | Simple timetracker for the command-line | — | 857 | GPL-3.0 | `CLI` |
+| [**dumbpipe**](https://github.com/n0-computer/dumbpipe) | Unix pipes between devices | — | 857 | Other | `CLI` |
 | [**richgo**](https://github.com/kyoh86/richgo) | Enrich `go test` outputs with text decorations | — | 856 | Other | `CLI` |
-| [**dumbpipe**](https://github.com/n0-computer/dumbpipe) | Unix pipes between devices | — | 851 | Other | `CLI` |
-| [**igrep**](https://github.com/konradsz/igrep) | Interactive grep | — | 851 | MIT | `CLI` |
-| [**immortal**](https://github.com/immortal/immortal) | OS agnostic (*nix) cross-platform supervisor | — | 845 | BSD-3-Clause | `CLI` |
-| [**kcov**](https://github.com/SimonKagstrom/kcov) | Code coverage tester for compiled programs, Python, and shell scripts | — | 844 | GPL-2.0 | `CLI` |
+| [**igrep**](https://github.com/konradsz/igrep) | Interactive grep | — | 852 | MIT | `CLI` |
 
 ★ hand-picked entry. Sources: curated list, awesome-selfhosted, Flathub, F-Droid, Homebrew ([NOTICE](../NOTICE.md)).

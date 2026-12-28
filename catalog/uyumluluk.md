@@ -7,7 +7,7 @@
 | Name | What it does | Instead of | Stars | License | Type |
 |---|---|---|--:|---|---|
 | [**Proton**](https://github.com/ValveSoftware/Proton) ★ | Wine plus DXVK/VKD3D for running Windows games on Linux. | Windows (to run games) | 33.6k | Other | `D` `RE` |
-| [**Invidious**](https://github.com/iv-org/invidious) ★ | Privacy-friendly alternative YouTube front end. | YouTube Premium (ad-free web) | 26.4k | AGPL-3.0 | `SH` `W` `RE` |
+| [**Invidious**](https://github.com/iv-org/invidious) ★ | Privacy-friendly alternative YouTube front end. | YouTube Premium (ad-free web) | 26.5k | AGPL-3.0 | `SH` `W` `RE` |
 | [**ReactOS**](https://github.com/reactos/reactos) ★ | Windows-compatible operating system written from scratch. | Microsoft Windows | 18.7k | GPL-2.0 | `D` `RE` |
 | [**Darling**](https://github.com/darlinghq/darling) ★ | Runs macOS command-line software on Linux. | macOS (to run macOS apps) | 14.1k | GPL-3.0 | `CLI` `RE` |
 | [**OpenDrop**](https://github.com/seemoo-lab/opendrop) ★ | Open AirDrop implementation in Python. | AirDrop (Apple devices only) | 10k | GPL-3.0 | `CLI` `RE` |
@@ -22,6 +22,6 @@
 | [**LibreDWG**](https://github.com/LibreDWG/libredwg) ★ | Library and tools to read and write AutoCAD DWG files. | ODA / Teigha DWG SDK | 1.7k | GPL-3.0 | `CLI` `RE` |
 | [**mdbtools**](https://github.com/mdbtools/mdbtools) ★ | Read and export Access databases without Access. | Microsoft Access (reading .mdb) | 1.2k | GPL-2.0 | `CLI` `RE` |
 | [**Samba**](https://github.com/samba-team/samba) ★ | SMB file and print sharing plus an Active Directory domain controller. | Windows Server (file sharing, Active Directory) | 1.2k | GPL-3.0 | `SH` `RE` |
-| [**DavMail**](https://github.com/mguessan/davmail) ★ | Gateway that lets any IMAP/CalDAV client talk to Exchange and Office 365. | Microsoft Outlook (for Exchange) | 788 | GPL-2.0 | `D` `CLI` `RE` |
+| [**DavMail**](https://github.com/mguessan/davmail) ★ | Gateway that lets any IMAP/CalDAV client talk to Exchange and Office 365. | Microsoft Outlook (for Exchange) | 792 | GPL-2.0 | `D` `CLI` `RE` |
 
 ★ hand-picked entry. Sources: curated list, awesome-selfhosted, Flathub, F-Droid, Homebrew ([NOTICE](../NOTICE.md)).
